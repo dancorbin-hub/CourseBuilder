@@ -74,6 +74,11 @@ def kit_block(doc, folder, title):
             continue
         name = os.path.basename(f)
         doc.add_heading(name, 3)
+        if name.endswith((".xlsx", ".xls")):
+            # Binary spreadsheet: do not print it. Point to the kit file (it holds the formulas).
+            doc.add_paragraph("Spreadsheet file. Get %s from the learner kit. It holds the formulas. "
+                              "A CSV copy and a Google Sheet template are also in the kit." % name)
+            continue
         txt = open(f, encoding="utf-8").read()
         if name.endswith(".md") and "record-sheet" in name:
             M.add_markdown(doc, txt, shift=2)
