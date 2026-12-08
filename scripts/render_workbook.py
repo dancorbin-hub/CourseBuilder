@@ -78,7 +78,10 @@ def kit_block(doc, folder, title):
         if name.endswith(".md") and "record-sheet" in name:
             M.add_markdown(doc, txt, shift=2)
         else:
-            p = doc.add_paragraph("Copy this text into your agent. Copilot users add the .txt copy of the file.")
+            if "fallback" in name:
+                p = doc.add_paragraph("Copilot with no license: paste this text into the agent Instructions.")
+            else:
+                p = doc.add_paragraph("Copy this text into your agent. Copilot users add the .txt copy of the file.")
             M._code(doc, txt.splitlines())
 
 
