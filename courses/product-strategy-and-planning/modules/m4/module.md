@@ -1,6 +1,6 @@
 # Module 4: Roadmap refresh and change: trace every item, guard every promise
 
-Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2 approved 2026-11-27, with the Gate 3 module 1 edits of 2026-12-08; module 4 entry, `gate_2_designs.ps_10`, `data_safety_note`, `course_agent`, `autonomy_ladder` rung 3, `planted_error_fade`, `module_arc`, `stretch_scope`, `platform_minimums`, `google_sheet_option`), `outline/development-brief.md`, `outline/gate-2-decisions.md` (decisions 1, 2, 6 and its addition, the cadence rows, late items 9 to 14), `outline/syllabus.md`, the case files, the approved module 1 (`modules/m1/module.md`, `gate-3-decisions.md`, `kit/`). Practice model: Market Research module 4 (`courses/market-research/modules/m4/`; no content or slide copied). Modules 2, 3 and 5 are built in parallel, so the start state (`kit-m4`) is a contract: `modules/m4/kit-m4-expected.md`.
+Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2 approved 2026-11-27, with the Gate 3 module 1 edits of 2026-12-08; module 4 entry, `gate_2_designs.ps_10`, `data_safety_note`, `course_agent`, `autonomy_ladder` rung 3, `planted_error_fade`, `module_arc`, `stretch_scope`, `platform_minimums`, `google_sheet_option`), `outline/development-brief.md`, `outline/gate-2-decisions.md` (decisions 1, 2, 6 and its addition, the cadence rows, late items 9 to 14), `outline/syllabus.md`, the case files, the approved module 1 (`modules/m1/module.md`, `gate-3-decisions.md`, `kit/`). Practice model: Market Research module 4 (`courses/market-research/modules/m4/`; no content or slide copied). Modules 2, 3 and 5 are built in parallel, so the start state (`kit-m4`) is a contract: `modules/m4/kit-m4-expected.md`. Completed 2026-12-08 against the module 2 kit (`kit-m3`) and the module 3 kit (`kit-m4`, working copy under revision): brief v5 is rebuilt on module 3's brief v4, and kit-m5 now holds the module 2 and 3 files.
 
 ## 1. Summary
 
@@ -47,7 +47,7 @@ Debrief against the spec arc: rerun the refresh with the fixed brief 3 (4.12), r
 | B12 | The data talk track (second check, not the control; misses paraphrases) is on 4.8 and again on 4.17 with the Production readiness checklist handout | Spec arc (build pattern) and spec `talk_track_lines` (lab 4 debrief) both ask for it |
 | B13 | Second-agent stretch on the Claude and ChatGPT cards only, after class, headed "Stretch (vendor doc checked, not yet tested)". The hand-off file is the learner's saved request decision log. Copilot and Gemini cards say the stretch is not on the card | Spec `platform_cards`. No test exists yet, so it is marked. Same as Market Research module 4 D5. See question 7 |
 | B14 | The connector lane card names no connector | Spec `connector_lane.naming`. The course platform matrix has no verified connector row with a dated vendor doc for any of the 4 platforms |
-| B15 | `kit-m5` "My rules" 2 and 3 copy the module 2 and 3 fix text from the spec. The kit README marks them provisional. Files owned by modules 2, 3 and 5 are listed, not copied | Modules 2, 3 and 5 are not built yet. The contract `kit-m4-expected.md` says what must match |
+| B15 | `kit-m5/brief-v5` is module 3's `kit-m4/brief-v4` word for word, plus the "Confidential terms" section and "My rules" 4 and 5. `kit-m5` copies `job-card-requests` and `request-decision-log` from module 2's `kit-m3`, and `job-card-business-case`, `business-case` and `business-case-sheet` from module 3's `kit-m4`. `job-card-outcomes` and `outcome-sheet` stay in module 5's `lab-5` | Module 3's kit is the source of truth for the start state (`kit-m4-expected.md`, "Reconcile with module 3"). Lab 5 step 1 adds the 2 module 5 files, so kit-m5 holds the 14 files the spec counts after module 4 |
 | B16 | The ChatGPT check sample runs in a new chat inside the project | The spec "outside the project" rule is for the lab 1 and lab 5 blind runs (decision f5). Lab 4 learners run it after class |
 
 ### Questions for Dan
@@ -59,8 +59,8 @@ Only what you must decide. Each has options and a recommendation.
 | 1 | **OI-06 Focus recheck is open.** Spec: "Confirm both are clearly different builds when Focus is final, before modules 3 and 4 are built". Focus AI-forward plans a roadmap translator. This module has no audience drafting (decision c, option 1). One talk track line on 4.6 says audience versions are a separate step | A: build now as the spec says, and recheck the overlap when Focus is final. B: hold module 4 until Focus is final | A. The module drafts no audience text, so a translator overlap is unlikely. The recheck stays open in OI-06 |
 | 2 | **Audit pick rule (B4).** Spec card step 3: "Audit 3 roadmap items against the evidence log". The card says: "Audit 3 items in the theme your change request lands in, nearest timeframe first" | A: theme the change lands in, nearest timeframe first (built). B: 3 random items, as the spec says (RM-14 found about 1 time in 5) | A. Needs change 1 in the table below |
 | 3 | **Check sample and the pass rule (case conflict).** CR-08 comes from REQ-116. The case PM decided REQ-116 "later" in module 2. With the pass rule, the agent stops CR-08. `expected-results.md` expects the guard to flag "ships in Q2" | A: the guard runs on the change text before the pass rule (built). The pass condition accepts a stop at the pass rule. B: the case builder moves CR-08 to a request the case PM decided "yes" | A. It also shows the pass rule working. Needs change 2 |
-| 4 | **Job card length.** `job-card-roadmap` is 1,932 characters (course design budget 1,500, not a vendor number) because it holds the rung 3 pass rule word for word. The Copilot no-license text is 5,864 (limit 8,000) | A: keep (built). B: shorten the pass rule to "Only yes, with reason and date, passes. Blank, no or later stops." (about 1,560) | A. The learner reads the exact rule in step 1 (objective m4-o3) |
-| 5 | **Brief v5 length.** `brief-v5` is 3,593 characters with provisional rules 2 and 3 (course design budget 3,500). Module 4 adds 821 characters. The kit-m5 no-license text is 6,710 (limit 8,000) | A: accept up to about 3,800 and keep the 8,000 check. B: ask modules 2 and 3 to keep brief v4 at 2,679 or fewer | A. Final count after modules 2 and 3 |
+| 4 | **Job card length.** `job-card-roadmap` is 1,932 characters (course design budget 1,500, not a vendor number) because it holds the rung 3 pass rule word for word. The Copilot no-license text is 6,003 (limit 8,000) | A: keep (built). B: shorten the pass rule to "Only yes, with reason and date, passes. Blank, no or later stops." (about 1,560) | A. The learner reads the exact rule in step 1 (objective m4-o3) |
+| 5 | **Brief v5 length.** `brief-v5` is 3,732 characters (course design budget 3,500, not a vendor number). Module 3's brief v4 is 2,911. Module 4 adds 821: terms section 216, rule 4 347, rule 5 258. The kit-m5 no-license text is 6,849 (limit 8,000). Module 5's contract allows 4,000 | A: accept up to 4,000 (module 5 contract) and keep the 8,000 check. B: cut rule 4 to its 4 parts (about 3,600) | A. Rule 4 is the learner's model for their own rule, so it stays complete |
 | 6 | **The decided change in kit-m5.** The case has no Larkspan PM decision on CR-07. `kit-m5` needs "the decided change" (spec). I wrote RL-2027-07: defer, release plan question sent to the Delivery lead, with a reason from the case numbers, dated 2027-11-24. Marked "a choice, not an answer" | A: keep the builder example and add it to `expected-results.md`. B: leave the decision blank in kit-m5 | A. Needs change 3. Module 5 does not read it, so the risk is low |
 | 7 | **Second-agent stretch (B13).** Claude and ChatGPT cards only. Vendor docs for projects are checked. No test yet. `stretch_scope` asks for a doc and a test | A: keep, marked "not yet tested", and test it in the card test. B: remove until tested | A. Needs change 4 |
 | 8 | **Optional story slot (4.2): Apple personal Siri.** Public company story (spec candidate). Settlement sources dated 2026-05-05 (S-S1, S-S2, 2 independent). The delay itself is March 2025, older than 12 months. Feature status after May 2026 not checked. Say "settled", never "misled" | A: keep optional with the skip path. B: leave the slot empty | A. Check the feature status before each class |
@@ -71,7 +71,7 @@ Information only, no decision:
 - N21 figures (49.2% resource or capacity limits, 47.5% short-term priority shifts) are in the 4.4 talk track only, with "fieldwork Q4 2025" and the sponsor said aloud. This is a new use of N21 (module 1 used the 72.2% figure). See change 5.
 - Every validated problem in the case has a roadmap item. The "validated problems with no item" list is empty in the case. The talk track covers it as a point for the learner's own roadmap.
 - The standard data safety text has sentences over 20 words. It stays word for word (module 1, information item).
-- Kit counts are provisional until modules 2 and 3 are final (`kit-m4-expected.md`).
+- Kit counts match module 2's committed `kit-m3` and module 3's `kit-m4` working copy of 2026-12-08 (module 3 was revising it). If module 2 or 3 changes its brief at Gate 3, rebuild brief v5 and both fallback texts and recount (`kit-m4-expected.md`).
 
 ### Changes to approved files
 
@@ -84,7 +84,7 @@ None of these are made. Each waits for your yes.
 | 3 | `case/expected-results.md`, lab 4 | Add "Case PM's example decision on CR-07 (a choice, not an answer): defer, take the release plan question to the Delivery lead" with the RL-2027-07 reason | Only if question 6 is A |
 | 4 | `spec.yaml`, module 4 `stretch` item 1 | "Build the change assessment as a second agent that reads the first agent's output (only where verified)" becomes "Claude and ChatGPT cards: a second project runs the change assessment on the saved request decision log and CR-07. After class. Vendor doc checked, not yet tested. Copilot and Gemini: not on the card" | Only if question 7 is A |
 | 5 | `research/evidence-ledger.yaml`, N21 `gate_3_use` | Add: "Module 4, slide 4.4 talk track only: resource or capacity limits 49.2% and short-term priority shifts 47.5% as top roadmap misalignment causes. Say fieldwork Q4 2025 and the sponsor" | Records the new use |
-| 6 | `spec.yaml`, `copilot_no_license_fallback.design` | Add: "Module 4 job card is 1,932 and brief v5 about 3,600 (over the course design budget). Fallback texts stay under 8,000" | Only if questions 4 and 5 are A |
+| 6 | `spec.yaml`, `copilot_no_license_fallback.design` | Add: "Module 4 job card is 1,932 and brief v5 3,732 (over the course design budget; module 5 contract limit 4,000). Fallback texts stay under 8,000" | Only if questions 4 and 5 are A |
 
 ### Screen names
 
@@ -259,7 +259,8 @@ RP-01, the Hub firmware rollback on the 15 February release, uses that team.
 So the agent stopped. It wrote no new date. It did not touch the release plan. It handed the change to you and the Delivery lead.
 The commitment guard. The request says "This ships in Q2". Q2 is not on the release plan for this item. Flagged.
 The dependency. The Cloud team goes to 105 percent. Two release plan items use it in Q1.
-The past decision. Last September the answer was "later, when three pharmacy chains ask". The records show two. Is that enough? Your call.
+The past decision. Last September the answer was "later, when three pharmacy chains ask". The records show two.
+The Larkspan PM already said in module 2 that two is enough. The agent still shows the record. On your own work, you decide.
 The confidential term. The note is marked for the Delivery lead and the Support lead. The request names a supplier and a customer that are on the list.
 And the decision log entry has a blank decision field.
 Notice what is missing. No audience versions. Writing the roadmap story for sales or executives is a separate step. Not this job.
@@ -760,24 +761,43 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 | `lab-4/release-plan.xlsx` (copy of the case file) | Knowledge | sheet, not counted | n/a; `release-plan.csv` for Claude, ChatGPT, Gemini |
 | `lab-4/roadmap-decision-log.xlsx` (copy of the case file) | Knowledge | sheet, not counted | n/a; CSV copy |
 | `lab-4/confidential-terms-list.md` (copy of the case file) | Pasted into the brief | 748 for the `.txt` (5 terms, about 100 characters pasted) | yes (case copy) |
-| `lab-4/copilot-fallback-instructions-m4.txt` | Copilot Instructions, no license | 5,864 (limit 8,000): header 471 + brief v4 2,772 (provisional) + job card 1,932 + release plan text 687 + 2 separators | is a `.txt` |
+| `lab-4/copilot-fallback-instructions-m4.txt` | Copilot Instructions, no license | 6,003 (limit 8,000): header 471 + brief v4 2,911 (module 3) + job card 1,932 + release plan text 687 + 2 line breaks | is a `.txt` |
 | `lab-4/lab-4-record-sheet.md` | Not loaded. Learner keeps it | 2,492, not counted | no |
 | `lab-4/production-readiness-checklist.md` | Not loaded. Take-home | 1,497, not counted | no |
 | `lab-4/README.md` | Not loaded | not counted | no |
-| `kit-m5/brief-v5.md` | Instructions | 3,593 (budget 3,500; question 5). Module 4 adds 821: terms section 210, rule 4 348, rule 5 263 | yes |
+| `kit-m5/brief-v5.md` | Instructions | 3,732 (budget 3,500; module 5 contract 4,000; question 5). Brief v4 2,911 plus terms section 216, rule 4 347, rule 5 258 | yes |
 | `kit-m5/job-card-roadmap.md` | Knowledge | 1,932 | yes |
 | `kit-m5/release-plan.xlsx` | Knowledge | sheet | n/a; CSV copy |
 | `kit-m5/roadmap-decision-log.xlsx` (case log plus RL-2027-07, the decided CR-07) | Knowledge | sheet | n/a; CSV copy |
 | `kit-m5/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet`, `problem-backlog`, `roadmap` (copies from `kit-m2`, no change) | Knowledge | 1,365; 2,770 for the `.txt`; sheets | yes for `.md` |
-| `kit-m5/job-card-requests.md`, `request-decision-log`, `job-card-business-case.md`, `business-case.md`, `business-case-sheet` | Knowledge | from `kit-m4` | Copied when modules 2 and 3 are final (README rows 3, 4, 9, 11, 12) |
-| `kit-m5/job-card-outcomes.md`, `outcome-sheet` | Knowledge (module 5) | Added by the module 5 builder | by the module 5 builder |
-| `kit-m5/lab-4-roadmap-decisions.md` | Not loaded. Handout | 2,394 | yes |
-| `kit-m5/copilot-fallback-instructions-m4-v5.txt` | Copilot Instructions, no license, to rerun job 4 | 6,710 (limit 8,000): header 471 + brief v5 3,593 + job card 1,932 + release plan text 687 + 2 separators | is a `.txt` |
+| `kit-m5/job-card-requests.md`, `request-decision-log` (copies from module 2 `kit-m3`, no change) | Knowledge | 1,495; sheet | yes for `.md` |
+| `kit-m5/job-card-business-case.md`, `business-case.md`, `business-case-sheet` (copies from module 3 `kit-m4`, no change) | Knowledge | 1,500; 2,795 for the `.txt`; sheet | yes for `.md` |
+| `kit-m5/validated-problem-backlog`, `evidence-log`, `m4-change-request-cr-07.md`, `confidential-terms-list.md` (case copies) | Run files and brief text, to rerun job 4 | not counted | `confidential-terms-list.txt` yes |
+| `job-card-outcomes.md`, `outcome-sheet` | Knowledge (module 5) | Not in kit-m5. Lab 5 step 1 adds them from `modules/m5/kit/lab-5/` | n/a |
+| `kit-m5/lab-4-roadmap-decisions.md` | Not loaded. Handout | 2,508 | yes |
+| `kit-m5/copilot-fallback-instructions-m4-v5.txt` | Copilot Instructions, no license, to rerun job 4 | 6,849 (limit 8,000): header 496 + brief v5 3,732 + job card 1,932 + release plan text 687 + 2 line breaks | is a `.txt` |
 | `kit-m5/README.md` | Not loaded | not counted | no |
 
 Knowledge files in the agent after module 4: 14, counting the instructions (spec count). Course limit 20 on ChatGPT Plus and Copilot; course plan 16 at the end. Run files and brief text (validated problem backlog, evidence log, CR-07, confidential terms list) do not count.
 
-Start state contract: `modules/m4/kit-m4-expected.md` (what module 3's `kit-m4` must hold). Brief v4 must stay at 2,679 characters or fewer for brief v5 to meet the 3,500 budget.
+Start state contract: `modules/m4/kit-m4-expected.md` (what module 3's `kit-m4` must hold, and the mismatches with it).
+
+### Reconcile with module 5
+
+Checked against `modules/m5/kit-m5-expected.md` on 2026-12-08. kit-m5 meets every row. Answers to its section 3 choices:
+
+| # | Choice | Module 4 answer |
+| --- | --- | --- |
+| 1 | Last rule number in brief v5 | 5. "My rules" is the last section |
+| 2 | Rule text and place | Rules 1 to 3: module 3's brief v4, word for word. Rule 2 ends "(the Larkspan PM's choice; on your own work, write yours)." Rule 3 ends "Name the quote, the minimum order, the plan volume and the cost line it affects." Rule 4 (release plan rule) and rule 5 (own-evidence rule): brief. The pass rule and the guard lines: `job-card-roadmap`. The terms list: brief section "Confidential terms", above "My rules" |
+| 3 | Brief v5 count | 3,732 (contract 4,000). Module 5's section 5 check used the earlier 3,593. The module 5 fallback grows by about 139 characters |
+| 4 | Final job cards and logs | `job-card-requests` 1,495, `job-card-business-case` 1,500, `job-card-roadmap` 1,932 (over the 1,500 row 13 limit, question 4). `request-decision-log` from module 2. `roadmap-decision-log` with RL-2027-07 |
+| 5 | Outcome files in kit-m5 | No. Lab 5 step 1 adds them from `lab-5` |
+| 6 | Module 3 change to `business-case.md` | None. The kit-m4 file is the case file (version 3, "Decision: hard tooling commit, 2027-12-15."). Module 3 changed only the sheet (run 2 Base values) |
+
+One row not met: contract row 13 asks for a roadmap job card of 1,500 or fewer. It is 1,932 because it holds the rung 3 pass rule word for word (B2, question 4). Lab 5 does not read it. Module 5 counts it only in kit-final.
+
+Module 5 checked an earlier kit-m5 (its `kit-m5-expected.md` section 5, brief v5 3,593). Since then, brief v5 follows module 3's revised brief v4: rule 2 and rule 3 have longer endings. Files 6, 8, 10, 11 and 12 are now in kit-m5. Module 5 must copy the new `kit-m5/brief-v5.md` into brief v6 and its 2 fallback texts, then recount. Module 4 did not edit module 5 files.
 
 ## 9. Instructor notes
 

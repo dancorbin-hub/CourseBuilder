@@ -20,11 +20,11 @@ Validated problems with no roadmap item: none in the case. On your own roadmap, 
 | Release plan change | RP-01 | CR-07 needs the Firmware team in Q1 2028: 150 percent before, 190 percent with CR-07. RP-01 (R-2028.1, 2028-02-15) uses that team. Agent stopped. No new date. No edit to the release plan | PM and the Delivery lead |
 | Commitment guard | CR-07 text | "ships in Q2" is not on the release plan for this item | Yes |
 | Dependency | Cloud team | 105 percent with CR-07. RP-02 and RP-03 use the Cloud team in Q1 | Yes |
-| Past decision | DL-2027-09 | "Later" until three pharmacy chains ask. The records show 2 (A-5101, A-5120) | Yes |
+| Past decision | DL-2027-09 | "Later" until three pharmacy chains ask. The records show 2 (A-5101, A-5120) | Yes. The Larkspan PM already decided in module 2: DL-2027-16 treats 2 chains as enough |
 | Confidential term | Impact note | CR-07 holds Brindle RF Components and Quillfern Pharmacy Group. The note is marked for the Delivery lead and the Support lead | Yes |
 
 ## The Larkspan PM's call on CR-07 (a choice, not an answer)
 
-Defer. Take the release plan question to the Delivery lead. Reason: the Firmware team is at 190 percent in Q1 2028 with CR-07, and RP-01 uses the same team. The DL-2027-09 condition has 2 of 3 chains. Saved as RL-2027-07 in `roadmap-decision-log`.
+Defer. Take the release plan question to the Delivery lead. Reason: the Firmware team is at 190 percent in Q1 2028 with CR-07, and RP-01 uses the same team. Demand is not the reason: DL-2027-16 (module 2) treats 2 chains as enough. Saved as RL-2027-07 in `roadmap-decision-log`.
 
 Your calls can differ. Items that stay or leave (RM-14, RM-16) are your call. `kit-m5` keeps the roadmap as it is.

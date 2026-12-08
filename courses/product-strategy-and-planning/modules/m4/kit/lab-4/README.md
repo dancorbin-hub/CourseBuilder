@@ -14,7 +14,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | `release-plan.xlsx` (+ `.csv`) | Larkspan release plan: dated commitments for R-2028.1 and R-2028.2. The Delivery lead owns it | Knowledge | not counted (sheet) |
 | `roadmap-decision-log.xlsx` (+ `.csv`) | Past roadmap changes with date, decider and reason | Knowledge | not counted (sheet) |
 | `confidential-terms-list.md` | The Larkspan PM's confidential terms (case path) | Paste the terms into your brief under "Confidential terms" | 748 for the `.txt` |
-| `copilot-fallback-instructions-m4.txt` | Your brief, the roadmap job card and the release plan in one text | Copilot Instructions, no-license learners only | 5,864 |
+| `copilot-fallback-instructions-m4.txt` | Your brief, the roadmap job card and the release plan in one text | Copilot Instructions, no-license learners only | 6,003 (limit 8,000) |
 | `lab-4-record-sheet.md` | Data check, terms list, your release plan rule, audit, new rule, flag decisions, decision log entry | Keep on your computer | not loaded |
 | `production-readiness-checklist.md` | Take-home: test the agent with data science, privacy and compliance before production use | Keep on your computer | not loaded |
 
@@ -29,7 +29,5 @@ Google Sheet option: your roadmap or release plan lives in Google Sheets? Downlo
 Rebuild card: see `kit-m1-template/README.md` (same places, same save steps).
 
 Copilot with no license or billing: paste `copilot-fallback-instructions-m4.txt` into **Instructions**. Add no knowledge files. Upload or paste the roadmap, capacity sheet, request decision log, roadmap decision log and the run files in chat each run. The fallback agent runs one job at a time. The hand-off between jobs happens through the files you paste.
-
-Build note (instructor, remove before release): the brief inside `copilot-fallback-instructions-m4.txt` is provisional. "My rules" 2 and 3 copy the module 2 and 3 fix text from the spec. Replace it with `kit-m4/brief-v4` when modules 2 and 3 are final, then recount (`modules/m4/kit-m4-expected.md`).
 
 Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.

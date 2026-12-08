@@ -61,7 +61,7 @@ Terms [EDIT]: Brindle RF Components; Ostrelane Tooling; Quillfern Pharmacy Group
 ## My rules (the PM adds a rule here after each audit)
 
 1. Portfolio pack job, added after the lab 1 audit: Total each shared team across all programs. Send any team over its capacity to the flag report. Over capacity means more than 100 percent of the team's capacity in the quarter, summed across all programs (the Larkspan PM's choice; on your own work, write yours).
-2. Request job, added after the lab 2 audit: Match on the problem statement and the user, not on feature words. Send any merge across segments to the flag report.
-3. Business case job, added after the lab 3 audit: A price that needs a minimum yearly order above the plan volume goes to the flag report.
+2. Request job, added after the lab 2 audit: Match on the problem statement and the user, not on feature words. Send any merge across segments to the flag report (the Larkspan PM's choice; on your own work, write yours).
+3. Business case job, added after the lab 3 audit: A price that needs a minimum yearly order above the plan volume goes to the flag report. Name the quote, the minimum order, the plan volume and the cost line it affects.
 4. Roadmap job, release plan rule (lab 4): If a change moves, removes or changes the scope of any item on the release plan, stop. Write the impact note. Mark it "Release plan change: PM and release plan owner decide". Do not write a new date. Do not edit the release plan. Hand the change to the PM and the release plan owner (the Delivery lead).
 5. Roadmap job, added after the lab 4 audit: Judge each item by its own evidence ids, not its theme's. Validated means 3 or more accounts and 2 or more source types in the last 12 months (the Larkspan PM's choice). Send any item below it to the flag report.
