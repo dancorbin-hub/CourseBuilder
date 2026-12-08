@@ -13,7 +13,7 @@ gates:
     - { module: 2, status: in_review, started_on: 2026-12-08, doc: "https://claude.ai/artifact/4HKhFEP1zvJCaz8B7J8iD4", card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
     - { module: 3, status: drafting, started_on: 2026-12-08, doc: null, card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
     - { module: 4, status: drafting, started_on: 2026-12-08, doc: null, card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
-    - { module: 5, status: drafting, started_on: 2026-12-08, doc: null, card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
+    - { module: 5, status: in_review, started_on: 2026-12-08, doc: "https://claude.ai/artifact/1KLNSJpJ44FJfKK9pv5vJz", card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
   gate_4_final_qa:    { status: not_started, approved_on: null, doc: null }
 blockers: []
 bond_story: { pick: Trendslop (E3), decided_on: 2026-11-26, condition: "No HBR figures on slides until a licensed copy is read (OI-10)" }   # OI-16
