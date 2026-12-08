@@ -2,7 +2,7 @@
 # Only Dan changes a gate to approved.
 course: market-research
 title: Advanced AI for Market Research
-stage: 3              # m1 is in stage 4; m2 to m5 in stage 3. 0 = setup, 1 = research, 2 = outline, 3 = modules, 4 = production
+stage: 3              # m1, m2 passed Gate 4; m3 content approved (Gate 3), m4, m5 in Gate 3 review. 0 = setup, 1 = research, 2 = outline, 3 = modules, 4 = production
 gates:
   worked_example_row: { status: approved, approved_on: 2026-11-20, doc: "https://claude.ai/artifact/NADMs5axGsw8DWPju1g8tp" }
   gate_1_research:    { status: approved, approved_on: 2026-11-22, doc: "https://claude.ai/artifact/TgksEYpF4ffbFaBoTWbNLW" }
@@ -10,7 +10,7 @@ gates:
   gate_3_modules:     # one entry per module
     - { module: 1, status: content_approved, approved_on: 2026-11-26, doc: "https://claude.ai/artifact/HsL2QbY9yrChpgYYYrmbri", card_test: open, note: "Dan approved content before the card test. Card test on 4 platforms (doubles as proof P1) still open. If P1 fails on 2 or more platforms, rework lab 1 with Dan yes" }
     - { module: 2, status: content_approved, approved_on: 2026-11-27, doc: "https://claude.ai/artifact/4FD1kVJVwDkWENQF1E6ANy", card_test: open, note: "Dan answered D1 to D10 (D1 option C) and approved changes 1 to 4 in the doc, then asked to start Stage 4 (2026-11-27, 'Can you start on stage four for module two?'). Recorded as content approved before the card test, as module 1. Card test (with module 1 P1) still open" }
-    - { module: 3, status: in_review, doc: "https://claude.ai/artifact/Mz9U3x6Z4w5rr3ebSJbMt8", card_test: open, note: "Drafted, checked, revised once 2026-11-27. 14 decisions and 7 file changes for Dan. Built on m2 kit-m3 (m2 in review)" }
+    - { module: 3, status: content_approved, approved_on: 2026-12-08, doc: "https://claude.ai/artifact/Mz9U3x6Z4w5rr3ebSJbMt8", card_test: open, note: "Dan 2026-12-08: agrees with D1 to D14 (recommended; D12 skip path), yes to all 7 file changes, 'Module 3 is approved'. Recorded as content approved before the card test, as modules 1 and 2. Card test on 4 platforms (incl. Dan's Claude schedule test, D1) still open. modules/m3/gate-3-decisions.md" }
     - { module: 4, status: in_review, doc: "https://claude.ai/artifact/TRmJCPtj7do3VBWUEiAXd9", card_test: open, note: "Drafted, checked, revised once 2026-11-27. Delivers kit-m5 (module 5 updated to match). 15 decisions and 9 file changes for Dan; D8 Pragmatic OK for the client story" }
     - { module: 5, status: in_review, doc: "https://claude.ai/artifact/LKqJwuQUHuEy9yp2YDrd7W", card_test: "open, needs module 4", note: "Drafted, checked, revised once 2026-11-27, before module 4 (OI-05). Start state from the case (kit/kit-m5-expected.md); module 4 must match. 17 decisions and 7 file changes for Dan" }
   gate_4_final_qa:    # m1 and m2 approved
@@ -26,14 +26,14 @@ settings:
   capability_map: off
 fingerprints:         # approved item -> content hash. A change to a fingerprinted item needs Dan's yes. Gate 1, 2026-11-22
   research/worked-example-row.yaml: sha256:a0f9c041b50acdd3   # v4, Gate 2 decision 9, 2026-11-22
-  research/workflows.yaml: sha256:2e572d035c087d41   # rows 01 and 02, Gate 2 decisions 7 and 9, 2026-11-22; W4, W5 added Dan yes 2026-11-27 (m2 D1 C)
+  research/workflows.yaml: sha256:63aa76f19b8415ce   # rows 01 and 02, Gate 2 decisions 7 and 9, 2026-11-22; W4, W5 added Dan yes 2026-11-27 (m2 D1 C); mr-wf-03 W4, W5, W18 checked_on, Dan yes 2026-12-08 (m3 change 7)
   research/research-brief.md: sha256:05ca8037c5d6bc48
   research/gate-1-packet.md: sha256:d8bde3cc4829bbf3
   research/gate-1-decisions.md: sha256:d3285a843bb9e7fb
   research/evidence-ledger.yaml: sha256:96eff6a49dfebd7e
-  research/platform-matrix.yaml: sha256:3f396e809a47477f   # Dan yes 2026-11-27 (m2 builder changes, stretch check, m2 change 3)
+  research/platform-matrix.yaml: sha256:10dd298c38cfeff6   # Dan yes 2026-11-27 (m2 builder changes, stretch check, m2 change 3); cl-sc-07, cl-ui-11, mb-ui-16 Dan yes 2026-12-08 (m3 change 6)
   research/bond-stories.md: sha256:70ffa8521cb65122
-  spec.yaml: sha256:fee330e8271e11e0   # OI-05 closed 2026-11-27; m2 bottleneck citation = instructor team view, Dan yes 2026-11-27
+  spec.yaml: sha256:a53aafd2d9b7490b   # OI-05 closed 2026-11-27; m2 bottleneck citation = instructor team view, Dan yes 2026-11-27; m3 Gate 3 changes 1 to 5, Dan yes 2026-12-08
   outline/syllabus.md: sha256:2468f0355f716385   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
   outline/development-brief.md: sha256:231fd68b99aedce7   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
   outline/capability-mapping.md: sha256:62d094a14988aca7   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
@@ -69,3 +69,4 @@ fingerprints:         # approved item -> content hash. A change to a fingerprint
   modules/m1/module.md: sha256:bc5a6373fd3f7a05   # Gate 3 content approved 2026-11-26; Gemini card fix (m2 change 4), Dan yes 2026-11-27
   modules/m1/slides.json: sha256:57401ddbc650ffd1   # Gate 4 approved, 2026-11-27
   modules/m2/slides.json: sha256:9f4da113b9132f14   # Gate 4 approved, 2026-11-27
+  modules/m3/module.md: sha256:9c49462f8cd236c2   # Gate 3 content approved 2026-12-08

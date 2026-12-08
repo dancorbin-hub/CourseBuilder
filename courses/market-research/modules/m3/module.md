@@ -51,6 +51,8 @@ Full day and half days use the same 60 minutes (spec module 3 has no `half_day` 
 
 Open decisions for the Gate 3 doc, most important first. One line each, with a recommendation. Revised once on 2026-11-27 (`revision-notes.md` maps the old numbers).
 
+Dan agreed with all D1 to D14 at the recommended answers on 2026-12-08 (D12: skip path, no story supplied). Record: `gate-3-decisions.md`.
+
 | # | Decision | Recommended |
 | --- | --- | --- |
 | D1 | Claude schedule stretch ships before your hands-on test, marked "not yet tested". If your test fails, option B removes it from 5 places: the Claude card stretch, slide 3.9 on-slide text and talk track, section 7 "Steps per platform", and the 2 Claude stretch rows in section 9 | A: keep, marked. Your test uses the card test rows (incl. new Claude experience and cloud move) |
@@ -70,7 +72,7 @@ Open decisions for the Gate 3 doc, most important first. One line each, with a r
 
 ### Changes needing Dan's yes
 
-None of these are made. Each waits for your yes.
+All 7 approved by Dan 2026-12-08 ("I also agree with the seven changes to approved files") and applied. Record: `gate-3-decisions.md`.
 
 | # | File (fingerprinted or approved) | Change | Why |
 | --- | --- | --- | --- |
