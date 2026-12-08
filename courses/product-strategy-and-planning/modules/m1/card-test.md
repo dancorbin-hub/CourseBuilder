@@ -2,7 +2,7 @@
 
 Course: `product-strategy-and-planning`. For Dan (Gate 3). Draft 2026-11-27.
 
-This card test of lab 1 can double as Gate 2 proof pattern P1 (spec `platform_matrix_summary.gate_2_proof_patterns`, open item OI-08; question 1 in `module.md`). Each platform run then records the card test and the P1 checks P1-a to P1-h below.
+This card test of lab 1 doubles as Gate 2 proof pattern P1 (spec `platform_matrix_summary.gate_2_proof_patterns`, open item OI-08). Dan decided this at Gate 3 (D1, 2026-12-08). Each platform run records the card test and the P1 checks P1-a to P1-h below.
 
 ## How to test
 
@@ -96,7 +96,7 @@ Account or plan (Plus or higher): ______ Project memory mode: default / project-
 | ChatGPT proof item | Result |
 | --- | --- |
 | G2-PF-02: ChatGPT Work returns the capacity sheet with formulas on Plus. Which memory mode allows it? | |
-| Check sample outside the project: minutes to paste the brief and attach 3 files (question 4) | |
+| Check sample outside the project: minutes to paste the brief and attach 3 files (Gate 3 D4). Over 4 minutes: the card changes to a new chat inside the project | |
 | Label of the memory setting at project creation | |
 
 Screen names that differ from the card (note the real label for adding project files and for the memory setting): ______

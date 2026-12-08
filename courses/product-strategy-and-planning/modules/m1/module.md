@@ -45,6 +45,8 @@ Debrief split against the spec arc: reveal 2 (1.12), check sample 3 (1.13), fund
 
 Revised after the consistency and verifier reports (see `revision-notes.md`). Only what you must decide. Each has a recommendation.
 
+Answered: Dan took all 8 recommendations on 2026-12-08 (question 8: keep the story optional for now). See `gate-3-decisions.md`.
+
 | # | Question | Recommended |
 | --- | --- | --- |
 | 1 | **Card test as proof P1.** OI-08 (platform proof) is still open. `card-test.md` carries the P1 checks, so one run per platform does both. The cards differ from the P1 draft in small ways: a "My rules" section in the brief, a capacity table in the job card output, new chats for steps 2 and 6, and Copilot sends the sheet in chat each run | Yes: the card test doubles as P1 |
@@ -60,7 +62,7 @@ Information only, no decision:
 - The standard data safety text and data check question 2 have sentences over 20 words. They stay word for word (Market Research D15).
 - Half day: slides 1.4, 1.5, 1.8 and 1.9 get 1 extra minute each to fit the spec arc minutes.
 - `kit-m2/job-card-requests.md` is added by the module 2 builder. `kit-m2/capacity-sheet.xlsx` is a filled copy (Q1 2028 asks from `m1-submissions-q4.md`), not a case change.
-- For the planner: spec `inputs.fallback_case` lacks `m1-status-q4`; spec m1 `data_safety` says "pack log", the module uses the capacity sheet as the log.
+- Spec fixed at Gate 3 (2026-12-08): `inputs.fallback_case` now lists `m1-status-q4`; m1 `data_safety` now says "capacity sheet", not "pack log".
 - Gemini `.xlsx` in a skill is supported (skills page, gm-14). The CSV copy stays as the backup.
 - OI-09 (workshop overlap) and OI-14 (names) are open. They do not block this module.
 
@@ -527,7 +529,7 @@ All four cards have the same 6 core steps. Saving is in each card header, not a 
 
 Write your choice on your record sheet.
 
-**Google Sheet option:** each card has its own Google Sheet line. The template link is a placeholder until it exists: [Google Sheet link: added before the card test].
+**Google Sheet option:** each card has its own Google Sheet line. Template link (opens "Make a copy"): https://docs.google.com/spreadsheets/d/1vfWYHsF64JoEM5N7yzMMV71Hj0gZpBwQWpNA-uHo0TI/copy
 
 ### Card: Claude
 Build and save your own agent. Share your screen only when someone is stuck.
@@ -547,7 +549,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 
 Notes: `capacity-sheet.xlsx` is already in knowledge from the build check. No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. It is in **Organization settings**, then **Capabilities**. If the `.xlsx` will not upload, use the CSV copy. Your project opens as one conversation with a Library? Tell the instructor. Claude is moving some projects to a new version.
 
-Google Sheet option: [Google Sheet link: added before the card test]. Work in your copy. Download it as `.xlsx` or CSV. Upload it in chat. A live write by the agent into your Sheet is not verified.
+Google Sheet option: [make a copy of the capacity sheet template](https://docs.google.com/spreadsheets/d/1vfWYHsF64JoEM5N7yzMMV71Hj0gZpBwQWpNA-uHo0TI/copy). Work in your copy. Download it as `.xlsx` or CSV. Upload it in chat. A live write by the agent into your Sheet is not verified.
 
 **Start here with sample data:** Kit: `brief-v1.md`, `job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet.xlsx`. Q3 (step 2): `m1-submissions-q3.md`, `m1-status-q3.csv`. Q4 (step 6): `m1-submissions-q4.md`, `m1-status-q4.csv`. Own work: replace the strategy file with your strategy, OKRs and KPIs. Put your teams and programs in the capacity sheet rows.
 
@@ -575,7 +577,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 
 Notes: `capacity-sheet.xlsx` is already in the project from the build check. For a sheet file with formulas, ChatGPT Work must be on your plan. Work does not run in a project with project-only memory (cg-14). No file in the answer? The brief asks for every table in full in one message. That is fine.
 
-Google Sheet option: [Google Sheet link: added before the card test]. Work in your copy. Download it as `.xlsx` or CSV. Upload it in chat. A live write by the agent into your Sheet is not verified.
+Google Sheet option: [make a copy of the capacity sheet template](https://docs.google.com/spreadsheets/d/1vfWYHsF64JoEM5N7yzMMV71Hj0gZpBwQWpNA-uHo0TI/copy). Work in your copy. Download it as `.xlsx` or CSV. Upload it in chat. A live write by the agent into your Sheet is not verified.
 
 **Start here with sample data:** Same files as the Claude card.
 
@@ -603,7 +605,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 
 Notes: Use the `.txt` copies and the `.xlsx` sheet. Copilot does not take `.md` or CSV as knowledge. Send the `.xlsx` status files (`m1-status-q3.xlsx`, `m1-status-q4.xlsx`). If a chat upload fails, paste the text. For the sheet, paste the text of `capacity-sheet.csv`. If you see **Create documents, charts, and code**, check that it is on. Download any file the agent makes in the same session. Copilot keeps it for that session only.
 
-Google Sheet option: [Google Sheet link: added before the card test]. Work in your copy. Download it as `.xlsx` only. Upload it in chat. A live write by the agent into your Sheet is not verified.
+Google Sheet option: [make a copy of the capacity sheet template](https://docs.google.com/spreadsheets/d/1vfWYHsF64JoEM5N7yzMMV71Hj0gZpBwQWpNA-uHo0TI/copy). Work in your copy. Download it as `.xlsx` only. Upload it in chat. A live write by the agent into your Sheet is not verified.
 
 **No Copilot license or billing?** Your agent cannot read Knowledge files. Do this instead:
 1. Paste all of `copilot-fallback-instructions-m1.txt` into **Instructions**. Add no Knowledge files.
@@ -636,7 +638,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 5 | Add one quality check for what you found under "My rules" in the skill instructions. |
 | 6 | In a new chat, send the Q4 submissions and status export with "/strategy-evidence-agent Run the portfolio pack job". |
 
-Notes: Type **/** in the chat and pick your skill from the list. No **Customize**? Select **More** first. Totals: your skill reports each value. Check the sums in your Google Sheet copy of the capacity sheet: [Google Sheet link: added before the card test]. The sheet formulas do the math. No Sheet yet? Open `capacity-sheet.xlsx` or `.csv` in any spreadsheet tool and check the sums there. A live write by the skill into your Sheet is not verified. Do not turn on Canvas or Deep Research. They do not work in skills (gm-06). If an upload fails, paste the text.
+Notes: Type **/** in the chat and pick your skill from the list. No **Customize**? Select **More** first. Totals: your skill reports each value. Check the sums in your Google Sheet copy of the capacity sheet ([make a copy](https://docs.google.com/spreadsheets/d/1vfWYHsF64JoEM5N7yzMMV71Hj0gZpBwQWpNA-uHo0TI/copy)). The sheet formulas do the math. No Sheet yet? Open `capacity-sheet.xlsx` or `.csv` in any spreadsheet tool and check the sums there. A live write by the skill into your Sheet is not verified. Do not turn on Canvas or Deep Research. They do not work in skills (gm-06). If an upload fails, paste the text.
 
 **Start here with sample data:** Same files as the Claude card.
 

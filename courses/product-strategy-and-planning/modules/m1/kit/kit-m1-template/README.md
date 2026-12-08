@@ -20,7 +20,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 
 Each `.md` file that you load has a `.txt` copy with the same text. Use the `.txt` copies in Copilot. Use either copy on the other platforms.
 
-Google Sheet option: [Google Sheet link: added before the card test]. Make a copy of the capacity sheet template. Work in your copy. Download it as `.xlsx` or CSV (Copilot: `.xlsx` only), then upload it in chat. A live write by the agent into your Sheet is not verified. Gemini: if the Sheet link is not there yet, check the sums in `capacity-sheet.xlsx` or `.csv` in any spreadsheet tool.
+Google Sheet option: [capacity sheet template](https://docs.google.com/spreadsheets/d/1vfWYHsF64JoEM5N7yzMMV71Hj0gZpBwQWpNA-uHo0TI/copy). Make a copy of the capacity sheet template. Work in your copy. Download it as `.xlsx` or CSV (Copilot: `.xlsx` only), then upload it in chat. A live write by the agent into your Sheet is not verified. Gemini: if the Sheet link does not open, check the sums in `capacity-sheet.xlsx` or `.csv` in any spreadsheet tool.
 
 On your own work: replace `strategy-okrs-kpis.md` with your own strategy, OKRs and KPIs. Replace the rows of the capacity sheet with your own teams and programs. Change the [EDIT] line in the brief.
 

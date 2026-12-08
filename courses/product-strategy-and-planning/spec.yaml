@@ -309,7 +309,9 @@ planted_error_fade:   # house rule 13, decision 34
   reveal: The debrief of each lab reveals the error and asks which check or audit found it
   rule: >-
     Each error lives in the case data and passes the agent's own quality checks and hand-off rules, so only the audit
-    finds it. The success check on the lab brief slide is general. The error-specific pass condition is in the debrief only
+    finds it. The success check on the lab brief slide is general. The reveal of the lab error is in the debrief only. The
+    second-sample pass condition is on the step card and the lab brief slide; it names the second-sample error, not the lab
+    error (Gate 3 module 1 D3, Dan 2026-12-08)
 
 module_arc:   # PRD module arc, 40/60 split per module
   steps:
@@ -420,7 +422,7 @@ modules:
       core_path_no_connectors: yes. Upload submissions, status export and capacity sheet
       inputs:
         own_work: Your team plan submissions, a status export and capacity by team for one quarter, with names and spend removed if the tool is not approved
-        fallback_case: "Larkspan: strategy-okrs-kpis, capacity sheet (knowledge); m1-submissions-q3, m1-status-q3 (run); m1-submissions-q4 (run 2); m1-check-sample (check)"
+        fallback_case: "Larkspan: strategy-okrs-kpis, capacity sheet (knowledge); m1-submissions-q3, m1-status-q3 (run); m1-submissions-q4, m1-status-q4 (run 2); m1-check-sample (check)"
       stretch:
         - Compare 2 PM-named funding scenarios ("fund X instead of Y") and show what slips (sp-wf-13; Gate 1 places it here). The PM names both scenarios; the agent does not propose one
         - Turn the job into a custom skill (Claude all plans, ChatGPT business plans, Gemini)
@@ -439,14 +441,16 @@ modules:
         Shown in the debrief only. After the fix, the Q4 flag report names the shared firmware team over capacity, with
         both programs and the total. Work with no clear link is listed, not judged. Counts: case/expected-results.md
       check_sample:
-        when: Debrief, 3 minutes. Learners run it. ChatGPT learners run it in a new chat outside the project (decision f5)
+        when: >-
+          Debrief, 3 minutes. Learners run it. ChatGPT learners run it in a new chat outside the project (decision f5).
+          If the card test shows more than 4 minutes, ChatGPT runs it in a new chat inside the project (Gate 3 m1 D4)
         input: m1-check-sample (a second quarter where a shared test lab is planned in two programs)
         pass_condition: The flag report names the shared test lab with its cross-program total. No funding or ranking line appears. Exact counts in case/expected-results.md
       learner_evidence: [tuned brief (v1 to v2 with the shared-team total check), flag report decisions for Q3, audit findings for 2 shared teams and 3 linked items, fund pause or stop calls with reasons and a note on whether the work or the strategy needs to change]
       data_safety: >-
         Standard note and the 3-question data check card above step 1. Plans hold spend, headcount and unreleased dates.
         Remove names and spend, or use the case, if the tool is not approved. No confidential terms list in this lab (it
-        moves to lab 4). The pack log keeps totals and decisions; decide if it keeps names
+        moves to lab 4). The capacity sheet is the log. It keeps totals and allocations; decide if it keeps names
     agent_growth: Builds the agent. Adds the portfolio pack job
     catch_up_kit: kit-m1-template (start); kit-m2 (end state)
     registry_guard: >-
@@ -1207,7 +1211,7 @@ gate_2_designs:   # Designs Dan asked to see. Both decided at Gate 2 (2026-11-26
       - { minute: "16 to 24", learner_sees: "Step 4. Audit of 2 shared teams and 3 linked items", learner_checks: "Capacity sums and links", learner_decides: "What the audit found" }
       - { minute: "24 to 28", learner_sees: "Step 5. Brief edit", learner_checks: "The new quality check", learner_decides: "The check wording" }
       - { minute: "28 to 33", learner_sees: "Step 6. The Q4 run", learner_checks: "The Q4 pack and flag report", learner_decides: "Fund, pause or stop calls (finished in the debrief)" }
-      - { minute: "debrief, 1 minute", learner_sees: "Log save card: what the pack log keeps", learner_checks: "The log for names, spend and dates", learner_decides: "Keep totals and decisions; delete or keep names, by company rule" }
+      - { minute: "debrief, 1 minute", learner_sees: "Log save card: what the capacity sheet keeps", learner_checks: "The log for names, spend and dates", learner_decides: "Keep totals and decisions; delete or keep names, by company rule" }
     later_labs: >-
       Labs 2 to 5 keep the data check card (about 1 minute; most learners repeat their lab 1 choice) and the log keep
       decision. Lab 4 adds the confidential terms list (about 2 minutes, outside the 6 steps) and the guard line, which the
@@ -1401,6 +1405,7 @@ open_items:   # Only what is still open after Gate 2 answers
     owner: Dan (runs the proof)
     due: Before the modules are built
     status: open
+    note: Gate 3 module 1 D1 (2026-12-08). The lab 1 card test doubles as proof P1. See modules/m1/card-test.md
   - id: OI-04
     item: >-
       Research file fixes, approved by Dan. workflows.yaml sp-wf-07 (scored list), sp-wf-08 (audience notes, Now, Next,
@@ -1427,6 +1432,10 @@ open_items:   # Only what is still open after Gate 2 answers
     owner: Research rerun
     due: Before modules 1 and 2 are built
     status: open
+    note: >-
+      Gate 3 module 1 D5 (Dan, 2026-12-08). Trendslop stays in words only in module 1. Someone with HBR access reads
+      the licensed article before module 1 Gate 4. D6: N21 stays in the slide 1.2 talk track with "fieldwork Q4 2025"
+      said aloud. N21 now has a row in research/evidence-ledger.yaml
   - id: OI-14
     item: >-
       Name check. Quick search 2026-11-26 found no exact match for Brindle RF, Corvane Tooling, Quillfern Pharmacy Group,
