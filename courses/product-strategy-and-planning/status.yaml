@@ -11,7 +11,7 @@ gates:
   gate_3_modules:
     - { module: 1, status: content_approved, approved_on: 2026-12-08, started_on: 2026-11-27, doc: "https://claude.ai/artifact/RYW9xFUvG6FCABmtcc9C4j", card_test: open, note: "Dan approved content (D1 to D8 as recommended; D8 story optional for now). Card test on 4 platforms (doubles as proof P1) still open. If P1 fails on 2 or more platforms, rework lab 1 with Dan yes. Before Gate 4: someone with HBR access reads Trendslop (D5, OI-10). Log: modules/m1/gate-3-decisions.md" }
     - { module: 2, status: in_review, started_on: 2026-12-08, doc: "https://claude.ai/artifact/4HKhFEP1zvJCaz8B7J8iD4", card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
-    - { module: 3, status: drafting, started_on: 2026-12-08, doc: null, card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
+    - { module: 3, status: in_review, started_on: 2026-12-08, doc: "https://claude.ai/artifact/DechTqhE7weMeYFHEG598e", card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
     - { module: 4, status: drafting, started_on: 2026-12-08, doc: null, card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
     - { module: 5, status: in_review, started_on: 2026-12-08, doc: "https://claude.ai/artifact/1KLNSJpJ44FJfKK9pv5vJz", card_test: open, note: "Stage 3 in parallel with module 1 Stage 4 (Dan, decision card 2026-12-08)" }
   gate_4_final_qa:    { status: not_started, approved_on: null, doc: null }

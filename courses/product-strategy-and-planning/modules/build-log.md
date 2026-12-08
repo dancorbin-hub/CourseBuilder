@@ -10,3 +10,4 @@
 | 2026-12-08 09:35 | m2 to m5 | Builder drafts complete. Consistency and verifier reports done. Next: revise once |
 | 2026-12-08 10:30 | m2 | Gate 3 doc published, status in_review. Doc: https://claude.ai/artifact/4HKhFEP1zvJCaz8B7J8iD4. 15 questions (D1 to D15), 10 changes to approved files. Card test open |
 | 2026-12-08 11:00 | m5 | Gate 3 doc published, status in_review. Doc: https://claude.ai/artifact/1KLNSJpJ44FJfKK9pv5vJz. 14 questions (D1 to D14), 8 changes to approved files. Card test open |
+| 2026-12-08 12:00 | m3 | Gate 3 doc published, status in_review. Doc: https://claude.ai/artifact/DechTqhE7weMeYFHEG598e. 10 questions (D1 to D10), 12 changes to approved files. Card test open |
