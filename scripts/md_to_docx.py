@@ -60,10 +60,43 @@ def _shade(cell, hex_color):
     tcPr.append(shd)
 
 
+LINK_RE = re.compile(r"\[([^\[\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def add_hyperlink(par, text, url):
+    """Add a clickable link run. The URL stays out of the text, so a PDF line break cannot split it."""
+    r_id = par.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+                              is_external=True)
+    link = OxmlElement("w:hyperlink")
+    link.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "059CA0")
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rpr.append(color)
+    rpr.append(u)
+    run.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = text
+    t.set(qn("xml:space"), "preserve")
+    run.append(t)
+    link.append(run)
+    par._p.append(link)
+
+
 def add_inline(par, text):
-    """Add text with **bold** and `code` spans."""
-    for tok in re.split(r"(\*\*[^*]+\*\*|`[^`]+`)", text):
+    """Add text with **bold**, `code` and [text](url) spans."""
+    for tok in re.split(r"(\*\*[^*]+\*\*|`[^`]+`|\[[^\[\]]+\]\(https?://[^)\s]+\)|https?://[^\s)]+)", text):
         if not tok:
+            continue
+        m = LINK_RE.fullmatch(tok)
+        if m:
+            add_hyperlink(par, m.group(1), m.group(2))
+            continue
+        if re.fullmatch(r"https?://[^\s)]+", tok):
+            add_hyperlink(par, tok, tok)   # bare URL: keep the text, make it clickable
             continue
         if tok.startswith("**") and tok.endswith("**"):
             par.add_run(tok[2:-2]).bold = True
@@ -86,7 +119,7 @@ def _table(doc, rows):
     # Column widths follow content length, so a "Step" number column stays narrow.
     lens = [max(min(len(r[j]) if j < len(r) else 0, 60) for r in cells) + 4 for j in range(ncol)]
     total_w = 6.7
-    widths = [max(0.6, total_w * l / sum(lens)) for l in lens]
+    widths = [max(0.9, total_w * l / sum(lens)) for l in lens]   # 0.9 in keeps words like "Platform" whole
     scale = total_w / sum(widths)
     widths = [w * scale for w in widths]
     for j, col in enumerate(t.columns):
