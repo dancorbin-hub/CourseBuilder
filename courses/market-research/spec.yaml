@@ -106,7 +106,7 @@ learner_profile:
         - { module: 2, instructions: "Core brief + win/loss job card + driver code book (replaces the module 1 job)", paste_or_upload_in_chat: "CRM export (pasted as text) and win/loss notes" }
         - { module: 3, instructions: "Core brief + weekly feedback job card + tag list (replaces the module 2 job)", paste_or_upload_in_chat: "Week 1, then week 2 feedback. The problem backlog from module 1" }
         - { module: 4, instructions: "Core brief + alternatives map job card + current map (replaces the module 3 job)", paste_or_upload_in_chat: "Evidence pack (driver log, problem backlog, CRM extract)" }
-        - { module: 5, instructions: "Core brief + stakeholder answer job card + past reports (replaces the module 4 job)", paste_or_upload_in_chat: "Problem backlog, driver log, alternatives map, stakeholder questions" }
+        - { module: 5, instructions: "Core brief + stakeholder answer job card (replaces the module 4 job)", paste_or_upload_in_chat: "Problem backlog (alone); then driver log, alternatives map and past reports; then the questions", note: "Past reports in chat, not Instructions: with them, rules 5 and 6 pass 8,000 (m5 Gate 3 change 2, D3, Dan yes 2026-12-08)" }
       logs: The learner keeps each log as a file on their own computer and pastes or uploads it in chat at the next run
       kit: Each catch-up kit includes a fallback instructions text per module, already under 8,000 characters
       backup_if_swap_fails: Keep only the core brief in the instructions. Paste the job card and the knowledge file in chat at the start of each run
@@ -306,7 +306,7 @@ module_arc:   # PRD module arc, 40/60 split per module
     - { step: Live build demo on one platform (this module's extension only), mode: instructor-led }
     - { step: Build pattern and lab brief (goal, data safety, success criteria, planted error warning), mode: instructor-led }
     - { step: Hands-on lab in platform breakout rooms, mode: hands-on }
-    - { step: Debrief, error reveal and "what you do Monday" close (optional). Ends with the 2-step log save card, mode: hands-on }
+    - { step: 'Debrief, error reveal and "what you do Monday" close (optional). Ends with the 2-step log save card. Module 5 has no log save card. The course close saves the brief, the logs and kit-final', mode: hands-on }   # m5 Gate 3 change 5, D9, Dan yes 2026-12-08. Step quoted so the commas do not split it
   arc_minutes_order: [why this matters, live demo, build pattern and lab brief, lab, debrief]
   card_rules: >-
     Critic S5. 6 steps or fewer. One action per step. A step that sends files with a prompt is one action ("Send ...
@@ -820,7 +820,7 @@ modules:
       card_steps:   # 6 or fewer, 1 action each (critic S5). Brief fix after the audit is in the debrief. Same core steps on all 4 platforms
         - Add the answer job card and the past reports to your agent
         - Write your age limit and hand-off rules into the brief
-        - Send your 3 run questions (case Q1, Q2 and Q5) with the prompt "Run the stakeholder answer job"
+        - Send your 3 run questions (case Q1, Q2 and Q5) with the prompt "Run the stakeholder answer job for Q1, Q2 and Q5"   # m5 Gate 3 change 3, D4, Dan yes 2026-12-08
         - Decide to send, change or hold each answer
         - Open each citation in one answer
         - Decide the order and what goes to validation in each segment
@@ -845,7 +845,10 @@ modules:
           problem backlog (Gate 2 decision 9; the case builder adds it, with no change to any planted error or lab
           1 to 4 count)
       stretch:
-        - Share the agent with a stakeholder to ask it directly, where the company allows (not verified)
+        - >-   # m5 Gate 3 change 4, D5 option A, Dan yes 2026-12-08
+          Share the agent with a stakeholder to ask it directly, where the company allows. Share plan on all 4 cards.
+          Share steps on Claude (Team, Enterprise) and ChatGPT from dated vendor docs (2026-11-27), after class, not
+          yet tested by the course team. Copilot and Gemini: plan only (stretch_scope)
       planted_error:
         error: >-
           Old research presented as current. The agent answers from a 2-year-old study for another segment. The
@@ -861,7 +864,7 @@ modules:
         Proposals are by segment and stay proposals until the PM decides. The agent does not write "food service
         buyers want" from the one Food service interview (case: I-105; decision 3 test). Counts:
         case/expected-results.md
-      check_sample: Q4 in m5-stakeholder-questions.md runs in the debrief (3 minutes, "Run Q4 and compare"). Pass condition in case/expected-results.md, lab 5 second sample
+      check_sample: Q4 in m5-stakeholder-questions.md runs in the debrief (3 minutes, "Run Q4 and compare") with the prompt "Run the stakeholder answer job for Q4". Pass condition in case/expected-results.md, lab 5 second sample   # m5 Gate 3 change 3, D4, Dan yes 2026-12-08
       learner_evidence: [send, change or hold decisions for the answers, audit findings for the cited answer, the hand-off rules for what the agent may say, the PM's order and validation decisions by segment]
       data_safety: standard (see data_safety_note). The research store holds customer names and quotes. Share answers only inside approved tools
     agent_growth: Adds the stakeholder answer job and the ranking and validation proposals. The agent now has five jobs

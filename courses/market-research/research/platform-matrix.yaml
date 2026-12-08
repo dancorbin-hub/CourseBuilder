@@ -55,9 +55,12 @@ features:
     limits: Can view members can chat but not edit. Can edit members change instructions and knowledge. No copy or duplicate feature on the page
     use_in_core_lab: "no"
     url: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
-    source_date: approx 2026-11-05 (page says "updated over 2 weeks ago")
-    checked_on: 2026-11-20
-    status: not verified
+    source_date: 2026-11-06 (dateModified; page "Updated over 3 weeks ago" when seen 2026-11-27)
+    checked_on: 2026-11-27
+    status: "verified (doc) for the share steps"
+    screen_names: "Share project (to the right of the project name), name or email, Can view, Can edit, Share, sharing menu, member role, Remove access (project creator only)"
+    share_limits: "Can view sees project contents, knowledge and instructions, and can chat. Each project has its own memory; no doc says if members share it (11817273, dateModified 2026-11-24). Card test row (m5 verifier F2)"
+    verifier_note: "Share stretch rows from the m5 verifier report, m5 Gate 3 change 6, Dan yes 2026-12-08"
     note: Catch-up template. Not usable on Free, Pro, Max or Ultra. A shared Can edit project lets one learner change the template for all, so do not use it for catch-up. Use a catch-up kit (text brief + files) instead
   - id: cl-cl-03
     platform: claude
@@ -137,9 +140,12 @@ features:
     limits: Collaborators 5 (Free), 10 (Go, Plus), 100 (Pro, Business, Enterprise, Edu). Owner and edit members can invite. A member who leaves can copy their chats into a new project named "Copy ..."
     use_in_core_lab: "no"
     url: https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt
-    source_date: approx 2026-11-17 (page says "updated 3 days ago")
-    checked_on: 2026-11-20
-    status: not verified
+    source_date: 'approx 2026-11-24 (page says "Updated: 3 days ago" on 2026-11-27)'
+    checked_on: 2026-11-27
+    status: "verified (doc) for the share steps"
+    screen_names: "Share (sharing pane), name, email or group, chat or edit access, Only those invited or Anyone with a link"
+    share_limits: "Chat access sees chats, files and instructions. All members can view and download files and see the member list. Owners remove members; editors cannot. Workspace owners can remove collaborators and limit or turn off sharing. Collaborators: Free 5, Go and Plus 10, Pro 100, workspace project 100"
+    verifier_note: "Share stretch rows from the m5 verifier report, m5 Gate 3 change 6, Dan yes 2026-12-08"
     note: Catch-up template. No documented way to copy the project instructions and files into the learner's own project. "Copy" on leave copies chats only, as the page describes it. Use a catch-up kit (text brief + files) instead
   - id: cg-03
     platform: chatgpt
@@ -273,8 +279,11 @@ features:
     use_in_core_lab: "no"
     url: https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents
     source_date: 2026-11-16 (ms.date 2026-11-12)
-    checked_on: 2026-11-20
-    status: not verified
+    checked_on: 2026-11-27
+    status: "verified (doc) for the share steps"
+    screen_names: "Share, Add a name, group, or email, Add people panel, Can chat, Can edit, Send notification, Add, role dropdown then Remove, Copy chat link, Org-wide sharing for chat access"
+    share_limits: "Recipients need the license for the agent's capabilities. Groups get Can chat only. Anyone who can use the agent gets answers grounded in uploaded files. No doc says if Can chat users see instructions or files"
+    verifier_note: "Share stretch rows from the m5 verifier report, m5 Gate 3 change 6, Dan yes 2026-12-08. Copilot card gets the share plan only (D5 A)"
     note: Catch-up template. Can chat lets a learner run the template but not extend it. Can edit lets every learner change one shared agent. Neither fits. Use a catch-up kit (text brief + files). Also, learners are often in different tenants from the instructor, so sharing does not work across companies
   - id: mb-06
     platform: copilot
@@ -396,8 +405,11 @@ features:
     use_in_core_lab: "no"
     url: https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html
     source_date: 2026-11-16
-    checked_on: 2026-11-20
-    status: not verified
+    checked_on: 2026-11-27
+    status: "partly verified"
+    screen_names: "Undated Help page (pn_skills) only: Customize > Skills > More > Share skill, email, Viewer or Editor, Send. Remove: the access level, Remove access, Save. Recipient selects Add skill"
+    share_limits: "Dated post (2026-11-16): share from the Skills page, View or Edit, web only, on by default, admin can turn off, follows Drive sharing, Drive files must be shared too. Help page: Viewers see description, instructions and uploaded files; skills with a notebook attached cannot be shared"
+    verifier_note: "Share stretch rows from the m5 verifier report, m5 Gate 3 change 6, Dan yes 2026-12-08. Labels only on the undated page, so the Gemini card gets the share plan only (D5 A, F10 A)"
     note: Best documented catch-up path of the four platforms. A recipient can save an editable copy. Second source, Gemini Apps Help skills page (gm-01) says the same. Cross-company Drive sharing may be blocked by the learner's admin
   - id: gm-05
     platform: gemini
@@ -565,6 +577,6 @@ features_stage3_m1:
     use_in_core_lab: "yes"
     url: https://support.google.com/gemini?p=pn_skills
     source_date: unknown (page shows no date)
-    checked_on: 2026-11-27
+    checked_on: 2026-11-27   # Add files on an existing skill found again (m5 verifier), m5 Gate 3 change 6, Dan yes 2026-12-08
     status: "partly verified"
     verifier_note: "Loaded 2026-11-26 (WebFetch). Labels match the page, but the page has no date, so it fails the dated doc rule. Only '/' has a dated doc: blog.google 'Let skills in Gemini tackle your most repetitive tasks' (2026-09-30). Workspace Updates posts of 2026-09-30 and 2026-11-16 name no skill screen labels. Dan decides (module 1 verifier report F11)"
