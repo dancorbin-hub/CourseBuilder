@@ -769,7 +769,7 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 | `kit-m4/business-case-sheet.xlsx` (run 2 Base values for A-02, A-05, A-07; recalculated) | Knowledge | sheet, not counted | n/a; CSV copy with calculated values |
 | `kit-m4/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet` (copies from `kit-m2`) | Knowledge | 1,365; 2,770 for the `.txt`; sheet | yes |
 | `kit-m4/problem-backlog`, `roadmap` (case copies) | Knowledge | sheets | n/a |
-| `kit-m4/job-card-requests.md`, `request-decision-log` (copies of `kit-m3`, module 2) | Knowledge | 1,495; sheet | yes; `.xlsx` and CSV |
+| `kit-m4/job-card-requests.md`, `request-decision-log` (copies of `kit-m3`, module 2) | Knowledge | 1,499; sheet | yes; `.xlsx` and CSV |
 | `kit-m4/release-plan`, `roadmap-decision-log` (case copies, for module 4) | Knowledge (module 4) | sheets | n/a |
 | `kit-m4/job-card-roadmap.md` (copy of the module 4 draft, `m4/kit/lab-4/`) | Knowledge (module 4) | 1,932 (over the 1,500 budget; module 4 owns it) | yes |
 | `kit-m4/validated-problem-backlog`, `evidence-log`, `m4-change-request-cr-07.md`, `confidential-terms-list.md` (case copies) | Run files or brief text in module 4 | not counted | `confidential-terms-list.txt` yes |

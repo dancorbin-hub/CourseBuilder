@@ -783,7 +783,7 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 | `kit-m5/release-plan.xlsx` | Knowledge | sheet | n/a; CSV copy |
 | `kit-m5/roadmap-decision-log.xlsx` (case log plus RL-2027-07, the decided CR-07) | Knowledge | sheet | n/a; CSV copy |
 | `kit-m5/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet`, `problem-backlog`, `roadmap` (copies from `kit-m2`, no change) | Knowledge | 1,365; 2,770 for the `.txt`; sheets | yes for `.md` |
-| `kit-m5/job-card-requests.md`, `request-decision-log` (copies from module 2 `kit-m3`, no change) | Knowledge | 1,495; sheet | yes for `.md` |
+| `kit-m5/job-card-requests.md`, `request-decision-log` (copies from module 2 `kit-m3`, no change) | Knowledge | 1,499; sheet | yes for `.md` |
 | `kit-m5/job-card-business-case.md`, `business-case.md`, `business-case-sheet` (copies from module 3 `kit-m4`, no change) | Knowledge | 1,500; 2,795 for the `.txt`; sheet | yes for `.md` |
 | `kit-m5/validated-problem-backlog`, `evidence-log`, `m4-change-request-cr-07.md`, `confidential-terms-list.md` (case copies) | Run files and brief text, to rerun job 4 | not counted | `confidential-terms-list.txt` yes |
 | `job-card-outcomes.md`, `outcome-sheet` | Knowledge (module 5) | Not in kit-m5. Lab 5 step 1 adds them from `modules/m5/kit/lab-5/` | n/a |
@@ -804,7 +804,7 @@ Checked against `modules/m5/kit-m5-expected.md` on 2026-12-08. kit-m5 meets ever
 | 1 | Last rule number in brief v5 | 5. "My rules" is the last section |
 | 2 | Rule text and place | Rules 1 to 3: module 3's brief v4, word for word. Rule 2 ends "(the Larkspan PM's choice; on your own work, write yours)." Rule 3 ends "Name the quote, the minimum order, the plan volume and the cost line it affects." Rule 4 (release plan rule) and rule 5 (own-evidence rule): brief. The pass rule and the guard lines: `job-card-roadmap`. The terms list: brief section "Confidential terms", above "My rules" |
 | 3 | Brief v5 count | 3,732 (contract 4,000). Module 5's section 5 check used the earlier 3,593. The module 5 fallback grows by about 139 characters |
-| 4 | Final job cards and logs | `job-card-requests` 1,495, `job-card-business-case` 1,500, `job-card-roadmap` 1,662 (over the 1,500 row 13 limit, question 4). `request-decision-log` from module 2. `roadmap-decision-log` with RL-2027-07 |
+| 4 | Final job cards and logs | `job-card-requests` 1,499, `job-card-business-case` 1,500, `job-card-roadmap` 1,662 (over the 1,500 row 13 limit, question 4). `request-decision-log` from module 2. `roadmap-decision-log` with RL-2027-07 |
 | 5 | Outcome files in kit-m5 | No. Lab 5 step 1 adds them from `lab-5` |
 | 6 | Module 3 change to `business-case.md` | None. The kit-m4 file is the case file (version 3, "Decision: hard tooling commit, 2027-12-15."). Module 3 changed only the sheet (run 2 Base values) |
 
