@@ -1,0 +1,359 @@
+{
+ "slides": [
+  {
+   "id": "O.1",
+   "layout": "Course Cover",
+   "title": "Advanced AI for Product Strategy and Planning"
+  },
+  {
+   "id": "O.2",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Ask AI for a strategy. Get everyone's strategy",
+   "highlight": "everyone's",
+   "items": [
+    "Researchers asked leading AI models for strategic advice across many scenarios.",
+    "The models almost always picked the same trendy option, whatever the context.",
+    "The authors' name for it: trendslop."
+   ],
+   "box": {
+    "label": "SOURCE",
+    "text": "Romasanta, Thomas and Levina, Harvard Business Review, March 2026."
+   },
+   "visual_todo": "Scenario cards with arrows into one AI icon, one identical answer card. No numbers."
+  },
+  {
+   "id": "O.3",
+   "layout": "Blank",
+   "kind": "statement",
+   "title": "If every competitor asks the same model, whose strategy is it?",
+   "highlight": "whose"
+  },
+  {
+   "id": "O.4",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Build, save, reopen",
+   "items": [
+    "Create a Project, an agent or a skill: \"Strategy Evidence Agent\".",
+    "Paste the 3-line starter instruction.",
+    "Upload capacity-sheet.xlsx from kit-m1-template.",
+    "Ask: \"List the columns in the capacity sheet.\"",
+    "Save, close and reopen. Ask again."
+   ],
+   "callout": "Pass: it answers after reopen. Blocked? Change platform or pair with someone.",
+   "visual_todo": "Pass line in a teal box. Four platform tiles: Project (Claude, ChatGPT), agent (Copilot), skill (Gemini)."
+  },
+  {
+   "id": "O.5",
+   "layout": "Blank",
+   "kind": "tiles",
+   "title": "Strategy is where your judgment counts",
+   "highlight": "your judgment",
+   "tiles": [
+    {
+     "head": "The agent",
+     "text": "Gathers. Totals. Traces. Flags."
+    },
+    {
+     "head": "You",
+     "text": "Write the brief. Set checks and hand-off rules. Decide each flag. Audit a sample. Make the call and record why."
+    }
+   ],
+   "callout": "The agent never sets, proposes, ranks or rewrites strategy. It never recommends funding.",
+   "box": {
+    "label": "",
+    "text": "Be great at product management before you are great at AI."
+   },
+   "visual_todo": "Left tile light, gray verbs. Right tile teal. Footer line small, navy."
+  },
+  {
+   "id": "O.6",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Five jobs across your planning year",
+   "highlight": "planning year",
+   "lead": "One agent: the Strategy Evidence Agent.",
+   "items": [
+    "Module 1, quarterly portfolio pack: each quarter.",
+    "Module 2, request decisions: each request batch.",
+    "Module 3, the living business case: before an investment commit.",
+    "Module 4, roadmap refresh and change: at your cadence, often each quarter.",
+    "Module 5, outcome check: each month.",
+    "Planning here means annual and quarterly product planning."
+   ],
+   "visual_todo": "12-month timeline strip: quarterly diamonds (M1, M4), dots (M2), one flag (M3), monthly ticks (M5). Small 5-step ladder icon."
+  },
+  {
+   "id": "O.7",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "What may your plan go into?",
+   "items": [
+    "Your tool: approved for this data?",
+    "Code execution and file creation on?",
+    "Agent or skill creation allowed?",
+    "Copilot knowledge files: license or billing?",
+    "Sharing allowed?",
+    "Connectors: none needed today."
+   ],
+   "callout": "No answer? Use the Larkspan case today. Ask on Monday.",
+   "box": {
+    "label": "YOUR PLANNING DATA",
+    "text": "Spend and headcount, unreleased roadmap and release dates, forecasts, pricing, supplier terms."
+   },
+   "visual_todo": "Two columns: planning data as labeled document icons, tool questions as 5 check boxes. Bottom line in teal."
+  },
+  {
+   "id": "O.8",
+   "layout": "Blank",
+   "kind": "steps",
+   "title": "Three questions before every upload",
+   "highlight": "every upload",
+   "lead": "Data check card",
+   "items": [
+    "Is this tool approved by my company for this data?",
+    "Does my file hold client data, health data, personal data, unreleased roadmap or release dates, forecasts, pricing, supplier terms or non-public financials?",
+    "If 2 is yes and 1 is no, use the Larkspan case or remove names and numbers first."
+   ],
+   "box": {
+    "label": "DATA SAFETY",
+    "text": "Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries."
+   },
+   "visual_todo": "Data safety box on the left, data check card on the right as a small card."
+  },
+  {
+   "id": "1.1",
+   "layout": "Chapter Break",
+   "kind": "bullets",
+   "title": "The quarterly portfolio pack",
+   "lead": "Is the work consistent with the strategy?",
+   "items": [
+    "Build the Strategy Evidence Agent from a template.",
+    "Decide each flag and audit capacity and links.",
+    "Add a check, rerun, and make the fund, pause or stop calls."
+   ],
+   "visual_todo": "Rung icon: rung 1 lit. Small tag: Focus / Product Portfolio. Promise line cut for space (see 1.10 goal)."
+  },
+  {
+   "id": "1.2",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "The pack is stale before the meeting",
+   "highlight": "stale",
+   "items": [
+    "One person stitches team updates by hand.",
+    "The review turns into reconciling numbers, not deciding.",
+    "Leaders say the strategy is clear. Few can show the work links to it.",
+    "Team submissions, status export, capacity, then a checked pack."
+   ],
+   "visual_todo": "Last line as a strip: three input icons (submissions, tracker, capacity sheet), then a pack icon with a check. No figures."
+  },
+  {
+   "id": "1.3",
+   "layout": "Blank",
+   "kind": "tiles",
+   "title": "Strategy stays a forced choice. Yours",
+   "highlight": "Yours",
+   "tiles": [
+    {
+     "head": "You give the agent",
+     "text": "Your strategy overview, your OKRs, your KPIs."
+    },
+    {
+     "head": "The agent shows",
+     "text": "Where money and teams go, by objective. Work with no clear link, listed, not judged."
+    },
+    {
+     "head": "You decide",
+     "text": "Fund, pause or stop. Change the work, or change the strategy."
+    }
+   ],
+   "visual_todo": "Arrows between tiles. Small gray label over the middle tile: Strategy consistency check."
+  },
+  {
+   "id": "1.4",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Plans that touch each other",
+   "items": [
+    "Hardware programs share firmware teams, test labs and suppliers.",
+    "A delay in one program spreads to others.",
+    "Internal platforms serve many teams at once."
+   ],
+   "callout": "Larkspan Systems: 5 programs, 5 teams, 1 internal platform (Fleet Data Platform).",
+   "visual_todo": "Five program boxes linked to shared team boxes below. Highlight no team. Case strip in teal, not orange."
+  },
+  {
+   "id": "1.5",
+   "layout": "1_prompt",
+   "kind": "bullets",
+   "title": "Build the Strategy Evidence Agent from the template",
+   "lead": "Running example: Larkspan Systems, Q3 team submissions (5 programs).",
+   "visual_todo": "Claude logo. Small list of the 4 kit files: brief, job card, strategy file, capacity sheet."
+  },
+  {
+   "id": "1.6",
+   "layout": "Blank",
+   "kind": "tiles",
+   "title": "Read the consistency section, then the flags",
+   "highlight": "then the flags",
+   "tiles": [
+    {
+     "head": "1. Pack table",
+     "text": "Status, ask and link for each program."
+    },
+    {
+     "head": "2. Strategy consistency",
+     "text": "Q3 asks by objective: O1 USD 910 thousand. O2 USD 3,000 thousand. O3 USD 0. No link USD 640 thousand."
+    },
+    {
+     "head": "3. Flag report",
+     "text": "P-03 status differs from the tracker. P-04 states no link. \"PM decides.\""
+    }
+   ],
+   "visual_todo": "Cropped mock of demo output: four objective bars (O3 empty, No link gray), two flag rows with blank PM decides column. No capacity table."
+  },
+  {
+   "id": "1.7",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "One turn of the loop in lab 1",
+   "highlight": "lab 1",
+   "items": [
+    "Brief, checks and hand-off rules (from the template).",
+    "Run Q3 (step 2). Decide each flag (step 3).",
+    "Audit 2 shared teams and 3 links (step 4).",
+    "Add one check (step 5).",
+    "Run Q4 (step 6).",
+    "Make the call and record why (debrief)."
+   ],
+   "visual_todo": "Straight left-to-right track, lab steps 1 to 6 under it. Audit and Add one check in orange. Return arrow to Brief: \"every quarter\"."
+  },
+  {
+   "id": "1.8",
+   "layout": "Blank",
+   "kind": "steps",
+   "title": "The hand-off rule stops before the call",
+   "highlight": "before the call",
+   "items": [
+    "A status that differs from the source system: flag it.",
+    "Work with no clear link to a stated objective: list it. Do not judge it.",
+    "Would recommend funding, ranking or a strategy change: stop. Hand it to the PM."
+   ],
+   "callout": "You set the rules in the brief.",
+   "visual_todo": "Vertical stop line: left \"Agent: evidence\" (gray), right \"PM: the call\" (teal). Rule 3 on the line with a stop icon."
+  },
+  {
+   "id": "1.9",
+   "layout": "Blank",
+   "kind": "steps",
+   "title": "Data check before you upload a plan",
+   "items": [
+    "Is this tool approved by my company for this data?",
+    "Does my file hold client data, health data, personal data, unreleased roadmap or release dates, forecasts, pricing, supplier terms or non-public financials?",
+    "If 2 is yes and 1 is no, use the Larkspan case or remove names and numbers first."
+   ],
+   "callout": "Plans hold spend, headcount and unreleased dates. Your pack and sheet keep them.",
+   "visual_todo": "Enlarged data check card. Bottom line in teal, not orange. Plan icon with spend, headcount, dates tags."
+  },
+  {
+   "id": "1.10",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Lab 1: The quarterly portfolio pack",
+   "lead": "Goal: hand the pack to an agent. Manage it by its checks and flags.",
+   "items": [
+    "Data check card first, then add the kit.",
+    "Run Q3.",
+    "Decide each flag.",
+    "Audit 2 shared teams and 3 links.",
+    "Add one check.",
+    "Run Q4 in a new chat."
+   ],
+   "callout": "This batch has one planted AI error. Find it in your audit.",
+   "visual_todo": "Small bottom right: Full steps: your step card in the workbook. Right column: pass check (4 lines) and second sample line from module.md 1.10. Script cannot draw two columns."
+  },
+  {
+   "id": "1.11",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Lab 1: The quarterly portfolio pack",
+   "lead": "Build and save your own agent. Share your screen only when someone is stuck.",
+   "items": [
+    "Data check, add the kit: 0 to 6. Half day 0 to 8.",
+    "Q3 run: 6 to 10. Half day 8 to 12.",
+    "Decide each flag: 10 to 16. Half day 12 to 18.",
+    "Audit: 16 to 24. Half day 18 to 27.",
+    "Add your check: 24 to 28. Half day 27 to 31.",
+    "Q4 run, new chat: 28 to 33. Half day 31 to 38."
+   ],
+   "visual_todo": "Timeline bar with 7 blocks (data check 0 to 2 split out; fast-start card note). Rooms by platform as 4 small tiles."
+  },
+  {
+   "id": "1.12",
+   "layout": "debrief",
+   "kind": "questions",
+   "title": "What did your team totals show?",
+   "highlight": "team totals",
+   "items": [
+    "Which 2 teams did you total?",
+    "What did the pack say about their capacity?",
+    "Which check or audit found the error?"
+   ],
+   "callout": "Firmware team, Q3: P-01 100 + P-02 100 = 200 percent. 24 FTE asked, 12 available. Every per-program check passed.",
+   "visual_todo": "Reveal on click: two 100 bars stacked to 200 against a line at 100."
+  },
+  {
+   "id": "1.13",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Test the tuned brief on a new quarter",
+   "items": [
+    "New chat on your tuned agent.",
+    "Send m1-check-sample.md with \"Run the portfolio pack job\".",
+    "Compare with the pass condition at the end of your step card."
+   ],
+   "box": {
+    "label": "CHATGPT",
+    "text": "A new chat outside the project (your card says how)."
+   },
+   "visual_todo": "Small image of the card's pass condition box."
+  },
+  {
+   "id": "1.14",
+   "layout": "debrief",
+   "kind": "questions",
+   "title": "Fund, pause or stop. Change the work or the strategy",
+   "lead": "The Q4 flags are yours. Your calls:",
+   "items": [
+    "Fund, pause or stop?",
+    "Where does the Firmware team go next quarter?",
+    "Does the work need to change, or the strategy?"
+   ],
+   "callout": "Firmware team at 150 percent (P-01 90 + P-02 60). P-02 status differs from the tracker. P-04 link names only \"O2\".",
+   "visual_todo": "Move flags to the top as 3 flag cards with blank PM decides fields. No agent icon."
+  },
+  {
+   "id": "1.15",
+   "layout": "Blank",
+   "kind": "statement",
+   "title": "Take last quarter's plan. Total each shared team across all programs before the next review.",
+   "highlight": "Total each shared team",
+   "lead": "Monday: total your shared teams",
+   "visual_todo": "Calendar icon with Monday."
+  },
+  {
+   "id": "1.16",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Decide what the capacity log keeps",
+   "lead": "Your card has the steps for your platform.",
+   "items": [
+    "Decide what the log keeps and delete the rest.",
+    "Replace the old capacity sheet in your agent's knowledge with the one from your Q4 run."
+   ],
+   "visual_todo": "Small platform row: Claude, ChatGPT, Copilot, Gemini."
+  }
+ ]
+}

@@ -63,6 +63,33 @@ def step_cards(body):
     return intro, cards
 
 
+def xlsx_pointer(path, folder):
+    """One line for a binary sheet: say 'formulas' only if it has some, and name a Sheet only if the README links one."""
+    name = os.path.basename(path)
+    stem = os.path.splitext(name)[0]
+    has_formulas = False
+    try:
+        import openpyxl
+        wb = openpyxl.load_workbook(path)
+        has_formulas = any(isinstance(c.value, str) and c.value.startswith("=")
+                           for ws in wb for row in ws.iter_rows() for c in row)
+    except Exception:
+        pass
+    parts = ["Spreadsheet file. Get %s from the learner kit." % name]
+    if has_formulas:
+        parts.append("It holds the formulas.")
+    if os.path.exists(os.path.join(folder, stem + ".csv")):
+        parts.append("A CSV copy is also in the kit.")
+    readme = os.path.join(folder, "README.md")
+    if os.path.exists(readme):
+        words = stem.replace("-", " ").lower()
+        for line in open(readme, encoding="utf-8"):
+            if "docs.google.com" in line and words in line.lower():
+                parts.append("A Google Sheet template link is in the kit notes above.")
+                break
+    return " ".join(parts)
+
+
 def kit_block(doc, folder, title):
     files = sorted(f for f in glob.glob(os.path.join(folder, "*")) if not f.endswith(".txt") or "fallback" in f)
     doc.add_heading(title, 2)
@@ -74,6 +101,10 @@ def kit_block(doc, folder, title):
             continue
         name = os.path.basename(f)
         doc.add_heading(name, 3)
+        if name.endswith((".xlsx", ".xls")):
+            # Binary spreadsheet: do not print it. Point to the kit file (it holds the formulas).
+            doc.add_paragraph(xlsx_pointer(f, folder))
+            continue
         txt = open(f, encoding="utf-8").read()
         if name.endswith(".md") and "record-sheet" in name:
             M.add_markdown(doc, txt, shift=2)

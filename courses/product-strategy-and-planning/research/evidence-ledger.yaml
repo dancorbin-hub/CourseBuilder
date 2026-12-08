@@ -343,6 +343,36 @@ entries:
       plans, unannounced roadmaps). Market Research verifier: 222 companies, data through 2025, report says "AI
       interactions" not "data movements". Data-loss-prevention vendor
 
+  # ---------- Added at Gate 3, module 1 (D6, Dan 2026-12-08). Copied from rerun-track-3.md ----------
+
+  - id: N21
+    claim: >-
+      State of Product Management 2026. 60.2% name leadership escalations or new directives as a factor that most often overrides
+      their prioritization framework (multi-select). Priorities change after agreement at 3.3 of 5 on average. Top roadmap
+      misalignment causes: resource or capacity limits 49.2%, short-term priority shifts 47.5%. 72.2% spend 25% or less of their
+      time on product strategy. Three time sinks: stakeholder alignment and decision making; data, research and insight synthesis;
+      prioritization and shifting scope (no percentages)
+    type: statistic
+    source: State of Product Management 2026, Product-Led Alliance, sponsored by ProductPlan (PDF)
+    vendor: true
+    url: https://3434168.fs1.hubspotusercontent-na1.net/hubfs/3434168/SPM26/State%20of%20Product%20Management%202026_Final.pdf
+    source_date: 2026 (no exact date; cited by a PLA article dated 2026-03-11)
+    checked_on: 2026-11-22
+    age_flag: false
+    status: verified
+    verifier_note: >-
+      Opened 2026-11-22 (full PDF text). Confirmed: nearly 250 product professionals, Q4 2025 fieldwork (p. 6), 56.7% individual contributors and 43.3% leaders (p. 22), industries (p. 28), 20.1% under 50 people (p. 23), 60.2% multi-select override answer (p. 52), 3.3 of 5 (p. 51), 49.2% and 47.5% (p. 35), 72.2% (p. 39), three time sinks (pp. 44 to 45). Correction on who made it: PLA team wrote it and ProductPlan is the sponsor (p. 106), but p. 6 calls it "ProductPlan eleventh annual State of Product Management report". Cite as Product-Led Alliance and ProductPlan. No publish date, method, response rate or weighting found. p. 55 has a separate set of three prioritization time sinks; do not mix them up. Rule 4: published 2026, fieldwork Q4 2025, Dan decides
+    note: >-
+      Primary for N5 and W3; they are one source, not two. Population: product professionals, 56.7% individual contributors and
+      43.3% leaders; industries IT and services 23.8%, software 17.6%, financial services 10.3%, manufacturing 9%; hardware not a
+      category; 20.1% at firms under 50 people. Sample: nearly 250. Period: fieldwork Q4 2025 (Dan decides under rule 4). Method:
+      online survey, eleventh annual edition, multi-select and 1 to 5 scale questions, open-text themes; no sampling frame,
+      response rate or weighting stated. Vendor sponsored. Page numbers from a text extract: pp. 6, 22 to 24, 28, 35, 39 to 40,
+      44 to 45, 51, 52. No figure on roadmap update frequency
+    gate_3_use: >-
+      Module 1, slide 1.2 talk track only: 72.2% spend 25% or less of their time on product strategy. Always say
+      "fieldwork Q4 2025" aloud and name the vendor sponsor. Gate 1 decision i; Gate 3 module 1 D6
+
 dropped:
   - item: Atlassian State of Product 2026 (1,000+ product professionals, US, France, Germany)
     url: https://www.atlassian.com/blog/announcements/state-of-product-2026
