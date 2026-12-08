@@ -14,7 +14,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | 2 | `job-card-portfolio-pack.md` | Job 1 (no change since module 1) | Knowledge | 1,365 | yes |
 | 3 | `job-card-requests.md` | Job 2: the request job (no change since module 2) | Knowledge | 1,495 | yes |
 | 4 | `job-card-business-case.md` | Job 3: the business case job (no change since module 3) | Knowledge | 1,500 | yes |
-| 5 | `job-card-roadmap.md` | Job 4: roadmap refresh and change | Knowledge | 1,932 | yes |
+| 5 | `job-card-roadmap.md` | Job 4: roadmap refresh and change | Knowledge | 1,662 | yes |
 | 6 | `strategy-okrs-kpis.md` | Larkspan 2028 strategy, OKRs and KPIs (no change) | Knowledge | 2,770 for the `.txt` | yes |
 | 7 | `capacity-sheet.xlsx` (+ `.csv`) | Capacity sheet, Q1 2028 asks (no change since `kit-m2`) | Knowledge | sheet | yes |
 | 8 | `problem-backlog.xlsx` (+ `.csv`) | Problem backlog with evidence order (no change) | Knowledge | sheet | yes |
@@ -27,7 +27,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | 15 | `job-card-outcomes.md` | Job 5 | Knowledge (module 5) | 1,495 | no: lab 5 step 1 adds it from `lab-5` |
 | 16 | `outcome-sheet.xlsx` (+ `.csv`) | Outcome sheet | Knowledge (module 5) | sheet | no: lab 5 step 1 adds it from `lab-5` |
 | | `lab-4-roadmap-decisions.md` | The lab 4 flag reports and the Larkspan PM's call on CR-07 | Keep on your computer | 2,508 | yes |
-| | `copilot-fallback-instructions-m4-v5.txt` | Brief v5, the roadmap job card and the release plan in one text, to rerun job 4 | Copilot Instructions, no-license learners only | 6,849 (limit 8,000) | yes |
+| | `copilot-fallback-instructions-m4-v5.txt` | Brief v5, the roadmap job card and the release plan in one text, to rerun job 4 | Copilot Instructions, no-license learners only | 6,579 (limit 8,000) | yes |
 | | `validated-problem-backlog`, `evidence-log` (`.xlsx` + `.csv`), `m4-change-request-cr-07.md`, `confidential-terms-list.md` (+ `.txt`) | Lab 4 run files and the terms list (copies of the case files), to rerun job 4 | Send in chat. Not knowledge, not counted | not counted | yes |
 
 Knowledge files after module 4: 14, counting the instructions. Module 5 adds 2: 16 at the end. Course limit: 20 on ChatGPT Plus and Copilot.

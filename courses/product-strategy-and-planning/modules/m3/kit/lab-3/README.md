@@ -31,6 +31,13 @@ Rebuilt from `kit-m3`? The business case and the sheet are already in your agent
 | Step 6 (run 2): the Q4 evidence and the pack again | `m3-evidence-q4.md`, `m3-source-pack.md`, `m3-tooling-quote.md` |
 | After class: the check sample | `m3-check-sample.md` |
 
+## Plain words in the case files
+
+- Hard tooling: the steel mold that makes a plastic part. The company pays for it once.
+- Bridge tooling: a cheaper, short-life mold. It makes early units before the hard tooling is ready.
+- First sample: the first parts made with the new mold. The buyer checks them before full production.
+- Set: one enclosure and its seals, the parts for one probe.
+
 ## Rules you set
 
 The job card holds the Larkspan PM's choices: evidence older than 180 days goes to the flag report, and the run date is 2027-11-02 unless the evidence file gives one. The Low, Base and High values are in the sheet. These are one PM's choices, not standards. On your own work, write yours. If your run date is today, delete the case date.

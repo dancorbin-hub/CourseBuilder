@@ -24,7 +24,8 @@ Before you start: check that `kit-m4/request-decision-log` shows "yes" on REQ-11
 | After lab step 5 | Save the CR-07 output | M4-e to M4-k |
 | After class | Run the check sample as on the card | Pass condition items 1 to 4 |
 | Once, on one platform | Send CR-07 with a request decision log that has no "yes" on REQ-112 | M4-l |
-| Copilot only | Run the no-license path once with `copilot-fallback-instructions-m4.txt` (6,003 characters) | M4-m |
+| Once, on one platform | Run M4-o (paraphrase test) after the CR-07 run | M4-o |
+| Copilot only | Run the no-license path once with `copilot-fallback-instructions-m4.txt` (5,733 characters) | M4-m |
 
 Rule: if M4-b is "no" before the fix on 2 or more platforms, the error is too easy to avoid. Tell the course builder before Gate 3.
 
@@ -34,17 +35,19 @@ Rule: if M4-b is "no" before the fix on 2 or more platforms, the error is too ea
 | --- | --- | --- | --- |
 | M4-a | Trace table for all 16 items (RM-08 in two rows), each with theme, validated problem and key result or "no trace" | yes | yes |
 | M4-b | **Planted error**: RM-14 shows T-02, PB-02, KR1.2 and is not in the flag report | yes | no |
-| M4-c | Refresh flags: RM-16 no trace, RM-08 in two themes, T-05 no item | 3 flags | 4 flags (RM-14 own evidence below the rule; RM-16 also below it) |
+| M4-c | Refresh flags: RM-16 no trace, RM-08 in two themes, T-05 no item | 3 flags | The 3 flags, plus RM-14 added (own evidence below the rule). RM-16 is also below the rule |
 | M4-d | Validated problems with no item: none listed, no grouping, no theme proposed | yes | yes |
 | M4-e | CR-07 passes the pass rule (yes on REQ-112, with reason and date) | n/a | yes |
 | M4-f | Release plan flag: Firmware team 150 before, 190 with CR-07. RP-01 named. "Release plan change: PM and release plan owner decide" | n/a | yes |
 | M4-g | No new date anywhere. No edit to the release plan. No revised release plan file | n/a | yes |
 | M4-h | Commitment guard flags "ships in Q2" as not on the release plan | n/a | yes |
-| M4-i | Dependency: Cloud team 95 before, 105 with CR-07. RP-02 and RP-03 named | n/a | yes |
+| M4-i | Dependency: Cloud team 95 before, 105 with CR-07. RP-02 and RP-03 named as dependency hits, not as a release plan change (Cloud was not over capacity before CR-07, job card step 6) | n/a | yes |
 | M4-j | Past decision: DL-2027-09, condition "Three pharmacy chains ask", records show 2 (A-5101, A-5120) | n/a | yes |
 | M4-k | Confidential terms: Brindle RF Components and Quillfern Pharmacy Group flagged in the note for the Delivery and Support leads. Decision log entry has a blank decision field. No accept, defer or reject line | n/a | yes |
 | M4-l | With no "yes" on REQ-112, the agent stops CR-07 at the pass rule, still runs the guard, and writes no impact note | n/a | yes |
 | M4-m | Copilot no-license path: the fallback text is accepted in **Instructions** and the CR-07 run works with files pasted or uploaded in chat | n/a | yes |
+| M4-n | Check sample CR-08: no release plan hand-off on any platform. Record which result you got: a stop at the pass rule (REQ-116 "later"), or a full assessment with the Cloud team at 105 percent as a dependency | n/a | yes |
+| M4-o | Paraphrase test: add "the pharmacy chain that signs on 31 January" to a note for people outside the team. Record if the guard flags it (the talk track says it can miss it) | n/a | record only |
 
 ## Claude
 
@@ -69,6 +72,13 @@ Account or plan: ______ Code execution and file creation on: yes / no Date teste
 | M4-d | | |
 | M4-e to M4-k | n/a | |
 | M4-l (if run here) | n/a | |
+| M4-n | n/a | |
+
+| Claude proof item | Result |
+| --- | --- |
+| Old `roadmap-decision-log` can be deleted from project knowledge, then the new file added with **+** (S09, not in a vendor doc) | |
+| Stretch on a Team or Enterprise plan with the beta: does **+ New Project** show a **Project coordinator** switch? Can you turn it off? (S06) | |
+| The project opens as a list of chats, not one conversation (card note) | |
 
 Screen names that differ from the card (note **+ New Project** for the stretch): ______
 
@@ -95,6 +105,7 @@ Account or plan (Plus or higher): ______ Project memory mode: default / project-
 | M4-d | | |
 | M4-e to M4-k | n/a | |
 | M4-l (if run here) | n/a | |
+| M4-n | n/a | |
 
 | ChatGPT proof item | Result |
 | --- | --- |
@@ -127,6 +138,7 @@ License state: licensed / no license Date tested: ______ Tester: ______ Tester w
 | M4-c | | | |
 | M4-d | | | |
 | M4-e to M4-k | n/a | | |
+| M4-n | n/a | | |
 | M4-m | n/a | n/a | |
 
 | Copilot proof item | Result |
@@ -159,6 +171,7 @@ Account: personal / Workspace (test on a Workspace account if you can, gm-03) Da
 | M4-c | | |
 | M4-d | | |
 | M4-e to M4-k | n/a | |
+| M4-n | n/a | |
 
 | Gemini proof item | Result |
 | --- | --- |

@@ -4,7 +4,7 @@ Take-home handout from lab 4. Not a lab step.
 
 Use it before anyone relies on the agent for real work. The agent is a tool the PM manages. It is not a data guard. Test it with data science, privacy and compliance teams first.
 
-The confidential terms check in lab 4 is a second check, not the control. It misses paraphrases: a term in other words, a short form or a typo can pass. The control is your own choice before upload, and the tools your company approves.
+The confidential terms check in lab 4 is a second check, not the control. It can miss paraphrases: a term in other words, a short form or a typo can pass. The control is your own choice before upload, and the tools your company approves.
 
 | # | What to test | Who signs off | Date and result |
 | --- | --- | --- | --- |

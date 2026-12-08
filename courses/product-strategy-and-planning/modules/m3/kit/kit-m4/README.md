@@ -20,7 +20,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | `roadmap.xlsx` (+ `.csv`) | Copy of the case file (no change) | Knowledge | not counted (sheet) |
 | `job-card-business-case.md` | Job 3: the business case job (no change in lab 3: the lab 3 rule is in the brief) | Knowledge | 1,500 |
 | `business-case.md` | Probe X business case, version 3, the plan and the outcome path (no change) | Knowledge | 2,795 for the `.txt` |
-| `business-case-sheet.xlsx` (+ `.csv`) | The live assumption register after run 2: Base values for A-02, A-05 and A-07 from the Q4 evidence. Low and High did not change. Formulas kept | Knowledge | not counted (sheet) |
+| `business-case-sheet.xlsx` (+ `.csv`) | The live assumption register after run 2: Base values for A-02, A-05 and A-07 from the Q4 evidence. Low and High did not change. Formulas kept. The old run 1 values are in `lab-3-case-decisions.md` | Knowledge | not counted (sheet) |
 | `job-card-roadmap.md` | Job 4: the roadmap job | Knowledge | 1,932. Copy of the module 4 draft (`m4/kit/lab-4/`, 2026-12-08) |
 | `release-plan.xlsx` (+ `.csv`) | Copy of the case file, for module 4 | Knowledge | not counted (sheet) |
 | `roadmap-decision-log.xlsx` (+ `.csv`) | Copy of the case file, for module 4 | Knowledge | not counted (sheet) |

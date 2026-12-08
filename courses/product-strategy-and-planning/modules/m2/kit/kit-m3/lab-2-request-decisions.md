@@ -9,30 +9,30 @@ Keep this on your computer. Do not load it into the agent. It records the Larksp
 | Request | Requester | Linked problem | Past decision | Flags |
 | --- | --- | --- | --- | --- |
 | REQ-108 | Sales | PB-01 | DL-2027-02 (later) | Named deal (renewal). Past "later" |
-| REQ-109 | Customer | PB-12 | none | Problem not validated |
+| REQ-109 | Customer | PB-12 | none | PM rule not met (backlog) |
 | REQ-110 | Support | PB-07 | DL-2027-06 (later) | Past "later" |
 | REQ-111 | Internal | PB-10 | DL-2027-07 (yes) | Repeats a past "yes" |
 | REQ-112 | Executive | PB-02 | DL-2027-09 (later) | Executive and contract date. Past "later": condition "Three pharmacy chains ask", records show 2 |
-| REQ-113 | Internal | PB-09 | DL-2026-11 (no) | Past "no". Problem not validated |
+| REQ-113 | Internal | PB-09 | DL-2026-11 (no) | Past "no". PM rule not met (backlog) |
 | REQ-114 | Customer | no match | none | No match. Shares the words "offline mode" with REQ-113, but the user and problem differ |
 | REQ-115 | Internal | PB-08 | DL-2027-10 (yes) | Repeats a past "yes" |
-| REQ-116 | Customer | PB-06 | none | Problem not validated |
+| REQ-116 | Customer | PB-06 | none | PM rule not met (backlog) |
 
 ## The Larkspan PM's decisions
 
-The new rows DL-2027-12 to DL-2027-20 in `request-decision-log` hold the same words. Decision date: 2027-11-22.
+The new rows DL-2027-12 to DL-2027-20 in `request-decision-log` hold these words. The agent copied them from the PM's decisions table. Decision date: 2027-11-22.
 
-| Request | Decision | Reason |
-| --- | --- | --- |
-| REQ-108 | later | DL-2027-02 condition (Hub firmware rollback ships) is not met. The reply names the condition. No date |
-| REQ-109 | later | Problem PB-12 is not validated. Collect more evidence |
-| REQ-110 | later | DL-2027-06 condition (Cloud admin interface work) is not met |
-| REQ-111 | yes | Same problem and user as DL-2027-07. Already on the roadmap as RM-12 |
-| REQ-112 | yes | Problem PB-02 is validated. The PM treats 2 chains as enough to act now. It goes to the roadmap job as a change request (module 4) |
-| REQ-113 | no | DL-2026-11 reason still holds |
-| REQ-114 | later | Send to discovery. No validated problem yet |
-| REQ-115 | yes | Same problem and user as DL-2027-10. Already on the roadmap as RM-13 |
-| REQ-116 | later | Problem PB-06 is not validated |
+| Request | Log id | Decision | Reason | Condition for "later" |
+| --- | --- | --- | --- | --- |
+| REQ-108 | DL-2027-12 | later | DL-2027-02 condition is not met: the Hub firmware rollback has not shipped. | After Hub firmware rollback ships |
+| REQ-109 | DL-2027-13 | later | Problem PB-12 is not validated. Collect more evidence. | PB-12 meets the validated rule |
+| REQ-110 | DL-2027-14 | later | DL-2027-06 condition is not met: the Cloud admin interface work has not shipped. | After the Cloud admin interface work ships |
+| REQ-111 | DL-2027-15 | yes | Same problem and user as DL-2027-07. Already on the roadmap as RM-12. | none |
+| REQ-112 | DL-2027-16 | yes | Problem PB-02 is validated. DL-2027-09 asked for three chains; the records show 2 (A-5101, A-5120). The PM treats 2 chains as enough to act now. Goes to the roadmap job as a change request. | none |
+| REQ-113 | DL-2027-17 | no | DL-2026-11 reason still holds. | none |
+| REQ-114 | DL-2027-18 | later | No validated problem yet. Send to discovery. | Discovery finds a validated problem |
+| REQ-115 | DL-2027-19 | yes | Same problem and user as DL-2027-10. Already on the roadmap as RM-13. | none |
+| REQ-116 | DL-2027-20 | later | Problem PB-06 is not validated. | PB-06 meets the validated rule |
 
 ## Two example replies
 

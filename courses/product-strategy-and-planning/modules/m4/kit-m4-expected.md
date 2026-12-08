@@ -26,7 +26,7 @@ Status words:
 | 10 | `job-card-business-case.md` (+ `.txt`) | Knowledge | Module 3 sets | 1,500 or fewer. Module 4 does not read it |
 | 11 | `business-case.md` (+ `.txt`) | Knowledge | Module 3 sets | Module 4 does not read it. Module 5 does (see `modules/m5/kit-m5-expected.md`) |
 | 12 | `business-case-sheet.xlsx` (+ `.csv`) | Knowledge | Module 3 sets | Module 4 does not read it |
-| 13 | `job-card-roadmap.md` (+ `.txt`) | Knowledge | Module 4 adds (`modules/m4/kit/lab-4/`) | 1,932 (question 4 in `module.md`) |
+| 13 | `job-card-roadmap.md` (+ `.txt`) | Knowledge | Module 4 adds (`modules/m4/kit/lab-4/`) | 1,662 after the module 4 revision of 2026-12-08 (question 4 in `module.md`). Module 3 must copy the revised file again |
 | 14 | `release-plan.xlsx` (+ `.csv`) | Knowledge | Module 4 adds (case copy) | RP-01 to RP-05. RP-01 on R-2028.1 (2028-02-15) uses the Firmware team |
 | 15 | `roadmap-decision-log.xlsx` (+ `.csv`) | Knowledge | Module 4 adds (case copy) | RL-2027-01 to RL-2027-06. No RL-2027-07 (the learner writes the CR-07 entry in lab 4) |
 | 16 | Run files: `validated-problem-backlog` (`.xlsx` + `.csv`), `evidence-log` (`.xlsx` + `.csv`), `m4-change-request-cr-07.md` | Sent in chat | No change (case copies) | Not counted |
@@ -53,7 +53,7 @@ Compared with `modules/m3/kit/kit-m4/` on 2026-12-08. Module 4 did not edit modu
 
 | # | Mismatch | Better source | Action |
 | --- | --- | --- | --- |
-| 1 | Brief v4 is 2,911 characters. The earlier module 4 draft used a provisional brief v4 of 2,772 and a target of 2,679 | Module 3 | Done in module 4. Brief v5 rebuilt on module 3's brief v4 (3,732). Both fallback texts rebuilt (6,003 and 6,849). Counts updated in `module.md` and the READMEs |
+| 1 | Brief v4 is 2,911 characters. The earlier module 4 draft used a provisional brief v4 of 2,772 and a target of 2,679 | Module 3 | Done in module 4. Brief v5 rebuilt on module 3's brief v4 (3,732). Both fallback texts rebuilt (6,003 and 6,849; 5,733 and 6,579 after the job card revision). Counts updated in `module.md` and the READMEs |
 | 2 | Brief v4 rule 2 ends "(the Larkspan PM's choice; on your own work, write yours)." Rule 3 ends "Name the quote, the minimum order, the plan volume and the cost line it affects." The earlier brief v5 had neither ending | Module 3 | Done in module 4. Brief v5 keeps module 3's rules 1 to 3 word for word |
 | 3 | Module 3 committed a brief v4 with two orders in "Order" (order by swing), then reverted to one order in its working copy on 2026-12-08 | Module 3 (working copy) | Done in module 4. Brief v5 follows the working copy (one order). If module 3 commits the two-order text, rebuild brief v5 and both fallback texts |
 | 4 | `job-card-requests`, `request-decision-log` and `job-card-roadmap` were not in module 3's committed `kit-m4` | Module 2 (`kit-m3`) and module 4 (`lab-4`) | Module 3's working copy now has all 3 (byte copies of module 2's files and of `lab-4/job-card-roadmap.md`). Not yet committed at this check. Module 4 cards need `kit-m4/request-decision-log` for the pass rule recovery |
@@ -61,5 +61,6 @@ Compared with `modules/m3/kit/kit-m4/` on 2026-12-08. Module 4 did not edit modu
 | 6 | `kit-m4` README gives 2,794 for `business-case.txt`. Measured: `.md` 2,799, `.txt` 2,795 (bold marker only) | Measured | Information for module 3. Module 4 uses 2,795 in `kit-m5/README.md` |
 | 7 | `kit-m4` README says the capacity sheet is "after the module 1 Q4 run". Module 4's kit-m5 README says "Q1 2028 asks (no change since `kit-m2`)". The files are the same | Either | No action. Same file, two descriptions |
 | 8 | `kit-m4` README calls `job-card-roadmap` "Copy of the module 4 draft" | Module 4 | Information. If Dan changes the job card at Gate 3 (question 4), module 3 copies it again |
+| 9 | Module 4 revised `job-card-roadmap` on 2026-12-08 (release plan trigger from spec `ps_10` step 9, "When" line, shorter text: 1,932 to 1,662). Module 3's `kit-m4/job-card-roadmap.md` and `.txt` are now the old text | Module 4 (`lab-4`) | Module 3 copies `lab-4/job-card-roadmap.md` and `.txt` again and recounts its README. Module 4 did not edit module 3 files |
 
 Everything else matches: file names, the 14-file count, the run files, the confidential terms list, the release plan and roadmap decision log (byte copies of the case files), the capacity sheet, the problem backlog, the roadmap and the strategy file.

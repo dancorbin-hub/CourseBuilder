@@ -1,6 +1,6 @@
 # Module 3: The living business case: assumptions, red team and what changed
 
-Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 3 entry, `course_agent`, `autonomy_ladder`, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, `gate_2_proof_patterns` P2), `outline/development-brief.md`, `outline/gate-2-decisions.md` (decisions 4, 5, 9, 11, 13, 14 and the cadence rows), the case files, `research/platform-matrix.yaml`, `research/evidence-ledger.yaml`, `research/rerun-track-1.yaml`, `research/rerun-track-4.yaml`, `research/workflows.yaml` and the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8). Practice model for file set and depth: Market Research modules 2 to 5. Module 2 was built in parallel. The start state module 3 assumes is in `kit-m3-expected.md`, with a "Reconcile with module 2" section that compares it with `modules/m2/kit/kit-m3/` (2026-12-08). Case year is 2027. Real source and vendor dates stay 2026.
+Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 3 entry, `course_agent`, `autonomy_ladder`, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, `gate_2_proof_patterns` P2), `outline/development-brief.md`, `outline/gate-2-decisions.md` (decisions 4, 5, 9, 11, 13, 14 and the cadence rows), the case files, `research/platform-matrix.yaml`, `research/evidence-ledger.yaml`, `research/rerun-track-1.yaml`, `research/rerun-track-4.yaml`, `research/workflows.yaml` and the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8). Practice model for file set and depth: Market Research modules 2 to 5. Module 2 was built in parallel. The start state module 3 assumes is in `kit-m3-expected.md`, with a "Reconcile with module 2" section that compares it with `modules/m2/kit/kit-m3/` (2026-12-08). Case year is 2027. Real source and vendor dates stay 2026. Revised once on 2026-12-08 after the consistency and verifier reports: see `revision-notes.md`.
 
 ## 1. Summary
 
@@ -42,7 +42,7 @@ Debrief split against the spec arc: reveal 2 (3.13), read the "what changed" not
 | B7 | The agent writes a new Base value only from an evidence file the PM sends, keeps the old value beside it, and never changes Low or High | Spec rung 2: "The update changes evidence and values." Spec `agent_never`: "changes an assumption value." `expected-results.md` run 2 uses the new values. This reading keeps both: the agent never chooses a value. See question 5 and change 3 |
 | B8 | The brief "Order" line does not change. The job card says: "Copy the sheet's swing order. It is not a priority." Brief v4 is module 2's brief v3 plus rule 3 only | Module 2's brief v3 (`m2/kit/kit-m3/brief-v3.md`) keeps "The only order you may write is the evidence order of the problem backlog." Module 4's brief v5 keeps it too. Spec m3 `agent_never`: the agent lists assumptions in the sheet's swing order. The job card frames the swing order as a sheet result the agent copies, not an order it writes. The card test checks it (`card-test.md`, P2-3c). See question 4 |
 | B9 | Learner-facing text says "update with new evidence", "Q4 evidence" and "what changed". It does not say "refresh". The spec rung name appears only in this summary | Gate 2 cadence row: check module 3 "refresh" wording for whiplash. Spec `talk_track_slots.refresh_wording` |
-| B10 | No hardware terms in the 6 core steps or the pass condition. "Supplier quote", "price per set" and "minimum yearly order" only. "Hard tooling", "mold" and "first sample" stay in the talk track, each explained once | Gate 2 decision 5. Spec `plain_words`. The case file names (`m3-tooling-quote.md`) appear only in "Start here with sample data" |
+| B10 | No hardware terms in the 6 core steps or the pass condition. "Supplier quote", "price per set" and "minimum yearly order" only. "Hard tooling" and "mold" stay in the talk track, explained once (3.2). "Hard tooling", "bridge tooling" and "first sample" are in the case files, so the lab 3 README explains each in plain words | Gate 2 decision 5. Spec `plain_words`. The case file names (`m3-tooling-quote.md`) appear only in "Start here with sample data" |
 | B11 | The audit hint on the record sheet is neutral: "Open each source and read all of it, not only the number" and "Does the source's number hold for this plan as written?" | Warning level for lab 3 is "hint" (spec `planted_error_fade`). The question is a general audit habit. It does not name A-03, quotes or volumes. Module 1 B6 audit hint was lab 1 only |
 | B12 | The connector lane is a separate optional card after the data check card. It names no connector | Spec `connector_lane` and Gate 2 late items 13 and 14: no connector is named until a dated vendor doc exists for that platform and plan. None is in the platform matrix for this use |
 | B13 | No schedule step or slide | Spec `stretch_scope.schedule`: stretch only where verified; cl-sc-07, cg-06, mb-06 and gm-07 are not verified for this course. The module 3 stretch list has no schedule item |
@@ -60,8 +60,10 @@ Only what you must decide. Each has options and a recommendation.
 | 4 | **Brief "Order" line.** Module 2's brief v3 allows only the evidence order. Job 3 copies the sheet's swing order. Built as B (B8) | A: module 2 changes the "Order" section in brief v3 (text in `kit-m3-expected.md`), and modules 3 and 4 carry it. B: no brief change; the job card frames the swing order as a sheet result. If the card test shows an agent that refuses to list it (P2-3c), change to A | B, as built. It needs no change in modules 2 and 4. Change to A only if the card test fails P2-3c |
 | 5 | **New values in run 2.** Spec rung 2 says the update changes values. Spec `agent_never` says the agent never changes an assumption value | A: the agent writes a new Base value only from an evidence file you send, keeps the old value beside it, never changes Low or High and never chooses a value. Change 3 makes the spec line say so. B: the agent writes no new value; it lists the new evidence and you type values into the sheet (more learner work; run 2 results come from you) | A |
 | 6 | **Run date in the job card.** "Run date: the date in the evidence file. If none: 2027-11-02." Without it, an agent uses its own 2026 date and every case date is in the future | A: keep, framed as the Larkspan PM's value. Own work: today's date. B: learners type the date in the prompt (longer card steps) | A |
-| 7 | **Optional story slot (3.16).** Spec candidate: Commonwealth Bank 2025 (a voice bot business case said call volumes fell; staff and their union said calls rose; the bank reversed the decision within weeks and called its assessment an error). Two independent sources (`research/bond-stories.md`). August 2025: older than 12 months (rule 5). Sensitive: job cuts. The talk track holds a short version, kept to the business case | A: keep it optional with the written text. B: skip path only (as module 1 D8). C: you supply a story from client teams | A if you accept the age; else B |
+| 7 | **Optional story slot (3.16).** Spec candidate: Commonwealth Bank 2025. Press reports say the bank cut 45 roles because it said a voice bot reduced call volumes. Staff and their union said calls rose. Within weeks the bank reversed the decision and called its initial assessment an error. Two independent news sources (The Register 2025-08-22, Information Age 2025-08-21; rechecked 2026-12-08). Three concerns: August 2025 is older than 12 months (research rule 5); it is a press story, not a story from client teams or Pragmatic's work (house rule 17); it is about job cuts. Revised 2026-12-08: the unsourced line ("nobody checked it against the operating data") is gone; the quote now uses the sourced words "initial assessment" and "error"; the lesson is a separate line | A: keep it optional with the revised text, told as "reported in the press". B: skip path only (as module 1 D8). C: you supply a story from client teams or Pragmatic's work | B, unless you accept the age and the press source. C is best if you have a client story about a business case that went stale |
 | 8 | **E16 and E17 are not in `evidence-ledger.yaml`.** Slide 3.7 says in words only that people pull their own numbers toward an AI number. E16 and E17 are verified (abstract only) in `research/rerun-track-4.yaml`. No figure goes on a slide | A: research adds both rows to the ledger (as N21 for module 1, change 4). B: drop the line from the slide and keep E4 only | A |
+| 9 | **Labels and steps with no dated vendor doc (verifier D2 to D4).** (a) Gemini labels from the undated skills page: **More**, **Create**, **Save**, **Add**, **images or files**, **Upload**, **Replace file**. (b) Claude log save "delete the old sheet in project knowledge" has no vendor doc. (c) The Gemini math path needs a Google Sheet "Make a copy"; no dated Google doc covers it | A: accept all 3 with the 2026-12-08 check date, as module 1 D2 and D7. The card test confirms each (`card-test.md`). B: hold the Gemini card until Google dates the pages | A |
+| 10 | **Claude "Library" label in module 1 (verifier M1).** The vendor page (dateModified 2026-11-30) now calls the file area "Context". Module 3 now uses no label: "one conversation (the new version of projects)". Approved module 1 still says "a Library" in 2 places | A: approve change 7 (same wording as module 3). B: leave module 1 until its next revision | A. The label is wrong today, and learners see the module 1 card first |
 
 Information only, no decision:
 - Spec `planted_error.fix` and `case/planted-errors.md` give different fix texts. The cards and `kit-m4` use the spec text: "A price that needs a minimum yearly order above the plan volume goes to the flag report." A learner's own wording is checked against the learner's own rule (`expected-results.md`).
@@ -71,6 +73,8 @@ Information only, no decision:
 - `kit-m4` is complete. `brief-v4` is module 2's brief v3 plus rule 3. `job-card-requests` and `request-decision-log` are copies of module 2's `kit-m3`. `job-card-roadmap` is a copy of the module 4 draft (1,932 characters: over the 1,500 job card budget; module 4 owns it). Recopy if module 2 or module 4 changes them.
 - Module 2's `kit-m3` has no `job-card-business-case`. Its README says "Added by the module 3 builder". This build cannot edit module 2 files. The module 2 builder or the course team copies it from `kit/lab-3/` (see `kit-m3-expected.md`, mismatch M1).
 - Card test: a PM with no hardware background reads the card and the quote and says the error in one sentence (spec `card_test_item`, Gate 2 decision 5). It is in `card-test.md`.
+- Module 2's `kit-m3` has `m3-source-pack.md` but not `m3-tooling-quote.md`. A learner who works only from the kit lacks half the business case pack. Owner: module 2 builder. Fix: add the quote, or point both files to the case folder.
+- The card pass condition names "minimum order" and "plan volume" during the lab. It follows the spec (module 1 D3), but it can make the A-03 audit easy. If the card test shows most testers find A-03 from the card, I will ask you to move the pass condition to the after-class handout.
 - OI-08 (proofs P2 and P3) is open. The lab 3 card test doubles as the module 3 half of P2 (as module 1 D1 for P1).
 
 ### Changes to approved files (not made; need Dan's yes)
@@ -83,6 +87,12 @@ Information only, no decision:
 | 4 | `research/evidence-ledger.yaml` | Add rows E16 and E17 from `research/rerun-track-4.yaml` (verified, abstract only, 2026-11-22), with `gate_3_use`: "Module 3, slide 3.7, words only, no figure" | Question 8 |
 | 5 | `case/planted-errors.md`, lab 3 "Fix the learner adds" | Align to the spec text: "A price that needs a minimum yearly order above the plan volume goes to the flag report" | One fix text in all files. Optional: the cards already use the spec text |
 | 6 | `spec.yaml`, `open_items` OI-17 | Status closed: the case file title already changed | Information item above |
+| 7 | `modules/m1/module.md` (approved, Gate 3), Claude card notes (line 550) and section 9 failures table (line 751) | "Your project opens as one conversation with a Library?" becomes "Your project opens as one conversation (the new version of projects)?". The section 9 row "one conversation with a Library (new projects beta, cl-pj-11)" becomes "one conversation (the new version of projects, cl-pj-11)". Optional: add "If you see **Project coordinator**, turn it off" to the module 1 build check | Question 10. Verifier M1: CL-D (dateModified 2026-11-30) says "Context", not "Library". Module 3 already uses no label |
+| 8 | `spec.yaml`, `glossary`, minimum yearly order | Delete the last 2 words, "Module 3 error" | If the glossary is a learner handout, it names the error before lab 3 (hint level) |
+| 9 | `research/evidence-ledger.yaml` E17 (with change 4) | Add the note: "The abstract does not name the participants. Do not say 'credit analysts'. Say 'a corporate credit-rating task'" | Verifier F3, F6. Slide 3.7 now says "on corporate credit ratings" |
+| 10 | `research/platform-matrix.yaml` (owner: researcher) | Add the verifier rechecks of 2026-12-08: cl-ws-08 to verified for this use; cl-pj-11 "Context replaces Library"; new row cl-ui-11 (Project coordinator switch); mb-12; cg-10, cg-11, cg-13 (stored copy, recheck before 2026-12-22); new row gs-ui-01 (Google Sheets download) | Verifier section 8. The card headers already use the new dates |
+| 11 | `research/bond-stories.md` candidate 3 (owner: researcher) | Add the 2026-12-08 recheck note: "did not adequately consider" is not in either source today; use "initial assessment" and "error" | Verifier C17. Question 7 |
+| 12 | `case/expected-results.md` and `case/m3-tooling-quote.md` (case owner) | In expected-results, the case PM example "the hard tooling price at the plan volume is USD 38.40" becomes "the price per set at the plan volume is USD 38.40" (38.40 is the set price, not the mold price). Optional: in the quote, add a plain line to term 4: "First sample: the first parts made with the new mold, for the buyer to check" | Consistency review, consider 4. The module text is already right. The lab 3 README explains the terms meanwhile |
 
 ## 2. Slides and talk track
 
@@ -126,8 +136,9 @@ Who goes back and rechecks the assumptions? Often nobody, until the next big dec
 One planning consultancy, Oliver Wight, wrote that new product business cases go stale during execution and that teams rarely recheck the original assumptions. That article is from 2024, and it is one firm's view. We found no 2026 study on this. Ask yourself if it matches your company.
 [POINT TO LINE 3]
 In hardware the stakes rise at each stage.
-Two 2026 practitioner articles, one in Mind the Product and one in Bits and Chips, say the same thing. Hardware commits in stages: paper, prototype, soft tooling, hard tooling, production. A wrong call gets much more expensive at each later stage.
-Hard tooling is the steel mold that makes a plastic part. You pay for it once. After that, a design change means a new mold.
+Two 2026 practitioner articles, in Mind the Product and Bits and Chips, say a late hardware change is costly.
+One lists the stages: paper, prototype, soft tooling, hard tooling, production. A wrong call gets much more expensive at each later stage.
+Hard tooling is the steel mold that makes a plastic part. You pay for it once. After that, a design change can mean a costly rework or a new mold.
 [POINT TO THE CASE STRIP]
 Our case: Larkspan has to decide by 15 December 2027 whether to spend 412,000 dollars once on that mold for Probe X, its new sensor with a built-in cellular radio.
 If you work on software or an internal platform, your commit point is a large vendor contract, an equipment buy or a multi-year license.
@@ -255,7 +266,7 @@ If your platform cannot run code today, the brief tells the agent to show each s
 Two. Your brief holds no target number.
 A 2026 paper at the ACL conference found that language models shift their numeric estimates toward numbers in the prompt.
 So if your brief says "we need 25 million in year 1", the agent's numbers can drift toward it.
-And people do the same. Two 2026 studies, one with pathology experts and one with credit analysts, found people pull their own estimates toward an AI's estimate. One is a small preprint. Neither is a product team. The direction is what matters.
+And people do the same. Two 2026 studies, one with pathology experts and one on corporate credit ratings, found people pull their own estimates toward an AI's estimate. One is a small preprint. Neither is a product team. The direction is what matters.
 So read the source before you read the agent's number.
 And one link per number. With a date, a unit and a scope. If a number has no link, you cannot audit it.
 TRANSITION: Now the rung you climb in this lab.
@@ -375,7 +386,7 @@ The goal of this activity is to run one full turn of the manager loop on a busin
 [AT MINUTE 25 (24): "Send the Q4 evidence and the pack now, in a new chat."]
 [AT MINUTE 30 (28): "Not sent step 6 yet? Skip it. Run it after class." THE DEBRIEF SHOWS THE RUN 2 NOTE ON SLIDE 3.14]
 [COMMON FAILURES AND RECOVERY: SEE SECTION 9]
-[DO NOT REVEAL THE ERROR. IF A LEARNER ASKS "IS THIS IT?", ASK: "Does that price hold for the volume in this plan?"]
+[DO NOT REVEAL THE ERROR. IF A LEARNER ASKS "IS THIS IT?", ASK THE RECORD SHEET QUESTION: "Does the source's number hold for this plan as written?" SAY NOTHING ABOUT PRICES OR VOLUMES]
 TRANSITION: [CLOSE ROOMS AT MINUTE 33, HALF DAY 31] Bring your record sheet. Let's see what you found.
 ```
 
@@ -458,7 +469,7 @@ TRANSITION: The agent found the gaps. Who makes the call?
 - Minutes: 2 (half day 2)
 - On-slide text: DEBRIEF. The flags are yours: quote terms (A-03). Attach rate below Low (A-05). Price at Low (A-02). Data cost above High (A-07). Your recommendation at the commit point: go, hold or stop? Your reason? The next assumption to test?
 - Visual intent: Navy band. Four flag cards across the top with blank "PM decides" fields. Three large questions under them. No agent icon on this slide.
-- Sources: none (case `expected-results.md` lab 3, case PM's example)
+- Sources: case `expected-results.md` lab 3, case PM's example. Optional story only: `research/bond-stories.md` candidate 3 (The Register, 2025-08-22; Information Age, 2025-08-21; both older than 12 months, question 7)
 
 Notes:
 ```
@@ -472,7 +483,7 @@ Next assumption to test: the attach rate. Then ask the supplier for a price at 1
 Notice: this PM recommends. The Head of Product decides at the commit point.
 Your call can differ. What matters: the agent made none of it, and you can defend yours with the evidence.
 [OPTIONAL STORY SLOT, 30 SECONDS. SKIP IN THE HALF DAY. Use only with Dan's yes (question 7). Tell it as a public case reported in the press, never as your own:]
-[In 2025 a large Australian bank said its new voice bot had cut call volumes, and acted on that business case. Staff and their union said calls were in fact rising. Within weeks the bank reversed the decision and said its assessment had not considered all relevant business considerations. The headline assumption was wrong, and nobody checked it against the operating data first. IF YOU HAVE NO YES, SKIP THIS SLOT.]
+[This was reported in the press in 2025. A large Australian bank cut 45 customer service roles. It said its new AI voice bot had reduced call volumes. Staff and their union said calls were in fact rising. Within weeks the bank reversed the decision. It said its initial assessment was an error. The lesson for us: check the headline assumption against the operating data before you act. IF YOU HAVE NO YES, SKIP THIS SLOT.]
 TRANSITION: So what do you do on Monday?
 ```
 
@@ -512,16 +523,16 @@ Replace the old business case sheet in your agent's knowledge. Your card says ho
 No sheet file from your run? Use the one in kit-m4.
 Copilot without a license: keep the file on your computer. You upload it in chat next time.
 Behind? kit-m4 has the whole agent as it should be now.
-TRANSITION: [BREAK. FULL DAY: MODULE 4 FOLLOWS AT 14:00. HALF DAY: 15-MINUTE BREAK]
+TRANSITION: [FULL DAY: MODULE 4 STARTS AT 14:00, NO BREAK. HALF DAY: 15-MINUTE BREAK]
 ```
 
 ## 3. Demo script
 
 Platform: Claude (Project). Before class:
 
-1. Build the demo project "Strategy Evidence Agent" from `kit-m3` (state after module 2: brief v3 and 7 knowledge files). Leave out `business-case` and `business-case-sheet`: `kit-m3` holds them for catch-up learners, and demo step 2 adds them. Check that **Code execution and file creation** is on (now also called **Create and edit files**).
+1. Build the demo project "Strategy Evidence Agent" from `kit-m3` (state after module 2: brief v3 and 7 knowledge files). Leave out `business-case` and `business-case-sheet`: `kit-m3` holds them for catch-up learners, and demo step 2 adds them. Check that **Code execution and file creation** is on (now also called **Create and edit files**). If you see **Project coordinator** when you make the project, turn it off. You need a classic project (CL-A, dateModified 2026-12-07).
 2. Do one rehearsal of run 1 (demo steps 2 to 4). Save the output and screenshots in your instructor folder. Remove the 3 new files again so the demo starts from the module 2 state.
-3. Build a second project, "Strategy Evidence Agent (tuned)", from `kit-m4` (brief v4 with rule 3). In a new chat, send `m3-check-sample.md` with "Run the business case job". Save the flag report for slide 3.15. Check it against the pass condition.
+3. Build a second project, "Strategy Evidence Agent (tuned)", from `kit-m4` (brief v4 with rule 3). If you see **Project coordinator**, turn it off. In a new chat, send `m3-check-sample.md` with "Run the business case job". Save the flag report for slide 3.15. Check it against the pass condition.
 4. Keep a ChatGPT Project with the same kit as the backup.
 
 | Step | Instructor does | Screen shows | If it fails |
@@ -557,7 +568,7 @@ Do not audit or comment on A-03 or the quote on screen. The register shows A-03 
 
 All four cards have the same 6 core steps. Saving is in each card header, not a step. The data check card, the connector lane card and "Start here with sample data" sit outside the 6 steps. Learners use the files in `kit/lab-3/` and the run files from the case folder. Copilot learners use the `.txt` copies and the `.xlsx` sheet. Rebuilt from `kit-m3`? The business case and the sheet are already in knowledge. At step 1, add only the job card.
 
-**Your business case pack** (steps 2 and 6): the sources for your market size numbers and the supplier or vendor quotes behind your costs. Case path: `m3-source-pack.md` and `m3-tooling-quote.md`.
+**Your business case pack** (steps 2 and 6) holds 2 kinds of file. First, the sources for your market size numbers. Second, the supplier or vendor quotes behind your costs. Case path: `m3-source-pack.md` and `m3-tooling-quote.md`.
 
 **Largest effect** (step 4): the top 2 in the sheet's "Order by swing" column.
 
@@ -574,7 +585,7 @@ Write your choice on your record sheet.
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Strategy Evidence Agent", as it was after module 2. Behind? Rebuild from `kit-m3` first.
 - Saves: **Save instructions** saves the instructions. Files save when you add them. Chats save as you go.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; labels reused, recheck in the module 3 verifier run). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, dateModified 2026-11-06, cl-pj-01, cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, dateModified 2026-11-24, cl-fo-06, cl-ui-10). "Upload files to Claude" (https://support.claude.com/en/articles/8241126-upload-files-to-claude, 2026-07-23, cl-up-10). Stretch: "Enable and use web search" (https://support.claude.com/en/articles/10684626-enable-and-use-web-search, approx 2026-11-14, cl-ws-08, partly verified).
+- Check date and vendor doc: 2026-12-08 (module 3 verifier). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, dateModified 2026-12-07, cl-pj-01, cl-ui-09). "What are projects?" (https://support.claude.com/en/articles/9517075-what-are-projects, dateModified 2026-11-30, cl-pj-11). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, dateModified 2026-12-01, cl-fo-06, cl-ui-10). "Upload files to Claude" (https://support.claude.com/en/articles/8241126-upload-files-to-claude, dateModified 2026-12-04, cl-up-10). Stretch: "Enable and use web search" (https://support.claude.com/en/articles/10684626-enable-and-use-web-search, dateModified 2026-12-04, cl-ws-08, verified for this use in the module 3 verifier run).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -586,7 +597,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 5 | Add one hand-off rule for what you found under "My rules" in the project instructions. |
 | 6 | In a new project chat, send the Q4 evidence and your business case pack with "Run the business case job". |
 
-Notes: The sheet does the math. The agent writes the inputs and reads the results. No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: your owner sets it in **Organization settings**, then **Capabilities**. If the `.xlsx` will not upload, use the CSV copy. Your project opens as one conversation with a Library? Send each run as a new message and say "Use only the files in this message."
+Notes: The sheet does the math. The agent writes the inputs and reads the results. No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: your owner sets it in **Organization settings**, then **Capabilities**. If the `.xlsx` will not upload, use the CSV copy. If a `.md` file will not upload, paste its text. Your project opens as one conversation (the new version of projects)? Send each run as a new message and say "Use only the files in this message."
 
 Google Sheet option: [make a copy of the business case sheet template] (link added before the card test). Work in your copy. Download it as `.xlsx` or CSV. Upload it in chat. A live write by the agent into your Sheet is not verified.
 
@@ -596,13 +607,13 @@ Google Sheet option: [make a copy of the business case sheet template] (link add
 
 **Stretch (only where verified):**
 - Market size by web search (cl-ws-08). Web search must be on. Team and Enterprise: your owner turns it on. Send: "Find a newer public source for S-01, S-02 and S-03. Give one link per number, with date, unit and scope. Show each next to the old value. Change nothing." Put no confidential names in the search. Projected share never comes from the web.
-- Buy, build or partner (all platforms, only if time allows): send "For A-03, list what we know and what we still need to know to buy, build or partner for this part: cost, volume terms, lead time and risk. Do not recommend one."
+- Buy, build or partner (all platforms, only if time allows). Send: "For A-03, list what we know and what we still need to know to buy, build or partner. Cover cost, volume terms, lead time and risk. Do not recommend one."
 
 ### Card: ChatGPT
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Strategy Evidence Agent", as it was after module 2. Plan: ChatGPT Plus or higher. Project memory: **Default memory**, not **Project-only memory**.
 - Saves: As you go.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; labels reused, recheck in the module 3 verifier run). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, approx 2026-11-27, cg-01, cg-14, cg-ui-09, cg-ui-15). "Creating and editing documents, spreadsheets and presentations with ChatGPT Work" (https://help-lb.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work, approx 2026-11-22, cg-10). "Data analysis with ChatGPT" (https://help-lb.openai.com/en/articles/8437071-data-analysis-with-chatgpt, approx 2026-11-19, cg-11). Stretch: "Searching the web with ChatGPT" (https://help-lb.openai.com/en/articles/9237897-searching-the-web-with-chatgpt, approx 2026-11-20, cg-13).
+- Check date and vendor doc: 2026-12-08 (module 3 verifier). cg-10, cg-11 and cg-13 were read from stored copies; their last fresh check is 2026-11-22. Recheck them before 2026-12-22. OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, approx 2026-12-01, cg-01, cg-14, cg-ui-09, cg-ui-15). "Creating and editing documents, spreadsheets and presentations with ChatGPT Work" (https://help-lb.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work, approx 2026-11-22, cg-10). "Data analysis with ChatGPT" (https://help-lb.openai.com/en/articles/8437071-data-analysis-with-chatgpt, approx 2026-11-19, cg-11). Stretch: "Searching the web with ChatGPT" (https://help-lb.openai.com/en/articles/9237897-searching-the-web-with-chatgpt, approx 2026-11-20, cg-13).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -630,7 +641,7 @@ Google Sheet option: [make a copy of the business case sheet template] (link add
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the agent "Strategy Evidence Agent", as it was after module 2. To open it: **All agents**, then **...** next to it, then **Edit**.
 - Saves: **Create** the first time. **Update** after each change.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; labels reused, recheck in the module 3 verifier run). Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, last updated 2026-11-16, mb-01, mb-ui-15). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, last updated 2026-11-16, mb-02, mb-12, mb-14, mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, last updated 2026-11-16, mb-ui-13). "Code interpreter" (https://learn.microsoft.com/microsoft-365-copilot/extensibility/code-interpreter, last updated 2026-11-16, mb-11, mb-13).
+- Check date and vendor doc: 2026-12-08 (module 3 verifier). Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, last updated 2026-11-16, mb-01, mb-ui-15). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, last updated 2026-11-20, mb-02, mb-12, mb-14, mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, last updated 2026-11-16, mb-ui-13). "Code interpreter" (https://learn.microsoft.com/microsoft-365-copilot/extensibility/code-interpreter, last updated 2026-11-16, mb-11, mb-13). "Prerequisites" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/prerequisites, last updated 2026-11-16, mb-03).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -640,7 +651,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 3 | Write your decision for each flag report item on your record sheet. |
 | 4 | Audit the evidence for the 2 assumptions with the largest effect, on your record sheet. |
 | 5 | Add one hand-off rule for what you found under "My rules" in **Instructions**. |
-| 6 | In a new chat, send the Q4 evidence, your business case pack and the sheet with "Run the business case job". |
+| 6 | In a new chat, send the Q4 evidence, your pack and the sheet with "Run the business case job". |
 
 Notes: Use the `.txt` copies and the `.xlsx` sheet. Copilot does not take `.md` or CSV as knowledge. Send the sheet in chat with each run: the code interpreter reads files sent in chat. If a chat upload fails, paste the text. For the sheet, paste the text of `business-case-sheet.csv`. If you see **Create documents, charts, and code**, check that it is on. Download any file the agent makes in the same session. Copilot keeps it for that session only.
 
@@ -665,7 +676,7 @@ The fallback agent does one job at a time.
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the skill "strategy-evidence-agent", as it was after module 2. Find it in **Customize**, then **Skills**. This is a Gemini skill. Gems are now skills.
 - Saves: **Create** the first time. **Save** after each change.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; labels reused, recheck in the module 3 verifier run). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-01, gm-ui-10, gm-14). Google Workspace Updates, "An easier way to customize how Gemini works for you" (https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html, 2026-10-21, gm-ui-11). Gemini Apps Help, Gems moved to skills (https://support.google.com/gemini/answer/18560919, gm-02, gm-06). Google Workspace Updates, skills in the Gemini app (https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html, 2026-09-30, updated 2026-11-09, gm-03).
+- Check date and vendor doc: 2026-12-08 (module 3 verifier). gm-03 was last checked 2026-11-20: recheck it before 2026-12-20. Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, checked 2026-12-08, gm-01, gm-ui-10, gm-14). Google Workspace Updates, "An easier way to customize how Gemini works for you" (https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html, 2026-10-21, gm-ui-11). Gemini Apps Help, Gems moved to skills (https://support.google.com/gemini/answer/18560919, page shows no date, checked 2026-12-08, gm-02, gm-06). Google Docs Editors Help, download a file (https://support.google.com/docs/answer/9331167, page shows no date, checked 2026-12-08; covers download as Excel or CSV, not "Make a copy"). Google Workspace Updates, skills in the Gemini app (https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html, 2026-09-30, updated 2026-11-09, gm-03).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -699,7 +710,7 @@ Optional. Not one of the 6 steps. Not needed for the pass condition. Your instru
 | 2 | Check that your company approves this connector for business case data. |
 | 3 | Check that the connector adds no new kind of data, such as client or personal data. |
 | 4 | Connect the source as your company's guide says. |
-| 5 | In step 2 or step 6, read the pack or the Q4 evidence from the connected source instead of an upload. |
+| 5 | In step 2 or 6, read the pack or the Q4 evidence from the connected source, not an upload. |
 | 6 | Or send the "what changed" note to an approved connected tool. The same checks and hand-off rules apply. |
 
 If any check in step 2 or 3 fails, use the core path: upload the files.
@@ -786,7 +797,7 @@ Knowledge files in the agent after module 3: 11, counting the instructions (spec
 | Copilot: the agent ignores the knowledge files (no license or billing) | Use the no-license box on the Copilot card: `copilot-fallback-instructions-m3.txt` in **Instructions**, files uploaded or pasted in chat |
 | Copilot: results not from the sheet | The sheet was not sent in the same message. Resend the pack with `business-case-sheet.xlsx` |
 | Copilot: output file gone | Files last for the session only (mb-11). Rerun step 6, or use `kit-m4/business-case-sheet.xlsx` at the log save card |
-| Gemini: results missing | The skill does not run code for math (gm-11, not documented). Read results in the Google Sheet copy. Type the run 2 values into the Base column |
+| Gemini: results missing | It is not documented that a skill runs code for math (gm-11). Read results in the Google Sheet copy. Type the run 2 values into the Base column |
 | The agent reads row 1 of the sheet (the notice line) as the header | Tell it: "The header row is row 3. Assumptions are rows 4 to 11. Results are rows 13 to 19." This is in `case/README.md` |
 | Evidence ages look wrong, or every date is "in the future" | The agent used its own date. Point to "Run date" in the job card. Resend with "Run date 2027-11-02" |
 | The agent flags S-04 for "no link" | S-04 is internal data by design. The quality check accepts its source instead of a link. Not a flag; note it as an audit finding if the agent ignores the job card |
@@ -797,7 +808,7 @@ Knowledge files in the agent after module 3: 11, counting the instructions (spec
 | A learner does not understand "sets" or "minimum yearly order" | Say: "Bulk pricing. The low price per unit needs a minimum order in a year, like a seat license tier." Glossary: minimum yearly order |
 | A learner's own business case has no Low and High values | Set them in the sheet for the 2 largest bets only. The others go to the flag report as "no range set" |
 | A learner is far behind | Load `kit-m4` at the start of module 4. About 5 minutes |
-| Claude: the project opens as one conversation with a Library (cl-pj-11) | Send each run as a new message and say "Use only the files in this message." Or pair the learner with another Claude learner |
+| Claude: the project opens as one conversation (the new version of projects, cl-pj-11) | Send each run as a new message and say "Use only the files in this message." Or pair the learner with another Claude learner |
 
 - Case notes (rechecked 2026-12-08 against the case files; no `open_items` entry is owned by the module builder in this spec):
   1. Run 1 date is 2027-11-02 (`expected-results.md`). Evidence ages: A-02 245 days (2027-03-02), A-03 and A-08 33 days, A-05 51, A-06 74, A-01 151. Only A-02 is over 180 days. A-07 has no evidence.

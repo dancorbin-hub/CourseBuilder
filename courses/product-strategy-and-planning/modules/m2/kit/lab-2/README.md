@@ -10,7 +10,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 
 | File | What it is | Where it goes | Characters |
 | --- | --- | --- | --- |
-| `job-card-requests.md` | Job 2: the request job, with its quality checks and hand-off rules | Knowledge | 1,495 |
+| `job-card-requests.md` | Job 2: the request job, with its quality checks and hand-off rules | Knowledge | 1,499 |
 | `problem-backlog.xlsx` (+ `.csv`) | Larkspan problem backlog. The last column, `evidence_order`, ranks problems by amount of market evidence. It is not a priority | Knowledge | not counted (sheet) |
 | `request-decision-log.xlsx` (+ `.csv`) | Past requests with the PM's decision, reason and any condition for "later" | Knowledge | not counted (sheet) |
 | `roadmap.xlsx` (+ `.csv`) | Current roadmap: themes, items and timeframes | Knowledge | not counted (sheet) |
@@ -29,7 +29,7 @@ The three sheets are in `kit-m2` and in the case folder. They are copies of the 
 | File | Use |
 | --- | --- |
 | `lab-2-record-sheet.md` | Data check, audit, your matching rule, your decisions, reply check |
-| `copilot-fallback-instructions-m2.txt` | Copilot with no license or billing: paste into **Instructions** (7,124 characters, limit 8,000). It holds brief v2, the request job card and the strategy file |
+| `copilot-fallback-instructions-m2.txt` | Copilot with no license or billing: paste into **Instructions** (7,128 characters, limit 8,000). It holds brief v2, the request job card and the strategy file |
 
 Each `.md` file that you load has a `.txt` copy with the same text. Use the `.txt` copies in Copilot. Copilot uses the `.xlsx` copies only (CSV is not allowed as Copilot knowledge).
 

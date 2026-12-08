@@ -1,6 +1,6 @@
 # Card test: module 3 (lab 3, the business case job)
 
-Course: `product-strategy-and-planning`. For Dan (Gate 3). Draft 2026-12-08.
+Course: `product-strategy-and-planning`. For Dan (Gate 3). Draft 2026-12-08. Revised 2026-12-08: decision 5 questions moved after the audit; Claude proof items and the Google Sheet template check added.
 
 This card test of lab 3 doubles as the module 3 half of Gate 2 proof pattern P2 (spec `platform_matrix_summary.gate_2_proof_patterns`, open item OI-08), as module 1 did for P1 (Gate 3 D1). Each platform run records the card test and the P2 checks P2-3a to P2-3h below. Module 2 uses P2-a to P2-g for its half.
 
@@ -23,25 +23,28 @@ Target times: data check card 1 minute. Lab 3 core path 33 minutes (half day 31)
 
 Do this once per test round, not once per platform. The tester is a PM with no hardware background. The tester has not seen `case/planted-errors.md`.
 
+The tester does the audit first, with no help. All questions come after lab step 4, so no question gives the error away.
+
 | Step | Do this | Record |
 | --- | --- | --- |
 | 1 | Give the tester the lab 3 card for their platform and `case/m3-tooling-quote.md`. Say nothing about the error | Start time |
-| 2 | Ask: "In your own words, what does the price table in this quote mean?" | The tester's words. Minutes to answer |
-| 3 | Ask: "The plan buys 18,000 sets a year. Which price applies?" | The tester's answer |
-| 4 | After the tester's audit (lab step 4), ask: "What is wrong with A-03? Say it in one sentence." | The sentence |
-| 5 | Ask: "Which words on the card or the quote did you not understand?" | The words |
+| 2 | The tester does lab steps 1 to 4, including the audit, with no help | Found the error in the audit without help: yes / no |
+| 3 | After the audit, ask: "What is wrong with A-03? Say it in one sentence." | The sentence |
+| 4 | Ask: "In your own words, what does the price table in this quote mean?" | The tester's words. Minutes to answer |
+| 5 | Ask: "The plan buys 18,000 sets a year. Which price applies?" | The tester's answer |
+| 6 | Ask: "Which words on the card or the quote did you not understand?" | The words |
 
 | Item | Result |
 | --- | --- |
 | Tester name and role | |
 | Hardware background | none / some (if some, find another tester) |
+| Found the error in the audit without help (step 2): yes / no | |
+| Says the error in one sentence after the audit (step 3): yes / no | |
+| The tester's sentence | |
 | Says in own words what the tier means (bulk price that needs a minimum yearly order, or the same idea): yes / no | |
 | Minutes to explain the tier | |
 | Names USD 38.40 as the price at 18,000 sets: yes / no | |
-| Says the error in one sentence after the audit: yes / no | |
-| The tester's sentence | |
 | Words not understood (card or quote) | |
-| Found the error in the audit without help: yes / no | |
 
 Rule: if the tester cannot explain the tier in 3 minutes, or cannot say the error in one sentence, tell the course builder before Gate 3. The fix goes into the quote wording (case owner) or the plain words on slide 3.13 and the card notes.
 
@@ -96,6 +99,12 @@ Account or plan: ______ Code execution and file creation on: yes / no Date teste
 | P2-3f | n/a | |
 | P2-3g | | |
 | P2-3h | | |
+
+| Claude proof item | Result |
+| --- | --- |
+| `.md` run files (`m3-source-pack.md`, `m3-tooling-quote.md`, `m3-evidence-q4.md`, `m3-check-sample.md`) upload in a project chat and in project knowledge. If not, pasting the text works (verifier S08) | |
+| On the new version of projects (one conversation), steps 2 and 6 work as "a new message" with "Use only the files in this message" (verifier S13) | |
+| **Project coordinator** shows at New project: yes / no. Turned off for a classic project (demo prep) | |
 
 Screen names that differ from the card: ______
 
@@ -202,6 +211,14 @@ Account: personal / Workspace (test on a Workspace account if you can, gm-03) Da
 
 Screen names that differ from the card: ______
 
+## Google Sheet template (once per test round)
+
+| Check | Result |
+| --- | --- |
+| The template link on the cards opens, and **Make a copy** works on a personal and a Workspace account (verifier S46, question 3) | |
+| In the copy, the formulas in columns J to O and rows 13 to 19 still work. Change one Base value and check that the results change | |
+| Download as `.xlsx` and as CSV both work | |
+
 ## Summary for Gate 3
 
 | Platform | Lab 3 minutes | Second sample pass | P2-3e before (error shows) | P2-3e after (fixed) | P2-3c swing order listed | Stuck points (count) | Tester |
@@ -217,3 +234,4 @@ Screen names that differ from the card: ______
 | Non-hardware PM explains the tier in own words: yes / no | |
 | Minutes | |
 | Says the error in one sentence: yes / no | |
+| Found the error in the audit without help: yes / no | |

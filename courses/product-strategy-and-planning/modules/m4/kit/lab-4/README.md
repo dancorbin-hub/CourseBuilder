@@ -10,11 +10,11 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 
 | File | What it is | Where it goes | Characters |
 | --- | --- | --- | --- |
-| `job-card-roadmap.md` | Job 4: the roadmap job (refresh and change), its quality checks and hand-off rules. Holds the pass rule from the request job | Knowledge | 1,932 |
+| `job-card-roadmap.md` | Job 4: the roadmap job (refresh and change), its quality checks and hand-off rules. Holds the pass rule from the request job | Knowledge | 1,662 |
 | `release-plan.xlsx` (+ `.csv`) | Larkspan release plan: dated commitments for R-2028.1 and R-2028.2. The Delivery lead owns it | Knowledge | not counted (sheet) |
 | `roadmap-decision-log.xlsx` (+ `.csv`) | Past roadmap changes with date, decider and reason | Knowledge | not counted (sheet) |
 | `confidential-terms-list.md` | The Larkspan PM's confidential terms (case path) | Paste the terms into your brief under "Confidential terms" | 748 for the `.txt` |
-| `copilot-fallback-instructions-m4.txt` | Your brief, the roadmap job card and the release plan in one text | Copilot Instructions, no-license learners only | 6,003 (limit 8,000) |
+| `copilot-fallback-instructions-m4.txt` | Your brief, the roadmap job card and the release plan in one text | Copilot Instructions, no-license learners only | 5,733 (limit 8,000) |
 | `lab-4-record-sheet.md` | Data check, terms list, your release plan rule, audit, new rule, flag decisions, decision log entry | Keep on your computer | not loaded |
 | `production-readiness-checklist.md` | Take-home: test the agent with data science, privacy and compliance before production use | Keep on your computer | not loaded |
 

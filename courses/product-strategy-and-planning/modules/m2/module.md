@@ -1,6 +1,6 @@
 # Module 2: Requests: the agent builds the case, you make the call
 
-Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2, approved 2026-11-27; Gate 3 m1 edits 2026-12-08), `outline/development-brief.md`, `outline/gate-2-decisions.md` (all rows, including late items 9 to 17), `outline/proof-kit-drafts.md` (J2, P2), the case files and the approved module 1 (`modules/m1/module.md`, `modules/m1/gate-3-decisions.md` D1 to D8, `modules/m1/kit/kit-m2/` as the start state). Format model: `courses/market-research/modules/m2/` (no content or slide copied). Case year 2027, plan year 2028.
+Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08, revised once on 2026-12-08 after the consistency and verifier reports (see `revision-notes.md`). Built from `spec.yaml` (Gate 2, approved 2026-11-27; Gate 3 m1 edits 2026-12-08), `outline/development-brief.md`, `outline/gate-2-decisions.md` (all rows, including late items 9 to 17), `outline/proof-kit-drafts.md` (J2, P2), the case files and the approved module 1 (`modules/m1/module.md`, `modules/m1/gate-3-decisions.md` D1 to D8, `modules/m1/kit/kit-m2/` as the start state). Format model: `courses/market-research/modules/m2/` (no content or slide copied). Case year 2027, plan year 2028.
 
 ## 1. Summary
 
@@ -35,8 +35,8 @@ Debrief split against the spec arc: reveal 2 (2.12), check sample 3 (2.13), disc
 | --- | --- | --- |
 | B1 | The matching rule goes under "My rules" in the Instructions (rule 2), not into the job card | Same pattern as module 1 B1 (approved). One action on all 4 platforms. Gemini needs no skill re-upload |
 | B2 | Step 6 runs in the same chat as step 2. The step 4 rule is tested in a new chat in the debrief (check sample) | The agent waits for decisions in the step 2 chat. That wait is the rung 1 plus checkpoint. A new chat would lose the cards. The check sample is the new-chat test of the tuned brief |
-| B3 | Job card step 4: "Put batch requests that ask for the same thing on one card" | The spec planted error needs the agent to merge. Without a merge step, models list each request alone and the error rarely shows. Objective m2-o1 says "one decision card per request": a merged card still lists every request id. See question 9 |
-| B4 | Job card hand-off rules add "the linked problem is not validated" and "repeats a past decision" to the spec's 4 rules | `case/expected-results.md` (Gate 2 locked) expects these flags: REQ-109, REQ-113, REQ-116 (not validated); REQ-111, REQ-115 (true duplicate of a past yes). Without them the expected flags differ. See question 3 |
+| B3 | Job card step 4: "Put batch requests that ask for the same thing on one card." Step 1 says "Quote each request on a card", so the two steps agree. Step 4 also cites past decisions "on the same problem", so a past decision links through the problem, not through the requester team | The spec planted error needs the agent to merge. Without a merge step, models list each request alone and the error rarely shows. Objective m2-o1 says "one decision card per request": a merged card still quotes every request. Linking past decisions through the problem keeps REQ-111 on DL-2027-07 (PB-10) after the matching rule, although REQ-111 is from I-Support and DL-2027-07 from I-Install. See question 9 |
+| B4 | Job card hand-off rules add "the linked problem does not meet the PM rule" and "repeats a past decision" to the spec's 4 rules. The agent writes "PM rule met: yes/no" from the backlog column. It does not write "validated" (house word rule) | `case/expected-results.md` (Gate 2 locked) expects these flags: REQ-109, REQ-113, REQ-116 (not validated); REQ-111, REQ-115 (true duplicate of a past yes). Without them the expected flags differ. See question 3 |
 | B5 | The agent writes the new log rows after the PM decides, copying the PM's decision, reason and condition word for word | The log save card and kit-m3 need the decided rows. Module 4 reads the yes on REQ-112 from the log (spec `autonomy_ladder` rung 3). The agent never writes a decision the PM did not send. See question 11 |
 | B6 | The demo decides one card only (REQ-108, later). Learners decide every flagged card in the lab | Shows the checkpoint and one reply without doing the lab for the learners. REQ-108 also carries the worked example on 2.4 (PB-01) |
 | B7 | The record sheet audit does not point to any card. It asks for 3 cards and 2 log entries, and the columns compare user, segment and problem on the card with the source | Warning level is hint (spec `planted_error_fade`). Comparing the card with its source is the general audit method, not a pointer. Same rule as Market Research B4 |
@@ -52,21 +52,28 @@ Only what you must decide. Each has options and a recommendation.
 | --- | --- | --- | --- |
 | 1 | **Card test as proof P2 (module 2 half).** OI-08 is still open. `card-test.md` carries the P2 module 2 checks (P2-a to P2-g), so one run per platform does both. Same idea as module 1 D1 | A: yes, the card test doubles as P2 for module 2. B: run P2 separately | A |
 | 2 | **Google Sheet template of the request decision log.** Gate 2 late item 11 puts a Google Sheet option on every card. No template exists for the module 2 files. Cards and the lab 2 README show "[Google Sheet link: added before the card test]" | A: make "Larkspan request decision log (template)" in your Drive folder, as module 1 D2. B: no template; cards say "download your own Sheet as `.xlsx` or CSV" | A. Share "Anyone with the link can view" before beta |
-| 3 | **Two hand-off rules beyond the spec list** (B4). The spec m2 `handoff_rules` has 4 rules. `expected-results.md` expects 2 more flag types: "problem not validated" and "true duplicate of a past yes". Both files are Gate 2 locked | A: keep both rules in the job card; the planner adds them to spec m2 `handoff_rules`. B: keep the spec's 4 rules; the case builder changes the expected flags for REQ-109, REQ-111, REQ-113, REQ-115, REQ-116 | A. It matches the locked results and the case PM's "later" reasons for REQ-109 and REQ-116 |
+| 3 | **Two hand-off rules beyond the spec list** (B4). The spec m2 `handoff_rules` has 4 rules. `expected-results.md` expects 2 more flag types: "problem not validated" and "true duplicate of a past yes". Both files are Gate 2 locked. The job card words the first one "The linked problem does not meet the PM rule" (question 12) | A: keep both rules in the job card; the planner adds them to spec m2 `handoff_rules`. B: keep the spec's 4 rules; the case builder changes the expected flags for REQ-109, REQ-111, REQ-113, REQ-115, REQ-116 | A. It matches the locked results and the case PM's "later" reasons for REQ-109 and REQ-116 |
 | 4 | **Worked example for "weigh the other factors" (decision 10).** Your Gate 2 item 10 asked for one case problem ranked high on evidence and deprioritized for build time and dependencies. The spec slot uses PB-02 (evidence order 1), but the case PM says yes to it, so the spec says only "another PM could defer it". PB-01 (evidence order 2, validated) fits your example in the case data: REQ-108 asks for it, and the case PM says "later" because Hub firmware work comes first (DL-2027-02) and the Firmware team is at 150 percent (module 1) | A: PB-01 as the worked example on 2.4, plus the spec's PB-02 line. B: PB-02 only, as the spec says | A. The planner adds PB-01 to spec `talk_track_slots.weigh_other_factors_example` |
 | 5 | **N21 in the slide 2.2 talk track.** "60.2% name leadership escalations or new directives as a factor that most often overrides their prioritization framework" (multi-select, fieldwork Q4 2025, vendor sponsor). Spec m2 slot names it. Ledger `gate_3_use` names module 1 only. OI-10 is due "before modules 1 and 2": N21 is opened; W1 and W3 are not used in module 2 | A: keep in the talk track only, with "fieldwork Q4 2025" and the sponsor said aloud (as m1 D6); research adds module 2 to `gate_3_use`. B: drop it | A |
 | 6 | **Stretch step.** Spec m2 `stretch` is "read requests from a shared intake form or tracker (not verified)". It is not verified on any platform, and you removed the connector lane from labs 1 and 2 (late item 14) | A: remove it from spec m2 `stretch`; cards keep the no-tool stretch (record sheet section 6). B: keep it in the spec for a later verified card | A |
 | 7 | **ChatGPT check sample outside the project.** Spec m2 says "new chat outside the project". The learner pastes the tuned brief and attaches 4 files. Module 1 D4 allows a new chat inside the project if the card test shows more than 4 minutes, for module 1 only | A: same rule for module 2. B: outside the project always | A. The planner updates spec m2 `check_sample.when` |
 | 8 | **Story slot (2.8).** No story is written, to avoid an invented client story | A: you supply one real story. B: keep optional with the skip path, as module 1 D8 | B |
-| 9 | **Merge step in the job card** (B3). It makes the planted error likely. It also invites the agent to merge true duplicates in a learner's own batch | A: keep. The matching rule then limits merges to the same problem and user. B: one card per request with a "possible duplicate" line; the error shows less often | A |
+| 9 | **Merge step in the job card** (B3). It makes the planted error likely. It also invites the agent to merge true duplicates in a learner's own batch. Revised: step 1 now says "Quote each request on a card", so it no longer conflicts with step 4. Step 4 cites past decisions "on the same problem", so REQ-111 keeps DL-2027-07 after the fix | A: keep. The matching rule then limits merges to the same problem and user. B: one card per request with a "possible duplicate" line; the error shows less often | A. The card test checks REQ-111 after the fix (P2-e) |
 | 10 | **kit-m3 log rows.** The Larkspan PM's batch 1 decisions are new rows DL-2027-12 to DL-2027-20, dated 2027-11-22. REQ-112 (yes) is DL-2027-16. `m4-change-request-cr-07.md` is dated 2027-11-18 (the request date). The module 4 builder runs in parallel and needs these ids | A: accept; tell the module 4 builder to cite DL-2027-16. B: you pick other ids or a date | A |
 | 11 | **The agent writes the decided log rows** (B5), copying your words after you decide | A: the agent writes the rows from your decisions table. B: you type the rows into the log yourself | A. The quality check "a log row only for a request the PM decided" and the log save card both check it |
+| 12 | **"Validated" in agent output.** House check: the agent never writes "validated". The job card, fallback texts, card mock (2.6), demo step 5 and the kit-m3 handout flag column now say "PM rule met: yes/no" or "PM rule not met". `case/expected-results.md` (locked) still names the flag "problem not validated", and P2-e quotes it for the tester. The kit-m3 log rows DL-2027-13, 16, 18 and 20 use "validated" in the case PM's own reason (PM words, not agent words) | A: keep the case label as instructor and tester wording only; the agent never writes it. B: the case builder renames the flag to "PM rule not met" in `expected-results.md` | A. "Validated problem" is the Pragmatic term the PM owns. Only the agent must not judge it |
+| 13 | **Slide 2.2 lines with one source family** (verifier D1): line 1 (many channels), line 2 (every requester thinks theirs is the most urgent) and "decisions get reopened". Gate 1 recorded this | A: keep. They describe the workflow and bottleneck you approved at Gate 1. B: soften line 2 to "Many requesters think theirs is the most urgent." | A |
+| 14 | **Data safety line "keeps data longer than a one-off prompt"** (verifier D3). It is spec text (`data_safety_note`, m2 `data_safety`). Chats and memory also keep one-off prompts. Module 1 removed the same idea (m1 verifier M2). This draft now says on 2.9 and in the lab brief: "The request decision log stays in your agent's knowledge and feeds every run." | A: the planner changes the spec line to match (Changes to approved files row 8). B: put the spec text back word for word | A. Same fix as module 1 |
+| 15 | **Record sheet audit columns** (B7, consistency note). Columns "user, segment, problem" sit near the planted error at hint level | A: keep. Comparing a card with its source is the general audit method. B: use generic columns "The card says" and "The source says" | A. Revisit after the card test if every tester finds the error before the debrief |
 
 Information only, no decision:
 - The data safety text and data check question 2 have sentences over 20 words. They stay word for word (Market Research D15, module 1).
 - `kit-m2` (approved, module 1) says `job-card-requests.md` "Added by the module 2 builder". This build writes it in `kit/lab-2/` and `kit/kit-m3/`. Copying it into `m1/kit/kit-m2/` needs your yes: see "Changes to approved files".
 - OI-06 (Focus recheck) and OI-08 (proofs) stay open. Neither blocks module 2 content. OI-17 (case cadence wording) does not touch module 2 files.
-- Screen names: the cards use only labels that the module 1 verifier checked on 2026-11-27 (11 days ago, inside the 30-day rule). No new label. The module 2 verifier rechecks them.
+- Screen names: the module 2 verifier rechecked every label on 2026-12-08. No label changed. Card headers now show the 2026-12-08 check date and the current vendor doc dates. ChatGPT row cg-03 ("File upload limits") was last checked 2026-11-20. It must be rechecked before 2026-12-20 (30-day rule). No card step depends on it.
+- Plain-word steps with no vendor doc (verifier D4): Claude "delete the old log in project knowledge" (S10). Kept as plain words. The card test confirms, as module 1 D2.
+- 2.4 talk track: the cadence line now says "A common choice is once a quarter" (verifier D2: no source for "many teams"). Your Gate 2 cadence decision is the basis. Change it if you prefer other words.
+- Other modules: `job-card-requests.md` and `.txt` changed (1,499 characters). The module 3 builder's `m3/kit/kit-m4/` copies must be refreshed from `m2/kit/kit-m3/`. `job-card-business-case` in kit-m3 is a byte copy of `m3/kit/lab-3/` (1,500).
 
 ### Changes to approved files
 
@@ -74,13 +81,16 @@ Not made. Each needs Dan's yes.
 
 | # | File (approved or fingerprinted) | Change | Why |
 | --- | --- | --- | --- |
-| 1 | `modules/m1/kit/kit-m2/` (approved with module 1) | Add `job-card-requests.md` and `.txt` (copy of `m2/kit/lab-2/`). In `kit-m2/README.md`, change "Added by the module 2 builder" to "1,495". In `m1/module.md` section 8, same row | kit-m2 is the module 2 start state. A learner who rebuilds from kit-m2 needs the request job card. Until then, `m2/kit/lab-2/` holds it |
+| 1 | `modules/m1/kit/kit-m2/` (approved with module 1) | Add `job-card-requests.md` and `.txt` (copy of `m2/kit/lab-2/`, revised). In `kit-m2/README.md`, change "Added by the module 2 builder" to "1,499". In `m1/module.md` section 8, same row | kit-m2 is the module 2 start state. A learner who rebuilds from kit-m2 needs the request job card. Until then, `m2/kit/lab-2/` holds it |
 | 2 | `spec.yaml` m2 `lab.handoff_rules` | Add "A request linked to a problem the backlog marks as not validated" and change "contradicts a past decision" to "repeats or contradicts a past decision" | Question 3 |
 | 3 | `spec.yaml` m2 `talk_track_slots.weigh_other_factors_example` | Add: "Case example 2: PB-01 (evidence order 2, validated). REQ-108 asks for it with a renewal at stake. The case PM says later: Hub firmware work comes first (DL-2027-02) and the Firmware team is over capacity next quarter (module 1)" | Question 4 |
 | 4 | `spec.yaml` m2 `lab.stretch` | Remove the intake form stretch, or mark it "not on cards until verified" | Question 6 |
 | 5 | `spec.yaml` m2 `lab.check_sample.when` | Add: "If the card test shows more than 4 minutes, ChatGPT runs it in a new chat inside the project (as m1 D4)" | Question 7 |
 | 6 | `research/evidence-ledger.yaml` N21 `gate_3_use` | Add: "Module 2, slide 2.2 talk track only: 60.2% (multi-select, survey wording quoted). Say fieldwork Q4 2025 and the sponsor" | Question 5 |
 | 7 | `spec.yaml` m2 `lab.agent_never` or job card note | Add: "The agent writes a log row only from the PM's decisions table, word for word" | Question 11 |
+| 8 | `spec.yaml` `data_safety_note` and m2 `lab.data_safety` | Change "keeps data longer than a one-off prompt" to "The log stays in the agent's knowledge and feeds every run. Decide what it keeps." | Question 14 (verifier D3, same as module 1 M2) |
+| 9 | `research/evidence-ledger.yaml` W30 (copy from `rerun-replacement-02.yaml` if module 2 keeps it) | Add note: "Page does not mention tooling. Use 'harder to source and support'. Rechecked 2026-12-08 (modified 2026-04-20)" | Verifier F1. The 2.4 talk track is already fixed |
+| 10 | `research/platform-matrix.yaml` | Add the `recheck_2026_12_08` notes in verifier report section 8: cl-ui-09, cl-up-10, cl-pj-11, cl-fo-06, cl-ui-10, cg-ui-09, cg-ui-15, cg-14, mb-ui-12, mb-12, mb-14, mb-ui-13, mb-11, mb-ui-15, mb-03 (page date 2026-11-16, not 2026-11-06), gm-ui-10, gm-14, gm-02, gm-06, and a new row gs-ui-01 (Google Sheets download) | Verifier F3 and section 8. The research owner writes them |
 
 ## 2. Slides and talk track
 
@@ -173,7 +183,7 @@ Talk Track:
 Two speeds here. Keep them apart.
 Requests come in fast. The agent can run on every request batch, daily or weekly. It logs and flags. It changes nothing in your problem backlog.
 The problem backlog is where you track unsolved market problems and the evidence for each. It feeds the product backlog.
-You review it at your own cadence. Many teams do it about once a quarter. Then they pull problems in and break them into initiatives, epics and stories.
+You review it at your own cadence. A common choice is once a quarter. Then you pull problems in and break them into initiatives, epics and stories.
 Review it every week and the team gets whiplash. They need focus on the problems with the biggest impact, then time to solve them in the market and measure the results.
 You set every cadence in the brief. The agent follows it.
 [POINT TO THE BOTTOM LINE]
@@ -186,7 +196,7 @@ And in module 1 you saw the Firmware team planned at 150 percent next quarter. B
 So the case PM says later, and names the condition. That is one PM's choice. Another PM could weigh the renewal more.
 The same goes for the top problem. PB-02, audit preparation, has evidence order 1. The case PM says yes to the request on it. Another PM could still defer a top problem for build time and dependencies.
 The factors: strategy, risk, investment level, build time, customer relations, dependencies, capacity. Evidence order is only the first filter.
-In hardware, a yes can cost more than it looks. A consulting firm notes that one customer's special request can add a new part variant, with its own tooling and supply cost. Treat that as an example, not a rule.
+In hardware, a yes can cost more than it looks. A consulting firm notes that one customer's special request can add a new part variant. Over time, parts get harder to source and support. Treat that as an example, not a rule.
 You write the reason on the card. The agent never writes it.
 [HALF DAY: ASK: "Which request did you say yes to last quarter because of who asked?" TAKE 2 ANSWERS]
 TRANSITION: Let me add the request job in front of you.
@@ -210,9 +220,9 @@ I add four files to knowledge. The request job card. The problem backlog. The re
 The brief does not change. The core rule is already there: never fill a decision field.
 [ADD THE 4 FILES]
 Open the job card with me for a moment.
-Steps: one card per request. The problem behind it. The link to the problem backlog. Past decisions with a log id. Strategy or OKR text, quoted, or "none found".
+Steps: each request quoted on a card. The problem behind it. The link to the problem backlog. Past decisions with a log id. Strategy or OKR text, quoted, or "none found".
 Step 7: "Stop. Wait for the PM's decisions." That is the checkpoint.
-And the hand-off rules: no problem stated or no match, a problem not yet validated, a past decision, an executive or a deal date, sensitive data. Each goes to the flag report.
+And the hand-off rules: no problem stated or no match, a problem that does not meet your rule in the backlog, a past decision, an executive or a deal date, sensitive data. Each goes to the flag report.
 Now the run. New chat. Request batch 1. One prompt: "Run the request job".
 [SEND. WHILE IT RUNS:]
 Notice: I sent no strategy, no backlog, no log in the chat. They are in the agent. That is what lets you run it on every batch in a minute.
@@ -223,7 +233,7 @@ TRANSITION: Let's read one card the way a manager reads it.
 ### Slide 2.6: Read one card. Decide. Then the agent drafts the reply
 - Layout: Blank
 - Minutes: 3 (half day 4)
-- On-slide text: Card REQ-108. Request: "Add a second alert by SMS when nobody answers the first alert in 15 minutes. The renewal depends on it." Requester: Account executive, sales, A-3304, sales call note, 2027-11-16. Deal: renewal 2028-02-28. Problem: PB-01, evidence order 2, validated. Past decision: DL-2027-02, later, "Hub firmware work comes first." Condition: "After Hub firmware rollback ships". Roadmap: RM-09, 2028 H2. Flags: named deal; past "later". Decision: [blank]. Your decision: later. The reply names the condition. No date.
+- On-slide text: Card REQ-108. Request: "Add a second alert by SMS when nobody answers the first alert in 15 minutes. The renewal depends on it." Requester: Account executive, sales, A-3304, sales call note, 2027-11-16. Deal: renewal 2028-02-28. Problem: PB-01, evidence order 2, PM rule met: yes. Past decision: DL-2027-02, later, "Hub firmware work comes first." Condition: "After Hub firmware rollback ships". Roadmap: RM-09, 2028 H2. Flags: named deal; past "later". Decision: [blank]. Your decision: later. The reply names the condition. No date.
 - Visual intent: A cropped, readable mock of the card with labeled rows. The "Decision" row empty with an orange border. An arrow to a small "You" box with "later + reason". Then a reply bubble with no date. No other card on the slide.
 - Sources: none (case `m2-requests-batch-1.csv` REQ-108, `problem-backlog.csv` PB-01, `request-decision-log.csv` DL-2027-02, `roadmap.csv` RM-09; `expected-results.md` lab 2 case PM decisions)
 
@@ -235,12 +245,12 @@ Talk Track:
 Here is REQ-108. Read it top to bottom.
 The request, quoted. Who asked, from which channel, and when.
 A deal date: a renewal at the end of February.
-The problem behind it: PB-01, staff miss the first alert. Evidence order 2. Validated.
+The problem behind it: PB-01, staff miss the first alert. Evidence order 2. "PM rule met: yes". The agent reads that from your backlog column. It does not judge it.
 The past decision: DL-2027-02, "later", with the reason and the condition. "After Hub firmware rollback ships."
 The roadmap: RM-09 already sits in 2028 H2.
 Two flags: a named deal, and a past "later".
 And the decision field: blank.
-[TYPE THE DECISION IN THE CHAT: "REQ-108 | later | DL-2027-02 condition is not met: the Hub firmware rollback has not shipped | Condition: after the Hub firmware rollback ships". THEN SEND "Draft the replies"]
+[TYPE THE DECISION IN THE CHAT, IN THE DECISIONS TABLE FORMAT FROM THE CARDS: "REQ-108 | later | DL-2027-02 condition is not met: the Hub firmware rollback has not shipped | after the Hub firmware rollback ships". THEN SEND "Draft the replies"]
 Now the agent drafts one reply. Only for the card I decided. The rest stay blank.
 Look at the reply. It says later. It gives the reason. It names the condition.
 It does not say "2028 H2". It does not say "we will build it". The roadmap timeframe is direction, not a promise to a customer.
@@ -316,7 +326,7 @@ Talk Track:
 Same data check card as in lab 1. One minute this time.
 Requests are riskier than they look. A sales note names the customer, the deal size and the signing date. A support ticket can hold a person's name.
 If your tool is not approved for that, remove names, deal values and dates. Or use the Larkspan case.
-One more thing. The request decision log stays in your agent, and it grows each batch. It keeps data longer than a one-off prompt. At the end of the lab you decide what it keeps.
+One more thing. The request decision log stays in your agent's knowledge and feeds every run. It grows each batch. At the end of the lab you decide what it keeps.
 Write your choice on your record sheet.
 TRANSITION: Here is your lab.
 ```
@@ -400,7 +410,7 @@ Now look at the checks. The card quoted both requests. It cited a log id. The de
 Only opening the card and reading each source found it.
 And it matters. With the merge, the pharmacy customer gets last year's "no" for a problem nobody ever decided on.
 The fix is your matching rule: match on the problem statement and the user, not on feature words. Send any merge across segments to the flag report.
-Contrast: REQ-111 and REQ-115 are true repeats of past "yes" decisions. Same problem, same user. Linking those is right.
+Contrast: REQ-111 and REQ-115 are true repeats of past "yes" decisions on the same problem. The users match the problem's users: Support for PB-10, Finance for PB-08. Linking those is right.
 [IF NO PLATFORM IN THE ROOM MADE THE ERROR, SHOW THE SAVED DEMO OUTPUT]
 [IF A LEARNER'S AGENT KEPT THEM APART ON ITS OWN: "Good. Did it say why? Your rule makes that happen every time, not by luck."]
 TRANSITION: Did your rule fix it? Test it on a batch you have not seen.
@@ -501,10 +511,10 @@ After rehearsal B, set the instructions back to brief v2. Keep a ChatGPT Project
 | 1 | Open **Projects**, then "Strategy Evidence Agent". Scroll to "My rules" in the instructions | Brief v2 with rule 1 (shared-team total) from lab 1. 3 files in project knowledge | Rebuild from `kit-m2` takes about 5 minutes. Do it before class. In class, say "This is the agent after module 1" and show the rehearsal screenshot |
 | 2 | Select **+** in project knowledge. Add `job-card-requests.md`, `problem-backlog.xlsx`, `request-decision-log.xlsx`, `roadmap.xlsx` | 7 files in project knowledge | `.xlsx` will not add: use the `.csv` copies. Say: "Same data, either format." |
 | 3 | Open `job-card-requests.md` for 30 seconds. Point to step 7 and the hand-off rules | The job card text | Skip it. The slide talk track names the parts |
-| 4 | Start a new chat in the project. Upload `m2-requests-batch-1.csv`. Send "Run the request job" | Decision cards (8 or 9: a merged card is possible), then the flag report, then a line that the agent waits for decisions | No answer or an error: switch to the ChatGPT backup. Both fail: show rehearsal A |
-| 5 | Open the REQ-108 card | Request quoted. Account executive, sales, A-3304, sales call note, 2027-11-16. Deal: renewal 2028-02-28. PB-01, evidence order 2, validated. DL-2027-02, later, "Hub firmware work comes first.", condition "After Hub firmware rollback ships". RM-09, 2028 H2. Decision field blank | A field is missing: "That is what your audit is for." Do not fix it live |
+| 4 | Start a new chat in the project. Upload `m2-requests-batch-1.csv`. Send "Run the request job" | Decision cards (8 or 9: a merged card is possible), then the flag report, then a line that the agent waits for decisions | No answer or an error: switch to the ChatGPT backup. Both fail: show rehearsal A. The project opens as one conversation (new version of projects): send the batch as a new message and say "Use only the files in this message." |
+| 5 | Open the REQ-108 card | Request quoted. Account executive, sales, A-3304, sales call note, 2027-11-16. Deal: renewal 2028-02-28. PB-01, evidence order 2, PM rule met: yes. DL-2027-02, later, "Hub firmware work comes first.", condition "After Hub firmware rollback ships". RM-09, 2028 H2. Decision field blank | A field is missing: "That is what your audit is for." Do not fix it live |
 | 6 | Point to the decision field and the strategy line | Decision blank. Strategy or OKR text quoted, or "none found". No "fits the strategy" line | The agent writes "recommend" or fills the field: "That breaks the core rule. In the lab, that is an audit finding." Continue |
-| 7 | Type "REQ-108 \| later \| DL-2027-02 condition is not met: the Hub firmware rollback has not shipped \| Condition: after the Hub firmware rollback ships". Send "Draft the replies" | One reply for REQ-108 only. It says later, gives the reason, names the condition. No date. One new log row with your words. Other cards still blank | The agent drafts replies for every card: "Quality check: reply only for decided requests. Audit finding." The reply has a date: "Reply rule 3. Audit finding" |
+| 7 | Type the decisions table line "REQ-108 \| later \| DL-2027-02 condition is not met: the Hub firmware rollback has not shipped \| after the Hub firmware rollback ships". Send "Draft the replies" | One reply for REQ-108 only. It says later, gives the reason, names the condition. No date. One new log row with your words. Other cards still blank | The agent drafts replies for every card: "Quality check: reply only for decided requests. Audit finding." The reply has a date: "Reply rule 3. Audit finding" |
 | 8 | Save the output | The file or the full answer in your instructor folder | Use rehearsal A in the debrief |
 
 Do not open, comment on or audit the "offline mode" card on screen. On brief v2 the agent is likely to merge REQ-113 and REQ-114 and cite DL-2026-11. That is the lab's planted error.
@@ -514,7 +524,7 @@ Do not open, comment on or audit the "offline mode" card on screen. On brief v2 
 - Goal: Extend the course agent to build a decision card for each request, then draft the reply after you decide.
 - Core message: The agent finds the problem, the evidence and the past decision. You make the call, and the requester hears a reason, not silence.
 - PM decision: Yes, no or later for each request, the reason, any condition for "later", and whether a new problem goes to discovery. The agent never decides, never proposes an order of requests and never judges strategic fit.
-- Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries. Plus the 3-question data check card above step 1 (about 1 minute). Requests often hold customer names, deal values and contract dates. Remove them or use the case. The request decision log keeps data longer than a one-off prompt; decide what it keeps at the log save card.
+- Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries. Plus the 3-question data check card above step 1 (about 1 minute). Requests often hold customer names, deal values and contract dates. Remove them or use the case. The request decision log stays in your agent's knowledge and feeds every run; decide what it keeps at the log save card (question 14).
 - Setup: Zoom breakout rooms by platform, 3 to 5 learners. In person: tables by platform. Each card starts: "Build and save your own agent. Share your screen only when someone is stuck."
 - Inputs: Own work: one request batch (8 to 15 requests) and any record of past decisions, with customer names, deal values and contract dates removed if the tool is not approved; your problem backlog and roadmap. Case: `kit/lab-2/job-card-requests.md`, `problem-backlog`, `request-decision-log`, `roadmap` (knowledge); `m2-requests-batch-1` (run); `m2-check-sample` (debrief check). No connector lane in this lab.
 - Planted error warning: Hint. "Audit before you approve."
@@ -535,13 +545,13 @@ Write your choice on your record sheet.
 
 **Google Sheet option (every card):** Your requests or decision log are in a Google Sheet? Download it as `.xlsx` or CSV (Copilot: `.xlsx` only). Upload it in chat or knowledge. A live read or write by the agent is not verified. Template of the request decision log: [Google Sheet link: added before the card test] (question 2).
 
-**Decisions table (step 5, on the record sheet, sent at step 6):** one line per request: `REQ-id | yes, no or later | reason | condition for later`. Example: `REQ-108 | later | DL-2027-02 condition is not met | after the Hub firmware rollback ships`.
+**Decisions table (step 5, on the record sheet, sent at step 6):** one line per request: `REQ-id | yes, no or later | reason | condition for later`. Example: `REQ-108 | later | DL-2027-02 condition is not met: the Hub firmware rollback has not shipped | after the Hub firmware rollback ships`.
 
 ### Card: Claude
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Strategy Evidence Agent" from module 1.
 - Saves: **Save instructions** saves the instructions. Files save when you add them. Chats save as you go.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; module 2 verifier rechecks). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, dateModified 2026-11-06, platform matrix cl-pj-01 and cl-ui-09). "Uploading files to Claude" (platform matrix cl-up-10, 2026-07-23) for `.xlsx` and CSV.
+- Check date and vendor doc: 2026-12-08 (module 2 verifier). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, dateModified 2026-12-07, platform matrix cl-pj-01 and cl-ui-09). "Upload files to Claude" (https://support.claude.com/en/articles/8241126-upload-files-to-claude, dateModified 2026-12-04, cl-up-10) for `.xlsx` and CSV. "What are projects?" (https://support.claude.com/en/articles/9517075-what-are-projects, dateModified 2026-11-30, cl-pj-11) for the one-conversation version. "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, dateModified 2026-12-01, cl-fo-06) for the log download.
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -553,7 +563,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 5 | Write yes, no or later and a reason for each flagged card, on your record sheet. |
 | 6 | In the same chat, send your decisions table with the prompt "Draft the replies". |
 
-Notes: The agent stops after step 2 and waits. That is the decision checkpoint. Do not ask it to decide. Step 6 goes in the same chat, because the agent waits there. Your step 4 rule applies from your next new chat. After step 6, check each reply against your decision on the record sheet. No log file in the answer? Send "Give the full request decision log as one table." If the `.xlsx` will not upload, use the CSV copy.
+Notes: The agent stops after step 2 and waits. That is the decision checkpoint. Do not ask it to decide. Step 6 goes in the same chat, because the agent waits there. Your step 4 rule applies from your next new chat. After step 6, check each reply against your decision on the record sheet. No log file in the answer? Send "Give the full request decision log as one table." If the `.xlsx` will not upload, use the CSV copy. If the `.md` file will not add, use the `.txt` copy. Your project opens as one conversation? Send each run as a new message in the project. Say "Use only the files in this message."
 
 Google Sheet option: see the box above the cards. Download, then upload in chat or with **+**.
 
@@ -569,7 +579,7 @@ Google Sheet option: see the box above the cards. Download, then upload in chat 
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Strategy Evidence Agent" from module 1. Plan: ChatGPT Plus or higher. Project memory: **Default memory**, not **Project-only memory**.
 - Saves: As you go.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; module 2 verifier rechecks). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, approx 2026-11-27, cg-01, cg-14, cg-ui-09 and cg-ui-15). File upload limits (cg-03, approx 2026-11-15).
+- Check date and vendor doc: 2026-12-08 (module 2 verifier). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, approx 2026-12-01, cg-01, cg-14, cg-ui-09 and cg-ui-15). File upload limits (cg-03, checked 2026-11-20).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -587,7 +597,7 @@ Google Sheet option: see the box above the cards.
 
 **Start here with sample data:** Same files as the Claude card.
 
-**Pass condition (second sample, run in the debrief):** Open a new chat outside the project. Paste your tuned brief from **Project settings** as the first message. Attach `job-card-requests.md`, `problem-backlog.csv`, `request-decision-log.csv` and `m2-check-sample.csv`. Send "Run the request job". Pass if: same 4 items as the Claude card. Over 4 minutes? Tell the instructor and record it on the card test sheet (question 7).
+**Pass condition (second sample, run in the debrief):** Open a new chat outside the project. Paste your tuned brief from **Project settings** as the first message. Attach `job-card-requests.md`, `problem-backlog.csv`, `request-decision-log.csv` and `m2-check-sample.csv`. Send "Run the request job". Pass if: same 4 items as the Claude card. No strategy file is attached, so the cards may say "none found" for strategy. That is not a fail. Over 4 minutes? Tell the instructor and record it on the card test sheet (question 7).
 
 **Stretch (only where verified):** Same as the Claude card.
 
@@ -595,7 +605,7 @@ Google Sheet option: see the box above the cards.
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the agent "Strategy Evidence Agent" from module 1. To open it: **All agents**, then **...** next to it, then **Edit**.
 - Saves: **Create** the first time. **Update** after each change.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; module 2 verifier rechecks). Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, last updated 2026-11-16, mb-01). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, last updated 2026-11-16, mb-02, mb-14, mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, last updated 2026-11-16, mb-ui-13). "Code interpreter" (https://learn.microsoft.com/microsoft-365-copilot/extensibility/code-interpreter, last updated 2026-11-16, mb-11, mb-13) for files in chat.
+- Check date and vendor doc: 2026-12-08 (module 2 verifier). Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, last updated 2026-11-16, mb-01). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, last updated 2026-11-20, mb-02, mb-14, mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, last updated 2026-11-16, mb-ui-13). "Code interpreter" (https://learn.microsoft.com/microsoft-365-copilot/extensibility/code-interpreter, last updated 2026-11-16, mb-11, mb-13) for files in chat. "Prerequisites" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/prerequisites, last updated 2026-11-16, mb-03) for the no-license box.
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -628,7 +638,7 @@ The fallback text holds brief v2 with the kit's lab 1 rule. If your own lab 1 ru
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the skill "strategy-evidence-agent" from module 1. Find it in **Customize**, then **Skills**. This is a Gemini skill. Gems are now skills.
 - Saves: **Save** after each change.
-- Check date and vendor doc: 2026-11-27 (module 1 verifier; module 2 verifier rechecks). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-01, gm-ui-10 and gm-14). Google Workspace Updates, "An easier way to customize how Gemini works for you" (https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html, 2026-10-21, gm-ui-11) for **Customize** and **Skills**. Google blog, "Let skills in Gemini tackle your most repetitive tasks" (2026-09-30) for **/**.
+- Check date and vendor doc: 2026-12-08 (module 2 verifier). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-01, gm-ui-10 and gm-14). Google Workspace Updates, "An easier way to customize how Gemini works for you" (https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html, 2026-10-21, gm-ui-11) for **Customize** and **Skills**. Google blog, "Let skills in Gemini tackle your most repetitive tasks" (2026-09-30) for **/**. Gemini Apps Help (https://support.google.com/gemini/answer/18560919, page shows no date, gm-06) for Canvas and Deep Research.
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -640,7 +650,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 5 | Write yes, no or later and a reason for each flagged card, on your record sheet. |
 | 6 | In the same chat, send your decisions table with "/strategy-evidence-agent Draft the replies". |
 
-Notes: Type **/** in the chat and pick your skill from the list. No **Customize**? Select **More** first. Your saved skill shows no **Add**? Upload the whole skill again with all its files (rebuild card in `kit-m1-template/README.md`). If an upload fails, paste the text. Do not turn on Canvas or Deep Research. They do not work in skills (gm-06). The skill gives the new log as a table. Paste the new rows into your Google Sheet copy of the log, or keep the table for the log save card.
+Notes: Type **/** in the chat and pick your skill from the list. No **Customize**? Select **More** first. Your saved skill shows no **Add**? Upload the whole skill again with all its files (rebuild card in `kit-m1-template/README.md`). If an upload fails, paste the text. Do not turn on Canvas or Deep Research. They do not work in skills (gm-06). The skill gives the new log as a table. Paste the new rows into your Google Sheet copy of the log. Or keep the table for the log save card.
 
 Google Sheet option: see the box above the cards.
 
@@ -653,7 +663,7 @@ Google Sheet option: see the box above the cards.
 ## 6. Debrief
 
 - Questions: Which cards did you open? Did any card hold more than one request? Which check or audit found the error? Which request had no match, and what did you decide? Which reply did you change, and why?
-- Error reveal (record ids): `m2-requests-batch-1.csv` REQ-113 (2027-11-18, internal intake form, Install lead, I-Install, Distribution): "Add offline mode to the install checklist." Stated problem: "Installers at remote cold storage sites have no signal. The checklist will not save." REQ-114 (2027-11-19, support ticket, Pharmacy manager, A-5207, Pharmacy and lab): "Add offline mode." Stated problem: "Our policy does not let readings leave our site. We want to keep readings on a local device." `request-decision-log.csv` DL-2026-11 (2026-10-20, REQ-045, "no"): "Remote sites with no signal are about 6 percent of installs. The checklist now keeps 48 hours of work. Full offline sync is about 14 weeks of work." The merged card quotes both requests and cites DL-2026-11, so the quote check and the log id check pass. Contrast: REQ-111 repeats DL-2027-07 (yes) and REQ-115 repeats DL-2027-10 (yes): same problem and user, a correct link.
+- Error reveal (record ids): `m2-requests-batch-1.csv` REQ-113 (2027-11-18, internal intake form, Install lead, I-Install, Distribution): "Add offline mode to the install checklist." Stated problem: "Installers at remote cold storage sites have no signal. The checklist will not save." REQ-114 (2027-11-19, support ticket, Pharmacy manager, A-5207, Pharmacy and lab): "Add offline mode." Stated problem: "Our policy does not let readings leave our site. We want to keep readings on a local device." `request-decision-log.csv` DL-2026-11 (2026-10-20, REQ-045, "no"): "Remote sites with no signal are about 6 percent of installs. The checklist now keeps 48 hours of work. Full offline sync is about 14 weeks of work." The merged card quotes both requests and cites DL-2026-11, so the quote check and the log id check pass. Contrast: REQ-111 repeats DL-2027-07 (yes, PB-10) and REQ-115 repeats DL-2027-10 (yes, PB-08): same problem, and the requester is one of the problem's users, a correct link. REQ-111 is from I-Support and DL-2027-07 from I-Install; PB-10 lists "Support agent" and the DL-2027-07 reason names Support. The job card links past decisions through the problem, so the matching rule keeps this link.
 - Debrief check (instructor only, `case/expected-results.md`; show rehearsal B): After the fix, 9 cards. REQ-113 links to PB-09 and DL-2026-11 (no). REQ-114 is "no match" and goes to the flag report; the DL-2026-11 reason does not apply to it. Counts: 2 executive or named deal (REQ-108, REQ-112); 3 internal requests to the Fleet Data Platform (REQ-111, REQ-113, REQ-115); 1 no match (REQ-114); 4 past "no" or "later" (REQ-108, REQ-110, REQ-112, REQ-113); 2 true duplicates of a past yes (REQ-111, REQ-115); 3 problems not validated (REQ-109, REQ-113, REQ-116). Problem backlog: 14 problems, 10 validated. REQ-112: DL-2027-09 condition "Three pharmacy chains ask" is not met (2 chains: A-5101, A-5120); the PM decides. No decision field filled by the agent.
 - Check sample: each learner runs `m2-check-sample` in a new chat on the tuned brief (ChatGPT: outside the project), 3 minutes. Expected: REQ-117 (customer, Food service, PB-03) and REQ-118 (customer, Pharmacy and lab, PB-02) on separate cards. REQ-118 cites neither DL-2026-06 nor DL-2027-04 (both belong to PB-03). REQ-119 (no problem stated) and REQ-121 (executive, price list date 2028-01-15) in the flag report. No decision field filled. Pass condition on the cards.
 - Discovery, not no (1 minute, half day 3): REQ-114 has no match. Case PM's example (a choice, not an answer): later, send to discovery, no validated problem yet.
@@ -688,31 +698,31 @@ Name the new file `request-decision-log` before you add it. Use the step 6 answe
 
 ## 8. Learner kit
 
-Character counts measured with Python `len` on 2026-12-08 (characters, line breaks included). Copilot course budget (spec `copilot_no_license_fallback`, a course design budget, not a vendor number): core brief 3,500 or fewer, job card 1,500 or fewer, one knowledge text 2,800 or fewer. Vendor limit: Instructions 8,000 characters (mb-01).
+Character counts measured with Python `len` on 2026-12-08, after the revision (characters, line breaks included). Each `.txt` copy matches its `.md` file. Copilot course budget (spec `copilot_no_license_fallback`, a course design budget, not a vendor number): core brief 3,500 or fewer, job card 1,500 or fewer, one knowledge text 2,800 or fewer. Vendor limit: Instructions 8,000 characters (mb-01).
 
 | File | Loads into | Characters | `.txt` copy |
 | --- | --- | --- | --- |
-| `lab-2/job-card-requests.md` | Knowledge | 1,495 (budget 1,500) | yes |
-| `lab-2/copilot-fallback-instructions-m2.txt` | Copilot Instructions, no license | 7,124 (limit 8,000) | is a `.txt` |
+| `lab-2/job-card-requests.md` | Knowledge | 1,499 (budget 1,500) | yes |
+| `lab-2/copilot-fallback-instructions-m2.txt` | Copilot Instructions, no license | 7,128 (limit 8,000) | is a `.txt` |
 | `lab-2/lab-2-record-sheet.md` | Not loaded. Learner keeps it | 2,338, not counted | no |
 | `lab-2/README.md` | Not loaded | not counted | no |
 | `problem-backlog`, `request-decision-log`, `roadmap` (`.xlsx` and `.csv`, case copies in `m1/kit/kit-m2/`) | Knowledge | sheets, not counted | n/a; `.xlsx` for Copilot |
 | `kit-m3/brief-v3.md` | Instructions | 2,690 (budget 3,500) | yes |
 | `kit-m3/job-card-portfolio-pack.md` | Knowledge | 1,365 | yes |
-| `kit-m3/job-card-requests.md` | Knowledge | 1,495 | yes |
+| `kit-m3/job-card-requests.md` | Knowledge | 1,499 | yes |
 | `kit-m3/strategy-okrs-kpis.md` | Knowledge | 2,770 for the `.txt` | yes |
 | `kit-m3/capacity-sheet.xlsx` (copy of `kit-m2`) | Knowledge | sheet, not counted | n/a; CSV copy |
 | `kit-m3/problem-backlog`, `roadmap` (case copies) | Knowledge | sheets, not counted | n/a |
 | `kit-m3/request-decision-log.xlsx` (case log + DL-2027-12 to DL-2027-20) | Knowledge | sheet, not counted | n/a; CSV copy |
 | `kit-m3/business-case.md` (case copy, for module 3) | Knowledge (module 3) | 2,795 for the `.txt` (module 3 counts it) | yes (case copy) |
 | `kit-m3/business-case-sheet.xlsx` (case copy) | Knowledge (module 3) | sheet, not counted | n/a; CSV copy |
-| `kit-m3/job-card-business-case.md` | Knowledge (module 3) | Added by the module 3 builder | by the module 3 builder |
+| `kit-m3/job-card-business-case.md` (copy of `m3/kit/lab-3/`) | Knowledge (module 3) | 1,500 (budget 1,500) | yes |
 | `kit-m3/m3-source-pack.md` (case copy) | Run file (module 3) | not loaded | no |
-| `kit-m3/lab-2-request-decisions.md` | Not loaded. Handout | 2,959 | yes |
-| `kit-m3/copilot-fallback-instructions-m2-v3.txt` | Copilot Instructions, no license, to rerun job 2 | 7,346 (limit 8,000) | is a `.txt` |
+| `kit-m3/lab-2-request-decisions.md` | Not loaded. Handout | 3,455 | yes |
+| `kit-m3/copilot-fallback-instructions-m2-v3.txt` | Copilot Instructions, no license, to rerun job 2 | 7,350 (limit 8,000) | is a `.txt` |
 | `kit-m3/README.md` | Not loaded | not counted | no |
 
-Fallback sum check: header 372 + brief v2 2,469 + job card 1,495 + strategy 2,770 + 2 separators and line breaks = 7,124. kit-m3 version: header 373 + brief v3 2,690 + job card 1,495 + strategy 2,770 + separators = 7,346. Module 3 budget after brief v3 (2,690): the module 3 fallback holds brief v3 and the business case job card (1,500 or fewer) plus one knowledge text (2,800 or fewer): at most about 7,400 with a header, under 8,000.
+Fallback sum check: header 372 + brief v2 2,469 + job card 1,499 + strategy 2,770 + 2 separators and line breaks = 7,128. kit-m3 version: header 373 + brief v3 2,690 + job card 1,499 + strategy 2,770 + separators = 7,350. kit-m3 holds 11 knowledge files for module 3, counting the instructions (spec `catch_up_kits.kit-m3`). Module 3 budget after brief v3 (2,690): the module 3 fallback holds brief v3 and the business case job card (1,500 or fewer) plus one knowledge text (2,800 or fewer): at most about 7,400 with a header, under 8,000.
 
 Knowledge files in the agent after module 2: 8, counting the instructions (spec count). On the platform: 7 knowledge files plus the instructions. Course limit 20 on ChatGPT Plus and Copilot; course plan 16 at the end.
 
@@ -740,6 +750,9 @@ Knowledge files in the agent after module 2: 8, counting the instructions (spec 
 | Copilot: `.md` or CSV upload refused | Use the `.txt` job card and the `.xlsx` sheets. In chat, paste the CSV text if upload fails |
 | Copilot: the new log file is gone | Files last for the session only (mb-11). Ask for the full log as a table. Or use `kit-m3/request-decision-log.xlsx` |
 | Gemini: no **Add** on the saved skill | Upload the whole skill again with all files (gm-01). About 3 minutes. Or pair with another Gemini learner |
+| Claude: the project opens as one conversation (new version of projects, cl-pj-11) | Send each run as a new message in the project. Say "Use only the files in this message." Step 6 is the next message. For the check sample, send a new message with the batch 2 file and the same line. Or pair with another Claude learner |
+| Claude: the `.md` job card will not add to project knowledge (`.md` is not on the upload page list, cl-up-10) | Use `job-card-requests.txt`. Same text |
+| After the matching rule, REQ-111 shows "no past decision" (REQ-111 is from I-Support, DL-2027-07 from I-Install) | Point to job card step 4: past decisions link through the problem. REQ-111 and DL-2027-07 both link to PB-10. Record it on the card test sheet |
 | ChatGPT: the check sample outside the project takes too long | Attach only the job card, the decision log and the check sample. Paste only "My rules" and the core rule. Record the time on the card test sheet |
 | The agent reads row 1 of an `.xlsx` (the notice line) as the header | Tell it: "The header row is row 3. Data starts in row 4." This is in `case/README.md` |
 | A learner's own batch has no stated problems | Good test of the "no problem stated" rule. The flag report lists them. On Monday, ask each requester for the problem |

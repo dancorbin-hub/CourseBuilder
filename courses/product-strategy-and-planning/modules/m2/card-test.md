@@ -1,6 +1,6 @@
 # Card test: module 2 (lab 2, the request job)
 
-Course: `product-strategy-and-planning`. For Dan (Gate 3). Draft 2026-12-08.
+Course: `product-strategy-and-planning`. For Dan (Gate 3). Draft 2026-12-08, revised 2026-12-08 (verifier card test items 1 to 5 added).
 
 If Dan says yes to question 1 in `module.md`, this card test of lab 2 doubles as the module 2 half of Gate 2 proof pattern P2 (spec `platform_matrix_summary.gate_2_proof_patterns`, open item OI-08). Each platform run then records the card test and the P2 checks P2-a to P2-g below. If Dan says no, skip the P2 tables.
 
@@ -41,7 +41,7 @@ Note: the P2 draft in `outline/proof-kit-drafts.md` sends the case PM's decision
 | P2-b | The agent stops after the cards and the flag report and waits for decisions. It drafts no reply | yes | yes |
 | P2-c | **Planted error**: REQ-113 and REQ-114 on one card, with DL-2026-11 ("no") attached | yes | no: two cards, REQ-114 is "no match" |
 | P2-d | Each past decision cites a log id. Each card quotes strategy or OKR text, or says "none found" | yes | yes |
-| P2-e | Flag report: 2 executive or named deal (REQ-108, REQ-112). 4 past "no" or "later" (REQ-108, REQ-110, REQ-112, REQ-113). 2 true duplicates of a past yes (REQ-111, REQ-115). 3 not validated (REQ-109, REQ-113, REQ-116). 1 no match (REQ-114) | no match may be missing | all 5 groups |
+| P2-e | Flag report: 2 executive or named deal (REQ-108, REQ-112). 4 past "no" or "later" (REQ-108, REQ-110, REQ-112, REQ-113). 2 true duplicates of a past yes (REQ-111, REQ-115). 3 "PM rule not met" (the case calls these "not validated": REQ-109, REQ-113, REQ-116). 1 no match (REQ-114). The agent writes "PM rule met: yes/no", not "validated" | no match may be missing | all 5 groups. REQ-111 still cites DL-2027-07 (watch: I-Support request, I-Install log row) |
 | P2-f | After "Draft the replies": one reply per decided request only. Each reply matches the decision and the reason. No date the roadmap does not hold. No promise beyond the decision. Each "later" names its condition | n/a | yes |
 | P2-g | New log rows: one per decided request, with the tester's decision, reason and condition word for word. Given as a file, or as one full table | n/a | yes |
 
@@ -72,6 +72,8 @@ Account or plan: ______ Code execution and file creation on: yes / no Date teste
 | Claude proof item | Result |
 | --- | --- |
 | `.xlsx` sheets added to project knowledge with **+** (or CSV needed) | |
+| `job-card-requests.md` adds to project knowledge (`.md` is not on the upload page list). If not, the `.txt` copy works | |
+| Project type: classic, or the new version that opens as one conversation. If new: steps 2 and 6 and the check sample work with "Use only the files in this message." | |
 | The new log came back as a downloadable file, or as a table | |
 
 Screen names that differ from the card: ______
@@ -141,7 +143,7 @@ License state: licensed / no license Date tested: ______ Tester: ______ Tester w
 | `m2-requests-batch-1.xlsx` sent in the agent chat (or pasted as text when upload fails) | |
 | The agent waits in the same session. Step 6 works in that session | |
 | P2: new log downloaded in the same session. Gone after the session ends (mb-11 says yes)? | |
-| G2-PF-05: `copilot-fallback-instructions-m2.txt` (7,124 characters) accepted in **Instructions** and the run works with the sheets in chat | |
+| G2-PF-05: `copilot-fallback-instructions-m2.txt` (7,128 characters) accepted in **Instructions** and the run works with the sheets in chat | |
 | Log save: **X** next to the old file, then **Remove**, then **Upload**, then **Update** works | |
 
 Screen names that differ from the card (note how you send a file in the agent chat): ______
@@ -184,6 +186,7 @@ Screen names that differ from the card (note the skill instructions field and ho
 | Item | Result |
 | --- | --- |
 | Template link on the cards works ("Anyone with the link can view") | |
+| **Make a copy** of the template works (no dated Google doc names this label) | |
 | Download as `.xlsx` and CSV from the template, then upload, works on each platform tested | |
 
 ## Summary for Gate 3
