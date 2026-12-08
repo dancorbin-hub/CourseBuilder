@@ -1,0 +1,249 @@
+{
+ "slides": [
+  {
+   "id": "3.1",
+   "layout": "Chapter Break",
+   "kind": "bullets",
+   "title": "The weekly run",
+   "lead": "Read the flags, not every item.",
+   "items": [
+    "Add a weekly feedback job.",
+    "Count accounts, not mentions.",
+    "Make the agent say \"no fit\"."
+   ],
+   "visual_todo": "Small rung icon: rung 2 lit, with a weekly calendar loop."
+  },
+  {
+   "id": "3.2",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Feedback every day. Who reads it all?",
+   "highlight": "Who reads it all?",
+   "items": [
+    "Tagging by hand is slow and inconsistent.",
+    "Each week's feedback export, then tagged items, a what changed summary and a flag report."
+   ],
+   "visual_todo": "Headline in navy. Line 2 as a strip: four channel icons (ticket, call note, install note, request form) feeding in, three outputs at the end. No numbers."
+  },
+  {
+   "id": "3.3",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Count accounts, not mentions",
+   "highlight": "accounts",
+   "items": [
+    "One account, five tickets: 1 account.",
+    "Pervasiveness: how many accounts and segments."
+   ],
+   "callout": "A loud channel is not a widespread problem.",
+   "visual_todo": "Left: 5 ticket icons from one building, \"= 1 account\" in orange. Right: 5 buildings with one ticket each, \"= 5 accounts\" in teal."
+  },
+  {
+   "id": "3.4",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Internal platforms: the loudest team is not the widest need",
+   "highlight": "widest need",
+   "lead": "Fleet Data Platform (internal)",
+   "items": [
+    "Customers: Support, Install, Customer Success, Finance.",
+    "Count teams, not messages.",
+    "Passed-on feedback: count the customer account."
+   ],
+   "visual_todo": "Platform tile in the center, four team tiles around it. One team tile with many message bubbles, three with one each. Bottom line in teal."
+  },
+  {
+   "id": "3.5",
+   "layout": "1_prompt",
+   "kind": "bullets",
+   "title": "Add the weekly feedback job. Run week 1, then week 2.",
+   "lead": "Running example: Larkspan Systems.",
+   "visual_todo": "Claude logo (demo platform). Small list: 2 new files, 2 run files.",
+   "items": [
+    "Feedback weeks of 2027-11-02 and 2027-11-09."
+   ]
+  },
+  {
+   "id": "3.6",
+   "layout": "Blank",
+   "kind": "steps",
+   "title": "Read the weekly report: four parts",
+   "highlight": "four parts",
+   "items": [
+    "Tagged items: one tag or \"no fit\", with a quoted reason.",
+    "What changed: accounts per tag, last week and this week.",
+    "The \"no fit\" group.",
+    "Flag report: your decisions go here."
+   ],
+   "visual_todo": "Cropped mock from the demo run: tagged rows F-1222 P04 and F-1229 P09, the what changed header row, the flag report header. Numbers 1 to 4 in orange circles."
+  },
+  {
+   "id": "3.7",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Rung 2: read the flags and a sample",
+   "highlight": "Rung 2",
+   "lead": "Rung 2: recurring run with a flag report. Each week you read:",
+   "items": [
+    "The flag report.",
+    "The what changed summary.",
+    "10 random items.",
+    "Every \"no fit\" item."
+   ],
+   "callout": "You do not read every item.",
+   "visual_todo": "Ladder graphic, rung 2 lit. Check marks on the 4 lines. \"every item\" crossed out."
+  },
+  {
+   "id": "3.8",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Report every change. Call no trend.",
+   "highlight": "Call no trend.",
+   "items": [
+    "The agent reports the change in accounts for every tag.",
+    "Every \"no fit\" group goes to the flag report.",
+    "No number decides what you see.",
+    "You decide what needs discovery."
+   ],
+   "callout": "One week is not a trend.",
+   "visual_todo": "What changed table header (Tag, Accounts last week, Accounts this week, Change, Items this week) with blank rows."
+  },
+  {
+   "id": "3.9",
+   "layout": "Blank",
+   "kind": "tiles",
+   "title": "Who starts the weekly run?",
+   "highlight": "starts",
+   "tiles": [
+    {
+     "head": "Core path, all 4 platforms",
+     "text": "You start the run when the export arrives."
+    },
+    {
+     "head": "Schedule",
+     "text": "Stretch on the Claude card only."
+    },
+    {
+     "head": "Not in this course",
+     "text": "ChatGPT, Copilot, Gemini."
+    }
+   ],
+   "visual_todo": "Tile 1: 4 platform logos with a hand icon. Tile 2: Claude logo with a clock icon. Tile 3: the other 3 logos grayed. No setup screens."
+  },
+  {
+   "id": "3.10",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Lab 3 brief: Add the weekly feedback job",
+   "lead": "Goal: Tag a week of feedback against your backlog. Report what changed.",
+   "items": [
+    "Add the job.",
+    "Run week 1.",
+    "Run week 2.",
+    "Decide each flag.",
+    "Audit 10 items and the \"no fit\" group.",
+    "Add a \"no fit\" rule."
+   ],
+   "box": {
+    "label": "FULL STEPS",
+    "text": "Your step card in the workbook (Pragmatic Learning Hub)."
+   },
+   "visual_todo": "Workbook pointer as a footer line. Nothing else on the slide."
+  },
+  {
+   "id": "3.11",
+   "layout": "Activity",
+   "kind": "bullets",
+   "title": "Lab 3: done when",
+   "items": [
+    "The week 2 what changed summary is complete, counted by account.",
+    "Each flag has your decision.",
+    "You audited 10 items and the \"no fit\" group.",
+    "You added a \"no fit\" rule."
+   ],
+   "callout": "Audit before you approve.",
+   "box": {
+    "label": "DATA SAFETY",
+    "text": "Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss."
+   },
+   "visual_todo": "Orange box to the right of the success check. Script cannot draw two columns."
+  },
+  {
+   "id": "3.12",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Lab 3: Add the weekly feedback job",
+   "lead": "Build and save your own agent. Share your screen only when someone is stuck.",
+   "items": [
+    "0 to 3: add 2 files.",
+    "3 to 9: run week 1.",
+    "9 to 14: run week 2.",
+    "14 to 18: decide each flag.",
+    "18 to 25: audit.",
+    "25 to 28: add your rule."
+   ],
+   "visual_todo": "Timeline bar with the 6 blocks. Room by platform as 4 small tiles."
+  },
+  {
+   "id": "3.13",
+   "layout": "debrief",
+   "kind": "questions",
+   "title": "Rerun week 2 with your rule",
+   "lead": "New chat. Send both exports with \"Run the weekly feedback job\".",
+   "items": [
+    "While it runs: Which problems move?",
+    "Which need discovery?"
+   ],
+   "visual_todo": "Timer 3 MIN."
+  },
+  {
+   "id": "3.14",
+   "layout": "debrief",
+   "kind": "questions",
+   "title": "Audit reveal: what hid in your \"no fit\" group?",
+   "highlight": "\"no fit\" group",
+   "items": [
+    "Which check or audit found the error?",
+    "What was in your \"no fit\" group?"
+   ],
+   "callout": "F-1215 to F-1219: 4 accounts want inspector read-only access, not a report. Tagged P02: 3 accounts became 7.",
+   "visual_todo": "Reveal box on click, after answers. Add F-1215 text, the P02 row before (3 to 7, +4) and after (3 to 3, 0), and the new \"no fit\" group of 4 accounts."
+  },
+  {
+   "id": "3.15",
+   "layout": "debrief",
+   "kind": "bullets",
+   "title": "Check sample: a week you have not seen",
+   "highlight": "not seen",
+   "lead": "A new week, tuned brief.",
+   "items": [
+    "F-1305 to F-1307: \"no fit\", not P06.",
+    "Flagged: 3 accounts.",
+    "P01: 2 accounts, not 4."
+   ],
+   "callout": "Run it after class (about 5 minutes).",
+   "visual_todo": "Screenshot of the instructor's saved check sample result, with the 3 pass items circled. Small card image with \"after class\"."
+  },
+  {
+   "id": "3.16",
+   "layout": "Blank",
+   "kind": "statement",
+   "title": "Export last week's feedback. Run the job. Read only the flag report.",
+   "highlight": "Read only the flag report.",
+   "lead": "What you do Monday",
+   "visual_todo": "Calendar icon with \"Monday\"."
+  },
+  {
+   "id": "3.17",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Save your backlog",
+   "lead": "Your card has the steps for your platform.",
+   "items": [
+    "Download the backlog from your rerun.",
+    "Replace problem-backlog in your agent's knowledge."
+   ],
+   "visual_todo": "Small platform row: Claude, ChatGPT, Copilot, Gemini."
+  }
+ ]
+}
