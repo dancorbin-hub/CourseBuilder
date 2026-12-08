@@ -26,7 +26,7 @@ This is the state module 5 assumes. Module 4 delivers it in `modules/m4/kit/kit-
 
 | Part | State after lab 4 | Status |
 | --- | --- | --- |
-| Instructions | Brief v5 from module 4 (`modules/m4/kit/kit-m5/brief-v5.md`, 3,593 characters): brief v2 plus "My rules" 2 to 5 and the confidential terms | Checked 2026-12-08: the core rule has "an investment change", "Rules the PM sets" is word for word, "My rules" is the last section. Module 4 marks rules 2 and 3 as provisional |
+| Instructions | Brief v5 from module 4 (`modules/m4/kit/kit-m5/brief-v5.md`, 3,733 characters): brief v4 from module 3 plus the confidential terms and "My rules" 4 and 5 | Checked 2026-12-08: the core rule has "an investment change", "Rules the PM sets" is word for word, "My rules" is the last section. Modules 3 and 4 were still editing when this was checked: resync before Gate 3 |
 | Knowledge, read by lab 5 | `business-case` (module 3: the outcome line and the outcome path), `strategy-okrs-kpis` (module 1: KR1.2, KR2.1, KR2.2, KR3.1) | Must stay word for word (contract section 2) |
 | Knowledge, not read by lab 5 | 4 job cards, `capacity-sheet`, `problem-backlog`, `request-decision-log`, `roadmap`, `business-case-sheet`, `release-plan`, `roadmap-decision-log` | Modules 2 to 4 set them |
 | Count | 14 knowledge files counting the instructions. Lab 5 adds 2. 16 at the end | Spec G2-PF-06 |
@@ -60,7 +60,7 @@ Debrief split against the spec arc: reveal 2 (5.10), fix the brief 1 (5.11), che
 | B10 | kit-final is released on the Learning Hub after slide 5.10, not with the workbook | Brief v6 and `lab-5-fix-rules.md` hold the lab 5 fix. Released before the lab, they are a full hint |
 | B11 | No stretch step on any card. The cards say a monthly schedule is not verified. No schedule slide | Spec stretch: "Run each month on a schedule, only where verified". cl-sc-07, cg-06, mb-06, mb-07, gm-07 and gm-08 are all "not verified". CAW-AI owns the scheduled task setup slide. See question 4 |
 | B12 | Connector lane: one optional card per platform, after the data check card, outside the 6 steps. It names a connector only where a dated vendor doc exists for that platform. ChatGPT Plus: none named | Gate 2 late items 13 and 14, spec `connector_lane`. See question 3 |
-| B13 | The Copilot no-license fallback holds brief v5, the outcome job card and a quoted excerpt of the business case outcome (6,185 characters, on the module 4 brief v5). The strategy file goes in chat | The full business case (2,795) does not fit with brief v5 and the job card under 8,000 with room for the lab 5 lines. The excerpt quotes the case word for word |
+| B13 | The Copilot no-license fallback holds brief v5, the outcome job card and a quoted excerpt of the business case outcome (6,325 characters, on the module 4 brief v5). The strategy file goes in chat | The full business case (2,795) does not fit with brief v5 and the job card under 8,000 with room for the lab 5 lines. The excerpt quotes the case word for word |
 | B14 | Story slot on 5.2 (spec: an executive team that celebrated a launch while the outcome measure did not move), optional, 30 seconds, skip path | The story is the module premise, not the planted error. It does not name a metric. See question 10 |
 | B15 | Course close slides are new designs. C.1 shows the learner's brief "My rules" (not a table of labs). C.2 shows five decision fields. C.3 and C.4 have new titles | House rule 9: Market Research close slides "Five audits, five rules", "Five calls the agent never made", "Take it home: kit-final" and "Your Monday plan" are not repeated. See section 10, "No repeated slide" |
 
@@ -75,8 +75,8 @@ Only what you must decide. Each has options and a recommendation.
 | 3 | **Connector lane names.** Claude: Google Drive in chat (Google Workspace connectors page, opened 2026-12-08). Copilot: OneDrive or SharePoint as knowledge (mb-10, 2026-11-16). Gemini: Drive files in the skill (gm-05, 2026-11-16). ChatGPT: the "Connected apps" page names no plan, so the card names no connector for Plus | A: as drafted, each lane marked "not tested by the course team"; the verifier checks the docs. B: name no connector on any card; a generic lane only. C: test each lane before naming it | A. Same rule as the spec: a dated vendor doc per platform, no instructor troubleshooting, not needed to pass |
 | 4 | **Monthly schedule stretch.** No schedule feature is verified for this course | A: no schedule step and no schedule slide at launch; recheck before beta. B: research and verify now (Copilot scheduled tasks roll out from 2026-11-30, mb-07) | A |
 | 5 | **"No change" value in step 2.** Spec step 2 names only the range and months. The third hand-off rule and check sample item 3 need a "no change" value | A: one rule line holds all three values (one action). B: keep the spec text; check sample item 3 then depends on the agent's own guess | A. Needs change 2 |
-| 6 | **Brief over the 3,500 course budget.** Brief v5 (module 4) is 3,593 and brief v6 is 4,047 characters. Limit 8,000 (mb-01). Fallback texts 6,185 and 6,661 | A: accept. B: shorten the rule texts | A. Rules 2 to 5 are the module 4 text; recount if Gate 3 of modules 2 to 4 changes them |
-| 7 | **kit-final assembly.** kit-final now holds copies of the jobs 2 to 4 files from the latest module kits (2026-12-08): module 2 `kit-m3` (requests job card, request decision log), module 3 `kit-m4` (business case job card, business case, business case sheet), module 4 `kit-m5` (roadmap job card, backlog, roadmap, release plan, roadmap decision log) | A: keep the copies; the coordinator recopies and recounts after Gate 3 of modules 2 to 4. B: remove them until those gates | A |
+| 6 | **Brief over the 3,500 course budget.** Brief v5 (module 4) is 3,733 and brief v6 is 4,187 characters. Limit 8,000 (mb-01). Fallback texts 6,325 and 6,801 | A: accept. B: shorten the rule texts | A. Rules 2 to 5 are the module 4 text; recount if Gate 3 of modules 2 to 4 changes them |
+| 7 | **kit-final assembly.** kit-final now holds copies of the jobs 2 to 4 files from module 4 `kit-m5` (working files, 2026-12-08): 3 job cards, business case, business case sheet, problem backlog, request decision log, roadmap, release plan, roadmap decision log | A: keep the copies; the coordinator recopies and recounts after Gate 3 of modules 2 to 4. B: remove them until those gates | A |
 | 8 | **Card step 5 points to the business case outcome** in a no-hint lab ("the outcome named in the business case, and one other") | A: keep the spec text. It teaches the habit "always audit the measure the case was approved on". B: random pick of 2 "on track" measures (needs a spec change) | A |
 | 9 | **No log save card in module 5.** The course close (C.4) saves the outcome sheet with the keep decision, and kit-final | A: accept. B: add a 1-minute log save slide and cut the Monday minute | A. Needs change 3 |
 | 10 | **Story slot (5.2).** No story is written, to avoid an invented client story | Supply one real story, or leave it optional with the skip path | Leave optional, as module 1 D8 |
@@ -86,7 +86,7 @@ Information only, no decision:
 - The standard data safety text and data check question 2 have sentences over 20 words. They stay word for word (as in module 1).
 - Half day: slide 5.13 is hidden. Its key line (the case PM's note) is in the 5.10 talk track.
 - The PRD asks for a story slot to be optional. The 5.2 talk track works without it.
-- Cross-module (for the coordinator, not a module 5 change): module 4 `kit-m5/README.md` says to copy `job-card-requests` and `request-decision-log` from `kit-m4`. Module 3 `kit-m4` does not hold them. kit-final took them from module 2 `kit-m3`. `job-card-roadmap.md` is 1,932 characters, over the 1,500 job card budget.
+- Cross-module (for the coordinator, not a module 5 change): the module 3 and module 4 builders were editing `kit-m4` and `kit-m5` (uncommitted) when module 5 was finished. Brief v6, both Copilot fallback texts and the kit-final copies use the kit-m5 working files as of 2026-12-08. After modules 3 and 4 commit, rerun the resync: rebuild brief v6 from brief v5 plus rules 6 and 7, rebuild the 2 fallback texts, recopy the jobs 2 to 4 files, recount. `job-card-roadmap.md` is 1,932 characters, over the 1,500 job card budget (module 4).
 - `kit/kit-m5-draft/` is removed. It was a placeholder brief v5 for module 4. Module 4 now owns kit-m5, and `kit-m5-expected.md` stays as the contract.
 - OI-09 (workshop overlap), OI-14 (names) and OI-08 (proof P3) are open. They do not block this draft. The lab 5 card test doubles as the module 5 half of proof P3 if you agree (as module 1 D1).
 
@@ -460,7 +460,7 @@ TRANSITION: That was the last job. Let's close the course.
 
 Platform: Claude (Project). Before class:
 
-1. Have the project "Strategy Evidence Agent" in its state after module 4: brief v5 in the instructions, 13 files in project knowledge (14 counting the instructions). Build it from `modules/m4/kit/kit-m5/` with the rebuild card in `kit-m1-template/README.md`. Add the 4 files module 4 points to in other kits (its README, rows 3, 4, 9, 11 and 12).
+1. Have the project "Strategy Evidence Agent" in its state after module 4: brief v5 in the instructions, 13 files in project knowledge (14 counting the instructions). Build it from `modules/m4/kit/kit-m5/` with the rebuild card in `kit-m1-template/README.md`.
 2. Check that **Code execution and file creation** (or **Create and edit files**) is on.
 3. Rehearse steps 1 to 7. Time the October run.
 4. In a copy of the rehearsal project, in a new chat, send both exports (`m5-metrics-oct.csv`, `m5-metrics-nov.csv`) with "Run the outcome job". Save the output and a screenshot of the OS-1 row. It is the backup for slide 5.10 if no agent in the room makes the error. Do not show it before the debrief. If your run does not make the error (it uses PX-2), save it anyway and say so in the debrief.
@@ -659,25 +659,25 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 | --- | --- | --- | --- |
 | `kit/lab-5/job-card-outcomes.md` | Knowledge | 1,495 (budget 1,500) | yes |
 | `kit/lab-5/outcome-sheet.xlsx` (copy of the case file, B3 blank) | Knowledge (Copilot: also in chat each run) | sheet, not counted | n/a; `outcome-sheet.csv` copy for Claude, ChatGPT, Gemini |
-| `kit/lab-5/copilot-fallback-instructions-m5.txt` | Copilot Instructions, no license | 6,185 (limit 8,000). About 6,555 with the 2 lab 5 lines (369 characters in brief v6) | is a `.txt` |
+| `kit/lab-5/copilot-fallback-instructions-m5.txt` | Copilot Instructions, no license | 6,325 (limit 8,000). About 6,694 with the 2 lab 5 lines (369 characters in brief v6) | is a `.txt` |
 | `kit/lab-5/lab-5-record-sheet.md` | Not loaded. Learner keeps it | not counted | no |
 | `kit/lab-5/README.md` | Not loaded | not counted | no |
-| `modules/m4/kit/kit-m5/brief-v5.md` (module 4; the start state, and inside the lab 5 fallback) | Instructions | 3,593 (budget 3,500; question 6) | yes |
-| `kit/kit-final/brief-v6.md` | Instructions | 4,047 (budget 3,500; question 6) | yes |
+| `modules/m4/kit/kit-m5/brief-v5.md` (module 4; the start state, and inside the lab 5 fallback) | Instructions | 3,733 (budget 3,500; question 6) | yes |
+| `kit/kit-final/brief-v6.md` | Instructions | 4,187 (budget 3,500; question 6) | yes |
 | `kit/kit-final/job-card-outcomes.md` | Knowledge | 1,495 | yes |
 | `kit/kit-final/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet` (copies of `modules/m1/kit/kit-m2/`) | Knowledge | 1,365; 2,770 (`.txt`); sheet | yes |
 | `kit/kit-final/outcome-sheet.xlsx` (+ `.csv`) | Knowledge | sheet | n/a |
-| `kit/kit-final/job-card-requests.md`, `job-card-business-case.md`, `job-card-roadmap.md` (copies, question 7) | Knowledge | 1,495; 1,499; 1,932 (over the 1,500 budget, module 4) | yes |
-| `kit/kit-final/business-case.md` (copy of module 3 `kit-m4`, same as the case file) | Knowledge | 2,795 (`.txt`) | yes |
+| `kit/kit-final/job-card-requests.md`, `job-card-business-case.md`, `job-card-roadmap.md` (copies of kit-m5, question 7) | Knowledge | 1,495; 1,499; 1,932 (over the 1,500 budget, module 4) | yes |
+| `kit/kit-final/business-case.md` (copy of kit-m5, same as the case file) | Knowledge | 2,795 (`.txt`) | yes |
 | `kit/kit-final/` sheets: `problem-backlog`, `request-decision-log`, `roadmap`, `business-case-sheet`, `release-plan`, `roadmap-decision-log` (`.xlsx` + `.csv`, copies, question 7) | Knowledge | sheets | n/a |
-| `kit/kit-final/copilot-fallback-instructions-m5-v6.txt` | Copilot Instructions, no license | 6,661 (limit 8,000) | is a `.txt` |
+| `kit/kit-final/copilot-fallback-instructions-m5-v6.txt` | Copilot Instructions, no license | 6,801 (limit 8,000) | is a `.txt` |
 | `kit/kit-final/lab-5-fix-rules.md` | Not loaded. Handout, released after 5.10 | not counted | yes |
 | `kit/kit-final/monday-plan.md` | Not loaded. Course close | not counted | no |
 | `kit/kit-final/production-readiness-checklist.md` | Not loaded. Take-home (spec `data_safety_note`) | not counted | no |
 | `kit/kit-final/README.md` (manifest and own-work steps) | Not loaded | not counted | no |
 | `kit-m5-expected.md` (module folder) | Contract for the module 4 builder | n/a | n/a |
 
-Fallback sum check (`copilot-fallback-instructions-m5.txt`, rebuilt 2026-12-08 on the module 4 brief v5): header 455 + brief v5 3,592 + job card 1,494 + business case excerpt 627 + separators 17 = 6,185 (each part without its last line break). The excerpt quotes `business-case.txt` word for word: outcome line and outcome path; the source line restates the title, version, owner and decision line. Checked against module 3 `kit-m4/business-case.txt` (same as the case file). Kit-final version: header 477 + brief v6 4,046 + 1,494 + 627 + 17 = 6,661.
+Fallback sum check (`copilot-fallback-instructions-m5.txt`, rebuilt 2026-12-08 on the module 4 brief v5): header 455 + brief v5 3,732 + job card 1,494 + business case excerpt 627 + separators 17 = 6,325 (each part without its last line break). The excerpt quotes `business-case.txt` word for word: outcome line and outcome path; the source line restates the title, version, owner and decision line. Checked against `kit-m5/business-case.txt` and module 3 `kit-m4/business-case.txt` (both the same as the case file). Kit-final version: header 477 + brief v6 4,186 + 1,494 + 627 + 17 = 6,801.
 
 Catch-up kit for the next module: none. Module 5 is the last module. kit-final is the take-home (spec `catch_up_kits`). Its README lists every file and the own-work steps.
 

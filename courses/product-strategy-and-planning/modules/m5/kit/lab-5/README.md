@@ -13,7 +13,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | `job-card-outcomes.md` | Job 5: the outcome job, with its quality checks and hand-off rules | Knowledge | 1,495 |
 | `outcome-sheet.xlsx` | Course sheet with formulas. One row per measure (OS-1 to OS-4). Range in B3, blank: you set it. Header row 5 | Knowledge. Copilot: also upload it in chat each run | not counted (sheet) |
 | `outcome-sheet.csv` | CSV copy with the start values. Use it if `.xlsx` upload fails (not for Copilot knowledge) | Knowledge (Claude, ChatGPT, Gemini only) | not counted (sheet) |
-| `copilot-fallback-instructions-m5.txt` | Brief v5, the outcome job card and the business case outcome in one text | Copilot Instructions, no-license learners only | 6,185 |
+| `copilot-fallback-instructions-m5.txt` | Brief v5, the outcome job card and the business case outcome in one text | Copilot Instructions, no-license learners only | 6,325 |
 | `lab-5-record-sheet.md` | Data check, your rule values, flag decisions, audit, investment review note | Keep on your computer | not loaded |
 
 Run files from the case folder (send in chat, step 3): `m5-metrics-oct.csv` and `m5-metrics-nov.csv` (Copilot: the `.xlsx` copies). Debrief check: `m5-check-sample.csv` (Copilot: `.xlsx`).

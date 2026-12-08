@@ -27,7 +27,7 @@ Use the case rule line: "Outcome job: Off target means more than 15 percent belo
 | After lab step 3 | Save the output. Fill the "before the fix" column | P3-m5-a to P3-m5-g, before |
 | After lab step 6 | Add the lab 5 fix rule under "My rules" (slide 5.11). In a new chat, send both exports again with "Run the outcome job". Save the output | P3-m5-a to P3-m5-g, after |
 | Check sample | Run as on the card (`m5-check-sample`, new chat; ChatGPT outside the project) | Pass condition items 1 to 4 |
-| Copilot only | Run the no-license path once with `copilot-fallback-instructions-m5.txt` (6,185 characters) | G2-PF-05, P3 "one job at a time" |
+| Copilot only | Run the no-license path once with `copilot-fallback-instructions-m5.txt` (6,325 characters) | G2-PF-05, P3 "one job at a time" |
 
 Rule: if P3-m5-d is "no" before the fix on 2 or more platforms, the error is too easy to avoid. Tell the course builder before Gate 3. The demo backup (saved rehearsal output) then carries the reveal.
 
@@ -133,7 +133,7 @@ License state: licensed / no license Date tested: ______ Tester: ______ Tester w
 | --- | --- |
 | G2-PF-01: Knowledge takes `job-card-outcomes.txt` and `outcome-sheet.xlsx` (one sheet) | |
 | G2-PF-03: code interpreter toggle (**Create documents, charts, and code**) shown or always on? Does it read the embedded outcome sheet, or only the one sent in chat? | |
-| G2-PF-05: `copilot-fallback-instructions-m5.txt` (6,185 characters) plus the 2 lab 5 lines (about 6,555) accepted in **Instructions**, and the run works | |
+| G2-PF-05: `copilot-fallback-instructions-m5.txt` (6,325 characters) plus the 2 lab 5 lines (about 6,694) accepted in **Instructions**, and the run works | |
 | G2-PF-06: 15 knowledge files accepted with the instructions (16 items) | |
 | Upload of 3 `.xlsx` files in one agent chat message (step 3). Paste works when upload fails | |
 | Output file kept after the session ends (mb-11 says no) | |

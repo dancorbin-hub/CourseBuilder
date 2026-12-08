@@ -17,7 +17,7 @@ Status words:
 | # | File | Loads into | Status | Constraint for module 5 |
 | --- | --- | --- | --- | --- |
 | 1 | `README.md` (no `.txt`) | Not loaded | Module 4 sets. Pattern: `modules/m1/kit/kit-m2/README.md` | Says: 14 knowledge files after module 4; lab 5 adds 2 (16 at the end). Lists the rebuild card place |
-| 2 | `brief-v5.md` (+ `.txt`) | Instructions | Module 4 sets (delivered: `modules/m4/kit/kit-m5/brief-v5.md`, 3,593) | Keeps, word for word from brief v2: the core rule sentence with "an investment change", the "Rules the PM sets" section, the "Flag report" and "Decision fields" sections. "My rules" stays the last section, so lab 5 adds its lines at the end. 4,000 characters or fewer (see section 4) |
+| 2 | `brief-v5.md` (+ `.txt`) | Instructions | Module 4 sets (delivered: `modules/m4/kit/kit-m5/brief-v5.md`, 3,733) | Keeps, word for word from brief v2: the core rule sentence with "an investment change", the "Rules the PM sets" section, the "Flag report" and "Decision fields" sections. "My rules" stays the last section, so lab 5 adds its lines at the end. 4,000 characters or fewer (see section 4) |
 | 3 | `job-card-portfolio-pack.md` (+ `.txt`) | Knowledge | No change (`kit-m2`) | 1,365 |
 | 4 | `strategy-okrs-kpis.md` (+ `.txt`) | Knowledge | No change (`kit-m2`) | Holds KR1.2, KR2.1, KR2.2, KR3.1 with baselines from 30 September 2027 (section 2) |
 | 5 | `capacity-sheet.xlsx` (+ `.csv`) | Knowledge | No change (`kit-m2`, Q1 2028 asks), unless module 4 saves a new state | Lab 5 does not read it |
@@ -73,20 +73,20 @@ The module 5 fallback holds a header, brief v5, the outcome job card and a quote
 | Part | Draft characters |
 | --- | --- |
 | Header | 455 |
-| Brief v5 (module 4, without the last line break) | 3,592 |
+| Brief v5 (module 4, without the last line break) | 3,732 |
 | Outcome job card | 1,494 |
 | Business case excerpt | 627 |
 | Separators | 17 |
-| Total (`lab-5/copilot-fallback-instructions-m5.txt`) | 6,185 |
-| Plus lab 5 lines (step 2 and debrief) | about 6,555 |
+| Total (`lab-5/copilot-fallback-instructions-m5.txt`) | 6,325 |
+| Plus lab 5 lines (step 2 and debrief) | about 6,694 |
 
-Brief v5 can grow to about 4,800 characters and the fallback still fits under 8,000. The contract sets 4,000 to keep a margin. The course design budget for a core brief is 3,500 (spec `copilot_no_license_fallback`); the module 4 brief v5 is over it by 93 (question for Dan, Q6 in `module.md`).
+Brief v5 can grow to about 4,800 characters and the fallback still fits under 8,000. The contract sets 4,000 to keep a margin. The course design budget for a core brief is 3,500 (spec `copilot_no_license_fallback`); the module 4 brief v5 is over it by 233 (question for Dan, Q6 in `module.md`).
 
 When modules 2 to 4 are built, the module 5 builder (or the coordinator) checks kit-m5 against this file, rebuilds the fallback text with the real brief v5, and fills kit-final.
 
 ## 5. Check of the delivered kit-m5 (module 5 builder, 2026-12-08)
 
-Module 4 delivered kit-m5 in `modules/m4/kit/kit-m5/`. Result: it matches this contract. Lab 5 runs as written.
+Module 4 delivered kit-m5 in `modules/m4/kit/kit-m5/`. Result: it matches this contract. Lab 5 runs as written. The module 3 and 4 builders were still editing kit-m4 and kit-m5 (uncommitted) at the check. Check again after they commit.
 
 | Contract item | Result |
 | --- | --- |
@@ -94,12 +94,12 @@ Module 4 delivered kit-m5 in `modules/m4/kit/kit-m5/`. Result: it matches this c
 | Brief v5: core rule with "an investment change" | Pass |
 | Brief v5: "Rules the PM sets", "Flag report" and "Decision fields" word for word from brief v2 | Pass |
 | Brief v5: "My rules" is the last section | Pass |
-| Brief v5: 4,000 characters or fewer | Pass: 3,593 |
+| Brief v5: 4,000 characters or fewer | Pass: 3,733 |
 | `strategy-okrs-kpis`, `job-card-portfolio-pack`, `capacity-sheet` unchanged | Pass: same bytes as module 1 `kit-m2` |
 | `business-case.md` outcome line, outcome path and decision line (section 2) | Pass: module 3 `kit-m4/business-case.md` is the case file, unchanged |
 | Choice 5: outcome job card and outcome sheet in kit-m5? | No. Lab step 1 adds them from `lab-5/`, as the cards say |
 | Choice 6: did module 3 change the business case? | No |
-| Files 6, 8, 10, 11, 12 in kit-m5 | Not in the folder. The module 4 README points to module 3 `kit-m4`. `job-card-requests` and `request-decision-log` are not in `kit-m4`; they are in module 2 `kit-m3` (coordinator item) |
+| Files 6, 8, 10, 11, 12 in kit-m5 | Pass: all in the folder (module 4 working files, 2026-12-08) |
 | Job card budget 1,500 | `job-card-roadmap` is 1,932 (module 4 item) |
 
 What module 5 changed after the check: brief v6 (kit-final) and both Copilot fallback texts now use the module 4 brief v5 text. kit-final holds copies of the jobs 2 to 4 files.
