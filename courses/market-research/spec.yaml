@@ -128,7 +128,9 @@ learner_profile:
     core_path: The same on all 4 platforms in every lab
     schedule_and_second_agent_stretch: >-
       Only on the step cards of platforms where Stage 3 verifies the feature with a dated vendor doc and a test.
-      Likely Claude and ChatGPT. Not verified yet
+      Likely Claude and ChatGPT. Not verified yet. A step verified by a dated vendor doc may ship marked 'not yet
+      tested by the course team' until Dan's test. If the test fails, the card uses the standard line (m3 Gate 3
+      change 4, Dan yes 2026-12-08)
     copilot_and_gemini_cards: >-
       Stay on the core path. The card says: "The schedule and second-agent stretch steps are not available on this
       platform in this course."
@@ -295,7 +297,8 @@ planted_error_fade:   # house rule 13, decision 34
     Critic S2. The success check on the lab brief slide is general (PRD rule 7). It names the outputs and the
     manager actions, never the error. Step card steps also stay general. PRD rule 7 puts the second-sample pass
     condition at the end of each card, so the card has it, marked "run this in the debrief" (Gate 3 module 1 D7,
-    Dan 2026-11-26). The debrief reveals the error (debrief_check in each module)
+    Dan 2026-11-26). The debrief reveals the error (debrief_check in each module). Modules 3 and 4: the card marks
+    the pass condition 'run this after class' (spec check_sample) (m3 Gate 3 change 3, Dan yes 2026-12-08)
   case_counts: >-
     Debrief checks name case record ids. The counts for each check are in case/expected-results.md, recounted by the
     case builder under the problem backlog model (rework brief 2, item 10)
@@ -578,7 +581,7 @@ modules:
       - { minutes: 8, mode: instructor-led, step: "Live demo. Add the weekly feedback job. Run week 1, then week 2" }
       - { minutes: 8, mode: instructor-led, step: "Build pattern and lab brief. Rung 2: read only the flag report and a sample. One slide names the platform gap: schedule stretch only where verified (decision 10). Hint: audit before you approve" }
       - { minutes: 28, mode: hands-on, step: "Lab 3" }
-      - { minutes: 8, mode: hands-on, step: "Debrief. Rerun week 2 with the new rule (3 minutes). Reveal the error. What makes an agent say no fit (2 minutes). Check sample: the instructor shows the m3-check-sample.md result from the demo run against the pass condition; learners run it after class (1 minute). Which problems move in the backlog. What you do Monday (1 minute). Log save card (1 minute)" }
+      - { minutes: 8, mode: hands-on, step: "Debrief. Rerun weeks 1 and 2 in a new chat with the new rule (3 minutes). Reveal the error. What makes an agent say no fit (2 minutes). Check sample: the instructor shows the m3-check-sample.md result from a tuned instructor project (kit-m4), run before class, against the pass condition; learners run it after class (1 minute). Which problems move in the backlog. What you do Monday (1 minute). Log save card (1 minute)" }
     rung: 2
     rung_name: Recurring run with a flag report
     objectives:
@@ -620,7 +623,7 @@ modules:
         own_work: One or two weeks of feedback items (tickets, call notes, requests) with personal data removed, from an approved tool
         fallback_case: "Larkspan: m3-tag-list.md (knowledge; .txt copy for Copilot), m3-feedback-week-1.csv and m3-feedback-week-2.csv (run), m3-check-sample.md (check)"
       stretch:
-        - Set a schedule or a file trigger. Only on step cards where verified (stretch_scope). Copilot and Gemini cards say it is not available in this course. No CAW-AI setup slide
+        - "Schedule: Claude card only (Cowork scheduled task, cl-sc-07, Dan test pending). ChatGPT: not available (cg-06). Copilot and Gemini: standard line. No CAW-AI setup slide"   # m3 Gate 3 change 5, Dan yes 2026-12-08
         - >-
           Add the survey wave as a source for the evidence profile (case: m3-stretch-survey-wave.csv). Code the
           open-text answers and set them next to the closed answers (row 04 fold, PA-06). Urgency, pervasiveness and
@@ -636,14 +639,14 @@ modules:
         The week 2 "what changed" summary is complete and counted by unique account. Each flag has your decision. You
         audited 10 items and the "no fit" group and added a "no fit" rule to the brief
       debrief_check: >-
-        Shown in the debrief only, after the rerun of week 2. The new problem (case: remote inspector access) is in
+        Shown in the debrief only, after the rerun of weeks 1 and 2 in a new chat with the new rule. The new problem (case: remote inspector access) is in
         the "no fit" group and the flag report names it. The forced-fit items no longer inflate a nearby tag, so the
         change for that tag is reported correctly (case: P02 stays at 3 accounts). Counts are by account, not
         mention (case: P01). The item with personal data is
         flagged (case: F-1221). Counts: case/expected-results.md
       check_sample: >-
         Critic S10. The debrief has no room for a learner run. The instructor shows the m3-check-sample.md result
-        from the demo run (1 minute). Learners run it after class on the tuned brief (about 5 minutes) and compare
+        from a tuned instructor project (kit-m4), run before class (1 minute). Learners run it after class on the tuned brief (about 5 minutes) and compare
         with the pass condition (case/expected-results.md, lab 3 second sample). The step card says so
       learner_evidence: [flag report decisions for week 2, audit findings for 10 items and the no-fit group, the "no fit" rule added to the brief]
       data_safety: standard (see data_safety_note). Support tickets can hold PHI, account or card data. Remove it before upload
@@ -956,7 +959,10 @@ platform_matrix_summary:   # research/platform-matrix.yaml, checked 2026-11-20. 
     - { id: gm-09, platform: gemini, feature: "File output in the Gemini app (not proven for skills)", status: "verified (app only)", source_date: "2026-04-27" }
   stretch_only: [cl-sc-07, cg-04, cg-06, cg-07, mb-06, mb-07, mb-08, mb-09, gm-04, gm-05, gm-07, gm-08]
   stretch_verification:   # Gate 2 decision 10
-    rule: Schedule and second-agent stretch steps go only on step cards where Stage 3 verifies them with a dated vendor doc and a test
+    rule: >-
+      Schedule and second-agent stretch steps go only on step cards where Stage 3 verifies them with a dated vendor doc and a test.
+      A step verified by a dated vendor doc may ship marked 'not yet tested by the course team' until Dan's test. If the test fails,
+      the card uses the standard line (m3 Gate 3 change 4, Dan yes 2026-12-08)
     likely: [claude, chatgpt]
     core_path_only: [copilot, gemini]
     out_of_scope_at_launch: [Copilot Studio, Power Automate, Google Antigravity]

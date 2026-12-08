@@ -363,7 +363,7 @@
       source: Data-Rich, Insight-Poor, Why Customer Feedback Isn't Driving Your Roadmap, Payton Christopher, ProductPlan
       url: https://www.productplan.com/blog/data-rich-insight-poor-why-customer-feedback-isnt-driving-your-roadmap
       source_date: 2026-06-02
-      checked_on: 2026-11-20
+      checked_on: 2026-11-27   # quote found again (m3 verifier), Dan yes 2026-12-08 (m3 Gate 3 change 7)
       age_flag: false
       status: "verified"
       note: Roadmap tool vendor. Cites its State of Product Management 2026 report (more than 50% of PMs want AI to synthesize customer insights). Primary report not opened; do not use the figure yet
@@ -373,7 +373,7 @@
       source: The 6 Hidden Costs of Tagging Customer Feedback by Hand in 2026, Enterpret
       url: https://www.enterpret.com/guides/the-6-hidden-costs-of-tagging-customer-feedback-by-hand-in-2026
       source_date: 2026-07-27
-      checked_on: 2026-11-20
+      checked_on: 2026-11-27   # quote found again (m3 verifier), Dan yes 2026-12-08 (m3 Gate 3 change 7)
       age_flag: false
       status: "verified"
       note: Feedback analytics vendor. Hour figures are its own arithmetic, not data. Cites its own arXiv paper (not verified). Independent of W4
@@ -393,7 +393,7 @@
       source: The 6 Ways Platform PMs Gather Feedback From Internal and External Customers, Enterpret
       url: https://www.enterpret.com/guides/the-6-ways-platform-pms-gather-feedback-from-internal-and-external-customers
       source_date: 2026-11-04
-      checked_on: 2026-11-20
+      checked_on: 2026-11-27   # quote found again (m3 verifier), Dan yes 2026-12-08 (m3 Gate 3 change 7)
       age_flag: false
       status: "verified (1 of 2 sources)"
       note: Same vendor as W5. No author named

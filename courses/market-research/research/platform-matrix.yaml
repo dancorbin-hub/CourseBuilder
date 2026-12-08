@@ -112,11 +112,17 @@ features:
     platform: claude
     feature: Scheduled tasks in Cowork (hourly, daily, weekly, weekdays, manual)
     plans: Pro, Max, Ultra, Team, Enterprise (all paid plans). Not Free
-    limits: Runs remotely in the cloud. If the learner picks a local folder, "Require this computer" turns on and the computer must be awake with Claude Desktop open. Tasks can use skills, plugins and connectors. A connector set to "Always ask" can stop the task
+    limits: >-
+      Runs remotely in the cloud. If the learner picks a local folder, "Require this computer" turns on and the computer must be awake with Claude Desktop open. Tasks can use skills, plugins and connectors. A connector set to "Always ask" can stop the task.
+      "Require this computer" is offered only to organizations with Computer access turned on.
+      On Pro, Max and Ultra, and on Team and Enterprise with Cowork in the cloud, tasks created on the computer move to the cloud automatically.
+      New Claude experience: describe the task in any conversation, then Schedule
+    screen_names: >-
+      Scheduled (left sidebar); New task; Create with Claude or Set up manually; "Create scheduled task" modal (task name, prompt, approval mode, frequency, model, folder); Save
     use_in_core_lab: "no"
     url: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
-    source_date: approx 2026-11-19 (page says "updated yesterday")
-    checked_on: 2026-11-27
+    source_date: 2026-11-18 (dateModified 2026-11-18T00:24:24Z)
+    checked_on: 2026-11-27   # screen names, limits and source_date from m3 verifier report, Dan yes 2026-12-08 (m3 Gate 3 change 6)
     status: verified (doc), hands-on test by Dan pending
     note: "Stretch path. The input (new interviews) must reach the task without a connector, for example files saved to the Claude account. Not tested. 2026-11-27 (research/stretch-verification-2026-11.md): Doc 13854387 dated 2026-11-18. Projects scheduled tasks doc 14116274 dated 2026-11-12. Only platform that may carry the module 3 schedule stretch, after Dan tests it"
 
@@ -514,6 +520,17 @@ features_stage3_m1:
     checked_on: 2026-11-26
     status: not verified
     note: New feature, left not verified (PRD decision 25). Risk for the module 1 cards. Learners whose projects moved may not see the card screen names. Recheck before each delivery
+  - id: cl-ui-11
+    platform: claude
+    feature: Cowork projects screen names. Projects (left navigation), +, Start from scratch, Import from project, "Search projects in Chat…", choose where to save on the computer, Create, Use an existing folder. Each project has Instructions, Scheduled tasks, Context, Memory
+    plans: Paid plans. Needs the latest Claude Desktop
+    limits: New task inside a project is not shown in the doc
+    use_in_core_lab: "no"
+    url: https://support.claude.com/en/articles/14116274-organize-your-tasks-in-claude-cowork
+    source_date: 2026-11-12
+    checked_on: 2026-11-27
+    status: "verified (doc)"
+    verifier_note: "Added from the m3 verifier report, Dan yes 2026-12-08 (m3 Gate 3 change 6). Used by the module 3 Claude schedule stretch"
   - id: cg-ui-09
     platform: chatgpt
     feature: Project screen names (New project in the sidebar; more options menu ••• > Project settings for instructions; add files by upload or paste; open a file from the project sources list to preview, download or delete it)
@@ -569,6 +586,17 @@ features_stage3_m1:
     checked_on: 2026-11-27
     status: "partly verified"
     verifier_note: "Added from the m2 verifier report (F6), Dan yes 2026-11-27. Licensed Copilot Chat yes; agent chat and no-license not stated. G2-PF-02 stays open for the agent chat"
+  - id: mb-ui-16
+    platform: copilot
+    feature: Limits for Copilot Chat with no Copilot license. "Microsoft does not publish or share specific numeric limits"
+    plans: Microsoft 365 users without a Copilot license add-on, work or school account
+    limits: No message length number published. Agents not named
+    use_in_core_lab: "yes"
+    url: https://support.microsoft.com/microsoft-365-copilot/limits-for-features-copilot-chat
+    source_date: 2026-10-31 (ms.date; updated_at 2026-11-18)
+    checked_on: 2026-11-27
+    status: "verified (doc) that no number is published"
+    verifier_note: "Added from the m3 verifier report (F9), Dan yes 2026-12-08 (m3 Gate 3 change 6). G2-PF-03 stays open for the card test"
   - id: gm-ui-10
     platform: gemini
     feature: Skill screen names (Customize > Skills > Create > Create manually; name in lowercase with hyphens; instructions; Add > images or files > Upload; Create; click a skill to edit; More > Replace file or Replace skill; Save; type / or @ in chat to pick the skill)
