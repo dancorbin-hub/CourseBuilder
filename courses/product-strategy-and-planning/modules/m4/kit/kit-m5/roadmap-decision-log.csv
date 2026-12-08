@@ -1,0 +1,8 @@
+log_id,date,change,decider_role,reason,release_plan_effect
+RL-2027-01,2027-03-12,Move audit report v2 into R-2028.1,Head of Product,Pharmacy and lab audit demand. Fits KR1.2.,RP-02 added
+RL-2027-02,2027-05-26,Add install checklist v2 to R-2028.1,Head of Product,Install visits are the top cost. Fits KR2.1.,RP-03 added
+RL-2027-03,2027-06-30,Start Probe X limited release on bridge tooling,Head of Product,"Learn from 3,000 sites before the hard tooling commit.",None
+RL-2027-04,2027-08-12,Hub cellular fallback moved to 2028 H2,"PM, Probe and Hub",Firmware team has no room before Probe X launch.,None
+RL-2027-05,2027-09-10,Calibration certificate export set to Later. See DL-2027-09,"PM, Larkspan Cloud",One chain asked. Audit report v2 covers most of the need.,None
+RL-2027-06,2027-10-14,Guided hub pairing moved from R-2028.1 to R-2028.2,"Head of Product, Delivery lead",Firmware team capacity. Both agreed.,RP-05 moved to 2028-05-17
+RL-2027-07,2027-11-24,CR-07 calibration certificate export (from REQ-112): defer. Release plan question sent to the Delivery lead,"PM, Larkspan Cloud",Firmware team at 190 percent in Q1 2028 with CR-07 (150 before). RP-01 on R-2028.1 uses the same team. DL-2027-09 condition: 2 of 3 chains.,None. The Delivery lead decides any release plan change
