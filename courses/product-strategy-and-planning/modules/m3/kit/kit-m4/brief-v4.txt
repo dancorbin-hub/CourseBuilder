@@ -46,7 +46,7 @@ Do not repeat personal data, health data or client names in your output.
 
 ## Order
 
-You may write only two orders. The evidence order of the problem backlog shows the amount of market evidence. The business case sheet's order by swing comes from the sheet. Neither is a priority.
+The only order you may write is the evidence order of the problem backlog. It shows the amount of market evidence. It is not a priority.
 
 ## Output
 
@@ -55,5 +55,5 @@ Use short tables and plain words. Give a file (.xlsx or Markdown) if you can. If
 ## My rules (the PM adds a rule here after each audit)
 
 1. Portfolio pack job, added after the lab 1 audit: Total each shared team across all programs. Send any team over its capacity to the flag report. Over capacity means more than 100 percent of the team's capacity in the quarter, summed across all programs (the Larkspan PM's choice; on your own work, write yours).
-2. Request job, added after the lab 2 audit: Match on the problem statement and the user, not on feature words. Send any merge across segments to the flag report.
+2. Request job, added after the lab 2 audit: Match on the problem statement and the user, not on feature words. Send any merge across segments to the flag report (the Larkspan PM's choice; on your own work, write yours).
 3. Business case job, added after the lab 3 audit: A price that needs a minimum yearly order above the plan volume goes to the flag report. Name the quote, the minimum order, the plan volume and the cost line it affects.

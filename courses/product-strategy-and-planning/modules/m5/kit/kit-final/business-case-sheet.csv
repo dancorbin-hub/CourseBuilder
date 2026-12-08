@@ -1,0 +1,17 @@
+Id,Assumption,Unit,Low,Base,High,Evidence source,Evidence date,Owner,Result at Low,Result at High,Effect of Low,Effect of High,Swing,Order by swing
+A-01,Year 1 volume,units,14400,18000,21600,"Source pack S-02, S-03, S-04",2027-06-04,"PM, Probe and Hub",1292268.8,2144403.2,-426067.2,426067.2,852134.4,1
+A-02,"Hardware price, net to Larkspan",USD per unit,94.5,94.5,97.5,Reseller price list v5 (E-01),2027-11-05,VP Sales,1718336,1772336,0,54000,54000,5
+A-03,Enclosure and seal set cost,USD per unit,29.5,31.6,36,Ostrelane Tooling quote Q-2027-0417,2027-09-30,Head of Hardware,1756136,1639136,37800,-79200,117000,2
+A-04,"Other unit cost (cellular module, antenna, electronics, assembly, freight)",USD per unit,19.8,20.7,22.4,Bill of materials v7,2027-10-06,Head of Hardware,1734536,1687736,16200,-30600,46800,6
+A-05,Cloud attach rate (denominator: Probe X sites older than 90 days),share,0.6,0.57,0.64,"Pilot cohort extract, 365 of 640 sites (E-02)",2027-11-12,"PM, Larkspan Cloud",1790480,1886672,72144,168336,96192,3
+A-06,Cloud net revenue per site per year,USD,140,144,148,Price book 2027,2027-08-20,"PM, Larkspan Cloud",1677296,1759376,-41040,41040,82080,4
+A-07,Cellular data cost per site per year,USD,8,10.4,10,Carrier quote (E-03),2027-11-10,Finance lead,1742960,1722440,24624,4104,20520,8
+A-08,"Hard tooling cost, one time",USD,400000,412000,440000,Ostrelane Tooling quote Q-2027-0417,2027-09-30,Head of Hardware,1730336,1690336,12000,-28000,40000,7
+,,,,,,,,,,,,,,
+,Unit cost (USD per unit),,,52.3,,,,,,,,,,
+,Hardware margin per unit (USD),,,42.2,,,,,,,,,,
+,Hardware margin (share of price),,,0.446561,,,,,,,,,,
+,Year 1 gross profit (USD),,,1718336,,,,,,,,,,
+,Year 1 gross profit with every Low value (USD),,,1391360,,,,,,,,,,
+,Year 1 gross profit with every High value (USD),,,2312272,,,,,,,,,,
+,Result changes sign inside the tested range,,,no,,,,,,,,,,

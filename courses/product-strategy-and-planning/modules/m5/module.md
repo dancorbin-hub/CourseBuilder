@@ -2,7 +2,7 @@
 
 Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Last module. It also holds the course close (section 10). Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 5 entry, `course_close`, `course_agent`, `autonomy_ladder` rung 3 plus, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, P3), `outline/development-brief.md`, `outline/gate-2-decisions.md` (rows 1 to 17), the case files for lab 5, the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8) and the approved Market Research module 5 as the practice model (no slide or content copied). Case year 2027. Real source and vendor dates stay 2026.
 
-Modules 2 to 4 are built in parallel with this one. Module 5 starts from kit-m5, the state after module 4. This draft defines that start state from the spec and the case in `kit-m5-expected.md`. Module 4 makes kit-m5 to match it (question 1).
+Modules 2 to 4 are built in parallel with this one. Module 5 starts from kit-m5, the state after module 4. This draft defined that start state from the spec and the case in `kit-m5-expected.md`. Module 4 delivered kit-m5 in `modules/m4/kit/kit-m5/` on 2026-12-08. The module 5 builder checked it against the contract on 2026-12-08: it matches (`kit-m5-expected.md`, section 5). Brief v6 and both Copilot fallback texts now use the module 4 brief v5 text.
 
 ## 1. Summary
 
@@ -13,6 +13,7 @@ Modules 2 to 4 are built in parallel with this one. Module 5 starts from kit-m5,
 | Capability Standards (as in spec) | Confirmed by Dan (Gate 2 Q2). Skill 2.3 Business Case Development. Competency 2.3E Success Definition and Measurement. Box role: Business Outcomes has no primary skill; 2.3 is secondary (workbook) |
 | Rung | 3 plus, Monthly run across jobs. The agent reads the module 3 baseline and the module 1 OKRs. The PM reads only the flag report and audits 2 measures. The run measures results. It changes no priority |
 | Minutes (full day / half day) | 55 / 50. Course close after it: 15 / 10 (section 10) |
+| Slides | 18: module 14 (5.1 to 5.14; 5.13 hidden in the half day) and course close 4 (C.1 to C.4). Card test sheet: `card-test.md` |
 | Instructor-led / hands-on (minutes, %) | Full day 22 / 33 = 40% / 60% (7 + 8 + 7 = 22; 25 + 8 = 33). Half day 20 / 30 = 40% / 60% (6 + 7 + 7 = 20; 23 + 7 = 30). Inside the 40/60 rule (plus or minus 5 points). Course close: 5 / 10 (half day 4 / 6), as the spec sets it |
 | Planted error and warning level | Output counted as outcome. The business case outcome is "active paid Probe X sites". The agent reports it on track from PX-1 "Probe X paid sites shipped" (units invoiced to resellers), because the metric names match. Each value has a source and a label, so the checks pass. Warning: none (last lab). No warning box, no hint, no audit hint |
 | Learner evidence | Off-target range and hand-off rules (the rule line written in step 2). Outcome-or-output rule written in the debrief. Flag report decisions. Audit findings for 2 measures. Tuned brief after the debrief. Investment review note with keep, change or stop and a reason. All on `lab-5-record-sheet.md` |
@@ -25,7 +26,7 @@ This is the state module 5 assumes. Module 4 delivers it in `modules/m4/kit/kit-
 
 | Part | State after lab 4 | Status |
 | --- | --- | --- |
-| Instructions | Brief v5: brief v2 plus the rules from labs 2 to 4 and the confidential terms. Draft: `kit/kit-m5-draft/brief-v5.md`, 3,672 characters | Module 4 sets the final text. Lab 5 needs only the core rule ("an investment change"), "Rules the PM sets" and "My rules" as the last section |
+| Instructions | Brief v5 from module 4 (`modules/m4/kit/kit-m5/brief-v5.md`, 3,593 characters): brief v2 plus "My rules" 2 to 5 and the confidential terms | Checked 2026-12-08: the core rule has "an investment change", "Rules the PM sets" is word for word, "My rules" is the last section. Module 4 marks rules 2 and 3 as provisional |
 | Knowledge, read by lab 5 | `business-case` (module 3: the outcome line and the outcome path), `strategy-okrs-kpis` (module 1: KR1.2, KR2.1, KR2.2, KR3.1) | Must stay word for word (contract section 2) |
 | Knowledge, not read by lab 5 | 4 job cards, `capacity-sheet`, `problem-backlog`, `request-decision-log`, `roadmap`, `business-case-sheet`, `release-plan`, `roadmap-decision-log` | Modules 2 to 4 set them |
 | Count | 14 knowledge files counting the instructions. Lab 5 adds 2. 16 at the end | Spec G2-PF-06 |
@@ -59,7 +60,7 @@ Debrief split against the spec arc: reveal 2 (5.10), fix the brief 1 (5.11), che
 | B10 | kit-final is released on the Learning Hub after slide 5.10, not with the workbook | Brief v6 and `lab-5-fix-rules.md` hold the lab 5 fix. Released before the lab, they are a full hint |
 | B11 | No stretch step on any card. The cards say a monthly schedule is not verified. No schedule slide | Spec stretch: "Run each month on a schedule, only where verified". cl-sc-07, cg-06, mb-06, mb-07, gm-07 and gm-08 are all "not verified". CAW-AI owns the scheduled task setup slide. See question 4 |
 | B12 | Connector lane: one optional card per platform, after the data check card, outside the 6 steps. It names a connector only where a dated vendor doc exists for that platform. ChatGPT Plus: none named | Gate 2 late items 13 and 14, spec `connector_lane`. See question 3 |
-| B13 | The Copilot no-license fallback holds brief v5, the outcome job card and a quoted excerpt of the business case outcome (6,264 characters). The strategy file goes in chat | The full business case (2,795) does not fit with brief v5 and the job card under 8,000 with room for the lab 5 lines. The excerpt quotes the case word for word |
+| B13 | The Copilot no-license fallback holds brief v5, the outcome job card and a quoted excerpt of the business case outcome (6,185 characters, on the module 4 brief v5). The strategy file goes in chat | The full business case (2,795) does not fit with brief v5 and the job card under 8,000 with room for the lab 5 lines. The excerpt quotes the case word for word |
 | B14 | Story slot on 5.2 (spec: an executive team that celebrated a launch while the outcome measure did not move), optional, 30 seconds, skip path | The story is the module premise, not the planted error. It does not name a metric. See question 10 |
 | B15 | Course close slides are new designs. C.1 shows the learner's brief "My rules" (not a table of labs). C.2 shows five decision fields. C.3 and C.4 have new titles | House rule 9: Market Research close slides "Five audits, five rules", "Five calls the agent never made", "Take it home: kit-final" and "Your Monday plan" are not repeated. See section 10, "No repeated slide" |
 
@@ -69,13 +70,13 @@ Only what you must decide. Each has options and a recommendation.
 
 | # | Question | Options | Recommended |
 | --- | --- | --- | --- |
-| 1 | **Start state before module 4 exists.** kit-m5 as listed in `kit-m5-expected.md`. Module 4 must match it | A: accept the contract; module 4 matches it. B: wait for module 4, then rebuild module 5 | A. Lab 5 reads only the business case outcome and the OKRs from earlier modules, so the risk is small |
+| 1 | **Start state before module 4 exists.** kit-m5 as listed in `kit-m5-expected.md`. Module 4 must match it | A: accept the contract; module 4 matches it. B: wait for module 4, then rebuild module 5 | A. Module 4 delivered kit-m5 on 2026-12-08 and it matches the contract (`kit-m5-expected.md`, section 5). Lab 5 reads only the business case outcome and the OKRs from earlier modules |
 | 2 | **Google Sheet template for the outcome sheet.** It does not exist. Cards show "[Google Sheet link: added before the card test]" | A: you make it in your Drive, as for the capacity sheet (module 1 D2). B: Stage 4 makes it | A. Check after "Make a copy" that columns M to Q keep their formulas |
 | 3 | **Connector lane names.** Claude: Google Drive in chat (Google Workspace connectors page, opened 2026-12-08). Copilot: OneDrive or SharePoint as knowledge (mb-10, 2026-11-16). Gemini: Drive files in the skill (gm-05, 2026-11-16). ChatGPT: the "Connected apps" page names no plan, so the card names no connector for Plus | A: as drafted, each lane marked "not tested by the course team"; the verifier checks the docs. B: name no connector on any card; a generic lane only. C: test each lane before naming it | A. Same rule as the spec: a dated vendor doc per platform, no instructor troubleshooting, not needed to pass |
 | 4 | **Monthly schedule stretch.** No schedule feature is verified for this course | A: no schedule step and no schedule slide at launch; recheck before beta. B: research and verify now (Copilot scheduled tasks roll out from 2026-11-30, mb-07) | A |
 | 5 | **"No change" value in step 2.** Spec step 2 names only the range and months. The third hand-off rule and check sample item 3 need a "no change" value | A: one rule line holds all three values (one action). B: keep the spec text; check sample item 3 then depends on the agent's own guess | A. Needs change 2 |
-| 6 | **Brief over the 3,500 course budget.** Draft brief v5 is 3,672 and brief v6 is 4,108 characters. Limit 8,000 (mb-01). Fallback texts 6,264 and 6,723 | A: accept. B: shorten the rule texts | A. Rules 2 to 5 follow the module 2 to 4 text; recount when they exist |
-| 7 | **kit-final assembly.** kit-final holds the module 1 and module 5 files now. The job cards and logs of jobs 2 to 4 are copied from kit-m5 when module 4 delivers | A: as drafted; the coordinator copies them and recounts. B: wait | A |
+| 6 | **Brief over the 3,500 course budget.** Brief v5 (module 4) is 3,593 and brief v6 is 4,047 characters. Limit 8,000 (mb-01). Fallback texts 6,185 and 6,661 | A: accept. B: shorten the rule texts | A. Rules 2 to 5 are the module 4 text; recount if Gate 3 of modules 2 to 4 changes them |
+| 7 | **kit-final assembly.** kit-final now holds copies of the jobs 2 to 4 files from the latest module kits (2026-12-08): module 2 `kit-m3` (requests job card, request decision log), module 3 `kit-m4` (business case job card, business case, business case sheet), module 4 `kit-m5` (roadmap job card, backlog, roadmap, release plan, roadmap decision log) | A: keep the copies; the coordinator recopies and recounts after Gate 3 of modules 2 to 4. B: remove them until those gates | A |
 | 8 | **Card step 5 points to the business case outcome** in a no-hint lab ("the outcome named in the business case, and one other") | A: keep the spec text. It teaches the habit "always audit the measure the case was approved on". B: random pick of 2 "on track" measures (needs a spec change) | A |
 | 9 | **No log save card in module 5.** The course close (C.4) saves the outcome sheet with the keep decision, and kit-final | A: accept. B: add a 1-minute log save slide and cut the Monday minute | A. Needs change 3 |
 | 10 | **Story slot (5.2).** No story is written, to avoid an invented client story | Supply one real story, or leave it optional with the skip path | Leave optional, as module 1 D8 |
@@ -85,6 +86,8 @@ Information only, no decision:
 - The standard data safety text and data check question 2 have sentences over 20 words. They stay word for word (as in module 1).
 - Half day: slide 5.13 is hidden. Its key line (the case PM's note) is in the 5.10 talk track.
 - The PRD asks for a story slot to be optional. The 5.2 talk track works without it.
+- Cross-module (for the coordinator, not a module 5 change): module 4 `kit-m5/README.md` says to copy `job-card-requests` and `request-decision-log` from `kit-m4`. Module 3 `kit-m4` does not hold them. kit-final took them from module 2 `kit-m3`. `job-card-roadmap.md` is 1,932 characters, over the 1,500 job card budget.
+- `kit/kit-m5-draft/` is removed. It was a placeholder brief v5 for module 4. Module 4 now owns kit-m5, and `kit-m5-expected.md` stays as the contract.
 - OI-09 (workshop overlap), OI-14 (names) and OI-08 (proof P3) are open. They do not block this draft. The lab 5 card test doubles as the module 5 half of proof P3 if you agree (as module 1 D1).
 
 ### Changes to approved files
@@ -457,7 +460,7 @@ TRANSITION: That was the last job. Let's close the course.
 
 Platform: Claude (Project). Before class:
 
-1. Have the project "Strategy Evidence Agent" in its state after module 4: brief v5 in the instructions, 13 files in project knowledge (14 counting the instructions). Build it from `modules/m4/kit/kit-m5/` (until module 4 delivers: `kit/kit-m5-draft/brief-v5.md` plus the case files in `kit-m5-expected.md`, section 1).
+1. Have the project "Strategy Evidence Agent" in its state after module 4: brief v5 in the instructions, 13 files in project knowledge (14 counting the instructions). Build it from `modules/m4/kit/kit-m5/` with the rebuild card in `kit-m1-template/README.md`. Add the 4 files module 4 points to in other kits (its README, rows 3, 4, 9, 11 and 12).
 2. Check that **Code execution and file creation** (or **Create and edit files**) is on.
 3. Rehearse steps 1 to 7. Time the October run.
 4. In a copy of the rehearsal project, in a new chat, send both exports (`m5-metrics-oct.csv`, `m5-metrics-nov.csv`) with "Run the outcome job". Save the output and a screenshot of the OS-1 row. It is the backup for slide 5.10 if no agent in the room makes the error. Do not show it before the debrief. If your run does not make the error (it uses PX-2), save it anyway and say so in the debrief.
@@ -656,23 +659,27 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 | --- | --- | --- | --- |
 | `kit/lab-5/job-card-outcomes.md` | Knowledge | 1,495 (budget 1,500) | yes |
 | `kit/lab-5/outcome-sheet.xlsx` (copy of the case file, B3 blank) | Knowledge (Copilot: also in chat each run) | sheet, not counted | n/a; `outcome-sheet.csv` copy for Claude, ChatGPT, Gemini |
-| `kit/lab-5/copilot-fallback-instructions-m5.txt` | Copilot Instructions, no license | 6,264 (limit 8,000). About 6,784 with the 2 lab 5 lines | is a `.txt` |
+| `kit/lab-5/copilot-fallback-instructions-m5.txt` | Copilot Instructions, no license | 6,185 (limit 8,000). About 6,555 with the 2 lab 5 lines (369 characters in brief v6) | is a `.txt` |
 | `kit/lab-5/lab-5-record-sheet.md` | Not loaded. Learner keeps it | not counted | no |
 | `kit/lab-5/README.md` | Not loaded | not counted | no |
-| `kit/kit-m5-draft/brief-v5.md` (draft for module 4) | Instructions | 3,672 (budget 3,500; question 6) | yes |
-| `kit/kit-final/brief-v6.md` | Instructions | 4,108 (budget 3,500; question 6) | yes |
+| `modules/m4/kit/kit-m5/brief-v5.md` (module 4; the start state, and inside the lab 5 fallback) | Instructions | 3,593 (budget 3,500; question 6) | yes |
+| `kit/kit-final/brief-v6.md` | Instructions | 4,047 (budget 3,500; question 6) | yes |
 | `kit/kit-final/job-card-outcomes.md` | Knowledge | 1,495 | yes |
 | `kit/kit-final/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet` (copies of `modules/m1/kit/kit-m2/`) | Knowledge | 1,365; 2,770 (`.txt`); sheet | yes |
 | `kit/kit-final/outcome-sheet.xlsx` (+ `.csv`) | Knowledge | sheet | n/a |
-| Jobs 2 to 4 job cards, business case, sheets and logs | Knowledge | set by modules 2 to 4 | copied from kit-m5 (question 7) |
-| `kit/kit-final/copilot-fallback-instructions-m5-v6.txt` | Copilot Instructions, no license | 6,723 (limit 8,000) | is a `.txt` |
+| `kit/kit-final/job-card-requests.md`, `job-card-business-case.md`, `job-card-roadmap.md` (copies, question 7) | Knowledge | 1,495; 1,499; 1,932 (over the 1,500 budget, module 4) | yes |
+| `kit/kit-final/business-case.md` (copy of module 3 `kit-m4`, same as the case file) | Knowledge | 2,795 (`.txt`) | yes |
+| `kit/kit-final/` sheets: `problem-backlog`, `request-decision-log`, `roadmap`, `business-case-sheet`, `release-plan`, `roadmap-decision-log` (`.xlsx` + `.csv`, copies, question 7) | Knowledge | sheets | n/a |
+| `kit/kit-final/copilot-fallback-instructions-m5-v6.txt` | Copilot Instructions, no license | 6,661 (limit 8,000) | is a `.txt` |
 | `kit/kit-final/lab-5-fix-rules.md` | Not loaded. Handout, released after 5.10 | not counted | yes |
 | `kit/kit-final/monday-plan.md` | Not loaded. Course close | not counted | no |
 | `kit/kit-final/production-readiness-checklist.md` | Not loaded. Take-home (spec `data_safety_note`) | not counted | no |
 | `kit/kit-final/README.md` (manifest and own-work steps) | Not loaded | not counted | no |
 | `kit-m5-expected.md` (module folder) | Contract for the module 4 builder | n/a | n/a |
 
-Fallback sum check (`copilot-fallback-instructions-m5.txt`): header 455 + brief v5 3,671 + job card 1,494 + business case excerpt 627 + separators 17 = 6,264. The excerpt quotes `business-case.txt` word for word: title, version line, outcome line, outcome path. Kit-final version: header 477 + brief v6 4,108 + 1,494 + 627 + 17 = 6,723.
+Fallback sum check (`copilot-fallback-instructions-m5.txt`, rebuilt 2026-12-08 on the module 4 brief v5): header 455 + brief v5 3,592 + job card 1,494 + business case excerpt 627 + separators 17 = 6,185 (each part without its last line break). The excerpt quotes `business-case.txt` word for word: outcome line and outcome path; the source line restates the title, version, owner and decision line. Checked against module 3 `kit-m4/business-case.txt` (same as the case file). Kit-final version: header 477 + brief v6 4,046 + 1,494 + 627 + 17 = 6,661.
+
+Catch-up kit for the next module: none. Module 5 is the last module. kit-final is the take-home (spec `catch_up_kits`). Its README lists every file and the own-work steps.
 
 Knowledge files in the agent after module 5: 16, counting the instructions (spec count). On the platform: 15 knowledge files plus the instructions. Course limit 20 on ChatGPT Plus and Copilot.
 
@@ -719,3 +726,142 @@ Knowledge files in the agent after module 5: 16, counting the instructions (spec
   9. OS-3 install days comes from the Fleet Data Platform, the internal platform team (internal product management example).
   10. The hard tooling commit (USD 412,000, 2027-12-15) is the module 3 decision. The case PM's note links lab 5 to it. If module 3 changes the business case decision text, update the 5.13 talk track (`kit-m5-expected.md`, section 2).
 - Kept off the slides on purpose: every W1 figure (OI-10). Any statistic on outcome tracking (no product-team source; spec bottleneck). Every Trendslop figure (OI-10). E1 ("54% vs 36%") belongs to module 2. Any schedule setup (CAW-AI; not verified).
+
+## 10. Course close
+
+Runs after module 5. Full day 15 minutes (5 instructor-led, 10 hands-on). Half days 10 minutes (4 instructor-led, 6 hands-on). Spec `course_close`. Slides C.1 and C.2 are the recap of the manager loop. C.3 and C.4 are the hands-on Monday plan, because the spec puts "saves kit-final" in that segment. kit-final was released after slide 5.10 (B10), so learners already have it.
+
+### Close minutes check
+
+| Segment | Slides | Full day | Half day | Mode |
+| --- | --- | --- | --- | --- |
+| Recap of the manager loop. Themes: the AI gathers evidence and filters first, you decide; you set the rules in the brief; the roadmap is direction, the release plan is the promise | C.1, C.2 | 3 + 2 = 5 | 2 + 2 = 4 | Instructor-led |
+| Monday plan: save kit-final and the outcome sheet, pick the first job, set an audit date. Take-home: production readiness checklist | C.3, C.4 | 2 + 8 = 10 | 1 + 5 = 6 | Hands-on |
+| Total | 4 slides | 15 (5 + 10) | 10 (4 + 6) | |
+
+### No repeated slide
+
+| Market Research close slide (do not repeat) | This course | Difference |
+| --- | --- | --- |
+| "Five audits, five rules" (table of labs) | C.1 "Read your own My rules" | The learner reads their own brief on screen. No lab table. Shows which rules are values the PM set and which came from audits |
+| "Five calls the agent never made" | C.2 "Five decision fields. All blank until you filled them" | Built on this course's decision fields and the release plan line. No "magic number" line (spec theme) |
+| "Take it home: kit-final" | C.3 "Save the agent and its records" | Adds the outcome sheet with the keep, change or stop decision (B9) and the record sheets |
+| "Your Monday plan" | C.4 "First job, first audit, first cadence" | Adds the review cadence (whiplash theme) and the production readiness review |
+
+### Slide C.1: Read your own My rules
+- Layout: Blank
+- Minutes: 3 (half day 2)
+- On-slide text: Headline: "Read your own My rules." "Open your brief. Scroll to the last section." Two labels: "Values you set: your range, your months, your capacity limit, your validated rule." "Rules your audits wrote: shared team totals, problem before feature words, quote terms, own evidence, outcome before metric name." Bottom line: "The checks catch what you predicted. Your audit catches what you did not."
+- Visual intent: A cropped screen of a brief with the heading "My rules (the PM adds a rule here after each audit)" and 7 short lines, greyed. Two colored brackets on the left: teal for values the PM set, orange for rules from audits. No lab numbers, no table.
+- Sources: none (`kit/kit-final/brief-v6.md`, "My rules"; spec `course_agent.manager_loop`; case `planted-errors.md`)
+
+Notes:
+```
+POINT: Each learner's brief now holds the values they set and the rules their audits wrote, and that section is the record of how they manage the agent.
+Talk Track:
+[ASK LEARNERS TO OPEN THEIR BRIEF ON THEIR PLATFORM]
+Open your brief. Scroll to the last section. "My rules".
+This morning it was empty.
+Read it now. Some lines are values you set. Your off-target range. Your months. Your capacity limit. Your validated rule.
+The agent did not pick those numbers. You did. Another PM would pick different ones.
+The other lines are rules your audits wrote.
+In every lab, a quality check passed and the error was still there. A per-program total. A feature word. A quote. A theme's evidence. A metric name.
+Your audit found it. Then you wrote one rule.
+That is the manager loop. Brief, checks, hand-off rules, run, review the flag report, audit, decide, tune, run again.
+The checks catch what you predicted. Your audit catches what you did not.
+[FULL DAY: ASK "Which rule would you never have written before the audit?" TAKE 1 ANSWER]
+TRANSITION: And there is one part of the brief that never filled itself.
+```
+
+### Slide C.2: Five decision fields. All blank until you filled them
+- Layout: Blank
+- Minutes: 2 (half day 2)
+- On-slide text: Headline: "Five decision fields. All blank until you filled them." 1. Fund, pause or stop, and change the work or the strategy. 2. Yes, no or later, and the reason. 3. Go, hold or stop at the commit point. 4. Accept, defer or reject the change. The release plan is the promise. 5. Keep, change or stop the investment. Bottom line: "The AI gathers evidence and filters first. You decide."
+- Visual intent: Five empty form fields, one per job, each with a small job icon. Each field has a pen cursor, not an agent icon. Line 4 has a small "roadmap: direction / release plan: promise" tag. Bottom line in orange.
+- Sources: none (spec `course_close`, `course.themes`; `pm_decision` of modules 1 to 5; brief v6 "Decision fields")
+
+Notes:
+```
+POINT: In all five jobs the agent left the decision field blank, and the PM filled it with a reason.
+Talk Track:
+Your brief has a section called "Decision fields". The agent never fills them.
+Five jobs. Five decision fields.
+Portfolio pack: fund, pause or stop. And whether the work or the strategy needs to change.
+Requests: yes, no or later, with your reason.
+Business case: go, hold or stop at the commit point.
+Roadmap: accept, defer or reject each change. The roadmap is direction. The release plan is the promise. The agent never turns one into the other.
+Outcomes: keep, change or stop the investment.
+The agent gathered the evidence and filtered first. Every time.
+You decided. Every time.
+Strategy is where your product judgment counts most. The agent gives you time for it.
+TRANSITION: Now save what you built.
+```
+
+### Slide C.3: Save the agent and its records
+- Layout: Activity
+- Minutes: 2 (half day 1)
+- On-slide text: ACTIVITY. 2 MIN. 1. Download kit-final from the Learning Hub (released after the lab 5 reveal). 2. Copy your brief text into `my-brief.txt`. 3. Download your outcome sheet. Write your keep, change or stop decision next to it. 4. Keep your 5 record sheets. Only what your company allows.
+- Visual intent: Orange band. A folder icon labeled kit-final with 4 small items: brief, job cards, sheets, record sheets. Timer 2 MIN (half day 1).
+- Sources: none (spec `catch_up_kits` kit-final; `kit/kit-final/README.md`; B9)
+
+Notes:
+```
+POINT: Each learner saves kit-final, their own brief, and the outcome sheet with their keep, change or stop decision, because module 5 has no separate log save card.
+Talk Track:
+The goal of this activity is to save the agent and its records before you leave.
+kit-final is the complete agent. Brief v6, five job cards, the sheets and logs. It rebuilds on your own work in about 5 minutes. The rebuild card is the same one you used all day.
+Your own brief is better than brief v6. It has your values. Copy it into a file called my-brief.txt.
+Then the outcome sheet. Download it. Write your keep, change or stop decision and your reason next to it. That is the log for today's job.
+Keep your record sheets. They are your evidence from five labs.
+Save only what your company allows. Case files are fine. Your own data stays where your company says.
+[HALF DAY: 1 MINUTE. SAY: "Step 1 and 2 now. Steps 3 and 4 tonight."]
+TRANSITION: One last activity. Your Monday plan.
+```
+
+### Slide C.4: First job, first audit, first cadence
+- Layout: Activity
+- Minutes: 8 (half day 5)
+- On-slide text: ACTIVITY. 8 MIN. Open `monday-plan.md` in kit-final. 1. Pick the one job you run first on your own work. 2. Set your first audit date and sample. 3. Set how often you run it, and how often you review priorities. 4. Book a production readiness review: data science, privacy, compliance.
+- Visual intent: Orange band. Four numbered steps, large. A calendar with 3 empty dates. A small checklist icon for the readiness review. Timer 8 MIN (half day 5).
+- Sources: none (spec `course_close` segment 2, `data_safety_note.production_readiness_checklist`, `course.themes` whiplash line)
+
+Notes:
+```
+POINT: Each learner leaves with one job to run on their own work, an audit date, a cadence and a date to test the agent with data science, privacy and compliance.
+Talk Track:
+The goal of this activity is to leave with a plan you start on Monday.
+Open monday-plan.md in kit-final.
+One. Pick one job, not five. The one where your team loses the most time today.
+Is your tool approved for those inputs? If not, your first job is a question to IT or security. Write it down.
+Two. Set your first audit date. Use the same sample size as in the lab.
+Three. Set your cadence. How often the job runs. How often you review priorities from it.
+Remember the whiplash line. Measure often. Change priorities at your own pace, often each quarter.
+Four. Before anyone relies on the agent, test it. The production readiness checklist is in kit-final. Book the review with data science, privacy and compliance. The agent is a tool you manage. It is not a data guard.
+[START AN 8-MINUTE TIMER. HALF DAY: 5. WALK THE ROOM OR VISIT THE BREAKOUT ROOMS]
+[AT MINUTE 6 (HALF DAY 3): TAKE 2 ANSWERS: "Which job first, and when is your audit?"]
+[IF TIME IS SHORT: STEPS 1 AND 2 IN CLASS. STEPS 3 AND 4 ON MONDAY]
+Thank you. You came in to learn a tool. You leave as the manager of an agent that does five jobs, with rules you wrote.
+[END OF COURSE]
+```
+
+### LD spec: course close Monday plan
+
+| Field | Value |
+| --- | --- |
+| Objective | Save kit-final, the learner's own brief and the outcome sheet with the keep, change or stop decision. Pick the first job to run on own work, set an audit date and a cadence, and plan the production readiness review (spec `course_close` segment 2) |
+| Timing | Full day 10 minutes (C.3 2, C.4 8). Half day 6 minutes (C.3 1, C.4 5) |
+| Setup (Zoom) | Main room. Learners work alone. Chat for the 2 answers. No breakout rooms |
+| Setup (in person) | Learners work alone at their tables. Instructor walks the room |
+| Steps per platform | None. Same on all 4 platforms. Saving the brief: copy the instructions text (Claude **Save instructions** field, ChatGPT **Project settings**, Copilot **Instructions**, Gemini skill instructions) into `my-brief.txt` |
+| Materials | `kit/kit-final/` (README with the rebuild steps, brief v6, 5 job cards, case files, `monday-plan.md`, `production-readiness-checklist.md`). The learner's 5 record sheets. The learner's outcome sheet |
+| Success criteria | `monday-plan.md` has a job, a first run date, an audit date and sample, and a cadence. kit-final and `my-brief.txt` are saved. The outcome sheet is saved with a keep, change or stop decision and a reason |
+| Debrief questions | Which job first, and when is your audit? (2 answers) |
+| Fallback path | No Learning Hub access: the instructor shares the kit-final folder link after class. Short on time: sections 1 and 2 of the plan in class, the rest on Monday. Own tool not approved: the first job is a request to IT or security |
+| Learner evidence | Filled `monday-plan.md`. Saved `my-brief.txt`. Outcome sheet with the keep, change or stop decision |
+
+### Instructor notes (close)
+
+- Timing flex: behind, keep C.2 and C.4 steps 1 and 2. Read C.1 as one line: "Open My rules. Every value is yours. Every other rule came from an audit." Never cut C.4.
+- C.1 needs the learner's own brief. A learner who rebuilt from a catch-up kit has the Larkspan rules. That is fine: ask which value they would change on their own work.
+- Do not show a table of labs, errors and rules on C.1 (house rule 9: Market Research C.1).
+- Do not say "no magic number" (spec theme note).

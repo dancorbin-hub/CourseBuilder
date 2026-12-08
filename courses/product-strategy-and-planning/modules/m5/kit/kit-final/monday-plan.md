@@ -43,4 +43,6 @@ Book a review with data science, privacy and compliance. Use `production-readine
 
 - [ ] kit-final downloaded
 - [ ] My brief text copied into `my-brief.txt`
-- [ ] My logs and sheets downloaded, with only what my company allows
+- [ ] My outcome sheet downloaded, with my keep, change or stop decision and my reason next to it
+- [ ] My logs, sheets and 5 record sheets downloaded, with only what my company allows
+- [ ] `production-readiness-checklist.md` review booked (section 4)

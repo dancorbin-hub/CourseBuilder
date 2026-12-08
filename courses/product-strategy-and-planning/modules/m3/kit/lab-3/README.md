@@ -10,8 +10,8 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 
 | File | What it is | Where it goes | Characters |
 | --- | --- | --- | --- |
-| `job-card-business-case.md` | Job 3: the business case job, with its quality checks and hand-off rules | Knowledge | 1,499 |
-| `business-case.md` | Larkspan business case for Probe X cellular, version 3, with the assumption register (case path) | Knowledge | 2,794 for the `.txt` |
+| `job-card-business-case.md` | Job 3: the business case job, with its quality checks and hand-off rules | Knowledge | 1,500 |
+| `business-case.md` | Larkspan business case for Probe X cellular, version 3, with the assumption register (case path) | Knowledge | 2,795 for the `.txt` |
 | `business-case-sheet.xlsx` | Course sheet with formulas. Assumptions in rows 4 to 11, results in rows 13 to 19. Header row 3 | Knowledge (Copilot: also in chat each run) | not counted (sheet) |
 | `business-case-sheet.csv` | CSV copy with the calculated values. Use it if `.xlsx` upload fails (not for Copilot knowledge) | Knowledge (Claude, ChatGPT, Gemini only) | not counted (sheet) |
 | `copilot-fallback-instructions-m3.txt` | Brief v3, business case job card and business case in one text | Copilot Instructions, no-license learners only | 7,386 |
@@ -20,6 +20,8 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 Each loaded `.md` file has a `.txt` copy with the same text. Use the `.txt` copies in Copilot. Use either copy on the other platforms.
 
 Knowledge files after lab 3 step 1: 11, counting the instructions (course limit 20 on ChatGPT Plus and Copilot).
+
+Rebuilt from `kit-m3`? The business case and the sheet are already in your agent's knowledge. At step 1, add only the job card. Do not add a second copy.
 
 ## Run files (case path, from the case folder)
 

@@ -10,18 +10,18 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 
 | File | What it is | Where it goes | Characters |
 | --- | --- | --- | --- |
-| `brief-v4.md` | Core brief with the lab 1, lab 2 and lab 3 rules in "My rules" | Instructions | 2,912 |
+| `brief-v4.md` | Core brief with the lab 1, lab 2 and lab 3 rules in "My rules" | Instructions | 2,911 |
 | `job-card-portfolio-pack.md` | Job 1: the portfolio pack job (no change) | Knowledge | 1,365 |
 | `strategy-okrs-kpis.md` | Larkspan 2028 strategy, OKRs and KPIs (no change) | Knowledge | 2,770 for the `.txt` |
 | `capacity-sheet.xlsx` (+ `.csv`) | The capacity sheet after the module 1 Q4 run (no change) | Knowledge | not counted (sheet) |
-| `job-card-requests.md` | Job 2: the request job | Knowledge | Copied from `kit-m3` (module 2 builder) |
+| `job-card-requests.md` | Job 2: the request job | Knowledge | 1,495 (copy of `kit-m3`, module 2) |
 | `problem-backlog.xlsx` (+ `.csv`) | Copy of the case file (no change in modules 2 and 3) | Knowledge | not counted (sheet) |
-| `request-decision-log.xlsx` (+ `.csv`) | The log with the lab 2 decisions on request batch 1, including the yes on REQ-112 | Knowledge | Copied from `kit-m3` (module 2 builder) |
+| `request-decision-log.xlsx` (+ `.csv`) | The log with the lab 2 decisions on request batch 1, including the yes on REQ-112 (DL-2027-16). No change in lab 3 | Knowledge | not counted (sheet). Copy of `kit-m3`, module 2 |
 | `roadmap.xlsx` (+ `.csv`) | Copy of the case file (no change) | Knowledge | not counted (sheet) |
-| `job-card-business-case.md` | Job 3: the business case job (no change in lab 3: the lab 3 rule is in the brief) | Knowledge | 1,499 |
-| `business-case.md` | Probe X business case, version 3, the plan and the outcome path (no change) | Knowledge | 2,794 for the `.txt` |
+| `job-card-business-case.md` | Job 3: the business case job (no change in lab 3: the lab 3 rule is in the brief) | Knowledge | 1,500 |
+| `business-case.md` | Probe X business case, version 3, the plan and the outcome path (no change) | Knowledge | 2,795 for the `.txt` |
 | `business-case-sheet.xlsx` (+ `.csv`) | The live assumption register after run 2: Base values for A-02, A-05 and A-07 from the Q4 evidence. Low and High did not change. Formulas kept | Knowledge | not counted (sheet) |
-| `job-card-roadmap.md` | Job 4: the roadmap job | Knowledge | Added by the module 4 builder |
+| `job-card-roadmap.md` | Job 4: the roadmap job | Knowledge | 1,932. Copy of the module 4 draft (`m4/kit/lab-4/`, 2026-12-08) |
 | `release-plan.xlsx` (+ `.csv`) | Copy of the case file, for module 4 | Knowledge | not counted (sheet) |
 | `roadmap-decision-log.xlsx` (+ `.csv`) | Copy of the case file, for module 4 | Knowledge | not counted (sheet) |
 
@@ -39,10 +39,10 @@ The business case sheet is the live register. `business-case.md` keeps the versi
 | `confidential-terms-list.md` (+ `.txt`) | The Larkspan PM's confidential terms (copy of the case file) | Paste into the brief in lab 4 |
 | `copilot-fallback-instructions-m3-v4.txt` | Brief v4, business case job card and business case in one text, to rerun the module 3 job | Copilot Instructions, no-license learners only (7,640 characters) |
 
-Each `.md` file has a `.txt` copy with the same text. The README and the fallback text have none. Use the `.txt` copies in Copilot. Copilot uses the `.xlsx` copies only (CSV is not allowed as Copilot knowledge).
+Each `.md` file you load has a `.txt` copy with the same text. The README, the change request (a run file) and the fallback text have none. Use the `.txt` copies in Copilot. Copilot uses the `.xlsx` copies only (CSV is not allowed as Copilot knowledge).
 
 Module 4 adds its own Copilot fallback text (brief v4 and the roadmap job card).
 
-Build note for the course team: `brief-v4.md` is brief v3 from `kit-m3-expected.md` plus "My rules" 3. When module 2 delivers `kit-m3/brief-v3.md`, rebuild brief v4 from it (add rule 3 only) and recount. Copy `job-card-requests` and `request-decision-log` from `kit-m3`.
+Build note for the course team: `brief-v4.md` is `kit-m3/brief-v3.md` (module 2, 2026-12-08) plus "My rules" 3, word for word. `job-card-requests` and `request-decision-log` are copies of `kit-m3`. `job-card-roadmap` is a copy of the module 4 draft. If module 2 or module 4 changes these files, copy them again and recount.
 
 Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries. The business case sheet keeps prices, supplier terms and forecasts. Decide what it keeps.

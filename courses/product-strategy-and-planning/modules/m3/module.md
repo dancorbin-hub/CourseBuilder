@@ -1,6 +1,6 @@
 # Module 3: The living business case: assumptions, red team and what changed
 
-Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 3 entry, `course_agent`, `autonomy_ladder`, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, `gate_2_proof_patterns` P2), `outline/development-brief.md`, `outline/gate-2-decisions.md` (decisions 4, 5, 9, 11, 13, 14 and the cadence rows), the case files, `research/platform-matrix.yaml`, `research/evidence-ledger.yaml`, `research/rerun-track-1.yaml`, `research/rerun-track-4.yaml`, `research/workflows.yaml` and the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8). Practice model for file set and depth: Market Research modules 2 to 5. Module 2 is built in parallel: the start state (kit-m3) is the contract in `kit-m3-expected.md`. Case year is 2027. Real source and vendor dates stay 2026.
+Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 3 entry, `course_agent`, `autonomy_ladder`, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, `gate_2_proof_patterns` P2), `outline/development-brief.md`, `outline/gate-2-decisions.md` (decisions 4, 5, 9, 11, 13, 14 and the cadence rows), the case files, `research/platform-matrix.yaml`, `research/evidence-ledger.yaml`, `research/rerun-track-1.yaml`, `research/rerun-track-4.yaml`, `research/workflows.yaml` and the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8). Practice model for file set and depth: Market Research modules 2 to 5. Module 2 was built in parallel. The start state module 3 assumes is in `kit-m3-expected.md`, with a "Reconcile with module 2" section that compares it with `modules/m2/kit/kit-m3/` (2026-12-08). Case year is 2027. Real source and vendor dates stay 2026.
 
 ## 1. Summary
 
@@ -40,7 +40,7 @@ Debrief split against the spec arc: reveal 2 (3.13), read the "what changed" not
 | B5 | The template red team note shows each top swing at Low and High and "what would prove Base wrong". It does not ask the agent to read quote terms | Spec `planted_error.error` and `planted-errors.md`: the red team note covers A-03 but tests its High value, not the quote terms. Like the module 1 template, the template has a gap that only the audit finds |
 | B6 | The check sample result on 3.15 comes from a tuned instructor project built from `kit-m4` before class, not from the live demo run | The demo runs the template job card on brief v3, which has no quote rule. Its check sample result would not meet the pass condition. Same issue and fix as Market Research module 3 D4 (approved). See question 2 and change 1 |
 | B7 | The agent writes a new Base value only from an evidence file the PM sends, keeps the old value beside it, and never changes Low or High | Spec rung 2: "The update changes evidence and values." Spec `agent_never`: "changes an assumption value." `expected-results.md` run 2 uses the new values. This reading keeps both: the agent never chooses a value. See question 5 and change 3 |
-| B8 | Brief v3 needs one line changed in "Order": the sheet's order by swing is a second allowed order. Module 2 makes the change in `kit-m3` | Brief v2 says "The only order you may write is the evidence order of the problem backlog." Spec m3 `agent_never`: the agent lists assumptions in the sheet's swing order. Without the change the brief contradicts job 3. Contract: `kit-m3-expected.md`. See question 4 |
+| B8 | The brief "Order" line does not change. The job card says: "Copy the sheet's swing order. It is not a priority." Brief v4 is module 2's brief v3 plus rule 3 only | Module 2's brief v3 (`m2/kit/kit-m3/brief-v3.md`) keeps "The only order you may write is the evidence order of the problem backlog." Module 4's brief v5 keeps it too. Spec m3 `agent_never`: the agent lists assumptions in the sheet's swing order. The job card frames the swing order as a sheet result the agent copies, not an order it writes. The card test checks it (`card-test.md`, P2-3c). See question 4 |
 | B9 | Learner-facing text says "update with new evidence", "Q4 evidence" and "what changed". It does not say "refresh". The spec rung name appears only in this summary | Gate 2 cadence row: check module 3 "refresh" wording for whiplash. Spec `talk_track_slots.refresh_wording` |
 | B10 | No hardware terms in the 6 core steps or the pass condition. "Supplier quote", "price per set" and "minimum yearly order" only. "Hard tooling", "mold" and "first sample" stay in the talk track, each explained once | Gate 2 decision 5. Spec `plain_words`. The case file names (`m3-tooling-quote.md`) appear only in "Start here with sample data" |
 | B11 | The audit hint on the record sheet is neutral: "Open each source and read all of it, not only the number" and "Does the source's number hold for this plan as written?" | Warning level for lab 3 is "hint" (spec `planted_error_fade`). The question is a general audit habit. It does not name A-03, quotes or volumes. Module 1 B6 audit hint was lab 1 only |
@@ -57,7 +57,7 @@ Only what you must decide. Each has options and a recommendation.
 | 1 | **OI-06 Focus recheck is still open** (due "before modules 3 and 4 are built"). Focus AI-forward will include a market sizing agent. This module has a source pack basis check inside the business case job: one quality check ("each market size number has one link, a date, a unit and a scope") and one step ("check the volume math"). It builds no market size. Slides 3.3 and 3.6 show the four layers only to read the case numbers | A: keep the module as built. Recheck against Focus when Focus is final; if Focus teaches the same check with the same agent, cut slide 3.3 to 1 minute and move the minute to the lab. B: hold module 3 Gate 3 until Focus is final. C: remove the market size check from the job card now (the 2.3B mapping weakens) | A. The build follows the spec registry guard. The risk is one slide and one job card line, easy to change later |
 | 2 | **Check sample source (3.15).** The spec says the instructor shows the m3-check-sample result "from the demo run". The demo uses the template, so it cannot pass. The instructor runs it before class on a tuned project built from `kit-m4` | A: tuned instructor project (as Market Research m3 D4). B: show the demo run result and say it fails before the fix | A. Change 1 updates the spec line |
 | 3 | **Google Sheet template for the business case sheet.** It does not exist. Cards and the lab 3 README show "[Google Sheet link: added before the card test]" | A: you make it in your Drive from `kit/lab-3/business-case-sheet.xlsx`, as for the capacity sheet (module 1 D2). B: Stage 4 makes it | A, before the card test. Check that the formulas in columns J to O and rows 13 to 19 work after "Make a copy". The half-day day 1 close also uses it as a set-up check |
-| 4 | **Brief "Order" line.** Brief v2 allows only the evidence order. Job 3 lists assumptions in the sheet's swing order | A: module 2 changes the "Order" section in brief v3 (text in `kit-m3-expected.md`). B: no brief change; the job card says it; accept the risk that an agent refuses to list in swing order | A |
+| 4 | **Brief "Order" line.** Module 2's brief v3 allows only the evidence order. Job 3 copies the sheet's swing order. Built as B (B8) | A: module 2 changes the "Order" section in brief v3 (text in `kit-m3-expected.md`), and modules 3 and 4 carry it. B: no brief change; the job card frames the swing order as a sheet result. If the card test shows an agent that refuses to list it (P2-3c), change to A | B, as built. It needs no change in modules 2 and 4. Change to A only if the card test fails P2-3c |
 | 5 | **New values in run 2.** Spec rung 2 says the update changes values. Spec `agent_never` says the agent never changes an assumption value | A: the agent writes a new Base value only from an evidence file you send, keeps the old value beside it, never changes Low or High and never chooses a value. Change 3 makes the spec line say so. B: the agent writes no new value; it lists the new evidence and you type values into the sheet (more learner work; run 2 results come from you) | A |
 | 6 | **Run date in the job card.** "Run date: the date in the evidence file. If none: 2027-11-02." Without it, an agent uses its own 2026 date and every case date is in the future | A: keep, framed as the Larkspan PM's value. Own work: today's date. B: learners type the date in the prompt (longer card steps) | A |
 | 7 | **Optional story slot (3.16).** Spec candidate: Commonwealth Bank 2025 (a voice bot business case said call volumes fell; staff and their union said calls rose; the bank reversed the decision within weeks and called its assessment an error). Two independent sources (`research/bond-stories.md`). August 2025: older than 12 months (rule 5). Sensitive: job cuts. The talk track holds a short version, kept to the business case | A: keep it optional with the written text. B: skip path only (as module 1 D8). C: you supply a story from client teams | A if you accept the age; else B |
@@ -68,7 +68,8 @@ Information only, no decision:
 - Spec glossary "projected share" says "share of the segment". The case and its math use share of evaluations (117 of 272). Slides use the case wording. Change 2 fixes the glossary.
 - OI-17 can close: `m3-evidence-q4.md` now says "quarterly business case review" (`year-shift-map.md`).
 - The standard data safety text and data check question 2 have sentences over 20 words. They stay word for word (Market Research D15, module 1).
-- `kit-m4` is complete except 3 items owned by other builders: `job-card-requests` and `request-decision-log` (module 2, from `kit-m3`) and `job-card-roadmap` (module 4). `brief-v4` is built on the brief v3 contract text and must be rebuilt from module 2's brief v3.
+- `kit-m4` is complete. `brief-v4` is module 2's brief v3 plus rule 3. `job-card-requests` and `request-decision-log` are copies of module 2's `kit-m3`. `job-card-roadmap` is a copy of the module 4 draft (1,932 characters: over the 1,500 job card budget; module 4 owns it). Recopy if module 2 or module 4 changes them.
+- Module 2's `kit-m3` has no `job-card-business-case`. Its README says "Added by the module 3 builder". This build cannot edit module 2 files. The module 2 builder or the course team copies it from `kit/lab-3/` (see `kit-m3-expected.md`, mismatch M1).
 - Card test: a PM with no hardware background reads the card and the quote and says the error in one sentence (spec `card_test_item`, Gate 2 decision 5). It is in `card-test.md`.
 - OI-08 (proofs P2 and P3) is open. The lab 3 card test doubles as the module 3 half of P2 (as module 1 D1 for P1).
 
@@ -518,7 +519,7 @@ TRANSITION: [BREAK. FULL DAY: MODULE 4 FOLLOWS AT 14:00. HALF DAY: 15-MINUTE BRE
 
 Platform: Claude (Project). Before class:
 
-1. Build the demo project "Strategy Evidence Agent" from `kit-m3` (state after module 2: brief v3 and 7 knowledge files). Check that **Code execution and file creation** is on (now also called **Create and edit files**).
+1. Build the demo project "Strategy Evidence Agent" from `kit-m3` (state after module 2: brief v3 and 7 knowledge files). Leave out `business-case` and `business-case-sheet`: `kit-m3` holds them for catch-up learners, and demo step 2 adds them. Check that **Code execution and file creation** is on (now also called **Create and edit files**).
 2. Do one rehearsal of run 1 (demo steps 2 to 4). Save the output and screenshots in your instructor folder. Remove the 3 new files again so the demo starts from the module 2 state.
 3. Build a second project, "Strategy Evidence Agent (tuned)", from `kit-m4` (brief v4 with rule 3). In a new chat, send `m3-check-sample.md` with "Run the business case job". Save the flag report for slide 3.15. Check it against the pass condition.
 4. Keep a ChatGPT Project with the same kit as the backup.
@@ -554,7 +555,7 @@ Do not audit or comment on A-03 or the quote on screen. The register shows A-03 
 
 ## 5. Step cards
 
-All four cards have the same 6 core steps. Saving is in each card header, not a step. The data check card, the connector lane card and "Start here with sample data" sit outside the 6 steps. Learners use the files in `kit/lab-3/` and the run files from the case folder. Copilot learners use the `.txt` copies and the `.xlsx` sheet.
+All four cards have the same 6 core steps. Saving is in each card header, not a step. The data check card, the connector lane card and "Start here with sample data" sit outside the 6 steps. Learners use the files in `kit/lab-3/` and the run files from the case folder. Copilot learners use the `.txt` copies and the `.xlsx` sheet. Rebuilt from `kit-m3`? The business case and the sheet are already in knowledge. At step 1, add only the job card.
 
 **Your business case pack** (steps 2 and 6): the sources for your market size numbers and the supplier or vendor quotes behind your costs. Case path: `m3-source-pack.md` and `m3-tooling-quote.md`.
 
@@ -744,28 +745,28 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 
 | File | Loads into | Characters | `.txt` copy |
 | --- | --- | --- | --- |
-| `lab-3/job-card-business-case.md` | Knowledge | 1,499 (budget 1,500) | yes |
-| `lab-3/business-case.md` (copy of `case/business-case.md`) | Knowledge | 2,794 for the `.txt` (budget 2,800) | yes (copy of `case/business-case.txt`) |
+| `lab-3/job-card-business-case.md` | Knowledge | 1,500 (budget 1,500) | yes |
+| `lab-3/business-case.md` (copy of `case/business-case.md`) | Knowledge | 2,795 for the `.txt` (budget 2,800) | yes (copy of `case/business-case.txt`) |
 | `lab-3/business-case-sheet.xlsx` (copy of the case file) | Knowledge (Copilot: also in chat each run) | sheet, not counted | n/a; `business-case-sheet.csv` copy for Claude, ChatGPT, Gemini |
 | `lab-3/copilot-fallback-instructions-m3.txt` | Copilot Instructions, no license | 7,386 (limit 8,000) | is a `.txt` |
 | `lab-3/lab-3-record-sheet.md` | Not loaded. Learner keeps it | not counted | no |
 | `lab-3/README.md` | Not loaded | not counted | no |
-| Brief v3 (from `kit-m3`, module 2) | Instructions | 2,691 in the contract draft (`kit-m3-expected.md`; budget 3,500) | module 2 |
-| `kit-m4/brief-v4.md` | Instructions | 2,912 (budget 3,500) | yes |
-| `kit-m4/job-card-business-case.md` | Knowledge | 1,499 | yes |
-| `kit-m4/business-case.md` | Knowledge | 2,794 for the `.txt` | yes |
+| Brief v3 (`m2/kit/kit-m3/brief-v3.md`, module 2) | Instructions | 2,690 (budget 3,500) | module 2 (yes) |
+| `kit-m4/brief-v4.md` | Instructions | 2,911 (budget 3,500) | yes |
+| `kit-m4/job-card-business-case.md` | Knowledge | 1,500 | yes |
+| `kit-m4/business-case.md` | Knowledge | 2,795 for the `.txt` | yes |
 | `kit-m4/business-case-sheet.xlsx` (run 2 Base values for A-02, A-05, A-07; recalculated) | Knowledge | sheet, not counted | n/a; CSV copy with calculated values |
 | `kit-m4/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet` (copies from `kit-m2`) | Knowledge | 1,365; 2,770 for the `.txt`; sheet | yes |
 | `kit-m4/problem-backlog`, `roadmap` (case copies) | Knowledge | sheets | n/a |
-| `kit-m4/job-card-requests.md`, `request-decision-log` | Knowledge | from `kit-m3` (module 2) | module 2 |
+| `kit-m4/job-card-requests.md`, `request-decision-log` (copies of `kit-m3`, module 2) | Knowledge | 1,495; sheet | yes; `.xlsx` and CSV |
 | `kit-m4/release-plan`, `roadmap-decision-log` (case copies, for module 4) | Knowledge (module 4) | sheets | n/a |
-| `kit-m4/job-card-roadmap.md` | Knowledge (module 4) | added by the module 4 builder | module 4 |
+| `kit-m4/job-card-roadmap.md` (copy of the module 4 draft, `m4/kit/lab-4/`) | Knowledge (module 4) | 1,932 (over the 1,500 budget; module 4 owns it) | yes |
 | `kit-m4/validated-problem-backlog`, `evidence-log`, `m4-change-request-cr-07.md`, `confidential-terms-list.md` (case copies) | Run files or brief text in module 4 | not counted | `confidential-terms-list.txt` yes |
 | `kit-m4/lab-3-case-decisions.md` | Not loaded. Handout | 2,601 | yes |
 | `kit-m4/copilot-fallback-instructions-m3-v4.txt` | Copilot Instructions, no license, to rerun job 3 | 7,640 (limit 8,000) | is a `.txt` |
 | `kit-m4/README.md` | Not loaded | not counted | no |
 
-Fallback sum check: header plus brief v3 (2,691) plus job card (1,498 without the final line break) plus business case (2,794) plus 2 separators = 7,386. With brief v4 (2,912): 7,640. If module 2's brief v3 is longer than 3,100 characters, the lab 3 fallback goes over 7,800; over 3,305 it goes over the 8,000 limit. `kit-m3-expected.md` sets that cap.
+Fallback sum check (rebuilt 2026-12-08 from module 2's brief v3): header 385 + brief v3 2,690 + separator 8 + job card 1,500 + separator 8 + business case 2,795 = 7,386 (limit 8,000). kit-m4 version: header 418 + brief v4 2,911 + 8 + 1,500 + 8 + 2,795 = 7,640. Margin to the 8,000 limit: 614 and 360 characters.
 
 Knowledge files in the agent after module 3: 11, counting the instructions (spec count). Course limit 20 on ChatGPT Plus and Copilot; course plan 16 at the end.
 
@@ -791,7 +792,7 @@ Knowledge files in the agent after module 3: 11, counting the instructions (spec
 | The agent flags S-04 for "no link" | S-04 is internal data by design. The quality check accepts its source instead of a link. Not a flag; note it as an audit finding if the agent ignores the job card |
 | The agent changes a Low or High value, or picks its own value for A-03 | Audit finding. Point to the job card line "Never change Low or High or choose a value." Rerun |
 | The agent writes "hold" or "go" in the red team note | Audit finding. It breaks the core rule and the stop rule. Add it to the record sheet |
-| The agent will not list assumptions in swing order ("the only order I may write...") | The learner's brief is still v2 or an old v3. Add the "Order" line from `kit-m3-expected.md`, or load brief v3 from `kit-m3` |
+| The agent will not list assumptions in swing order ("the only order I may write...") | Check that the job card is the current one (line "Copy the sheet's swing order. It is not a priority."). Say in the prompt: "The swing order is a sheet result. Copy it." Record it on the card test sheet (P2-3c) |
 | The agent does not make the planted error (it flags the quote on brief v3) | Good. Ask whether it flagged it or only mentioned it in the red team note. In the debrief, show the saved demo output |
 | A learner does not understand "sets" or "minimum yearly order" | Say: "Bulk pricing. The low price per unit needs a minimum order in a year, like a seat license tier." Glossary: minimum yearly order |
 | A learner's own business case has no Low and High values | Set them in the sheet for the 2 largest bets only. The others go to the flag report as "no range set" |
