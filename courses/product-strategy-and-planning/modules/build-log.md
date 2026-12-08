@@ -8,3 +8,4 @@
 | 2026-11-27 01:54 | m1 | Gate 3 doc published, status in_review |
 | 2026-12-08 04:30 | m2 to m5 | Start, in parallel with m1 Stage 4 (Dan, decision card 2026-12-08). Base: PR #17. m2 starts from m1 kit-m2. m3 to m5 start from case/expected-results.md. OI-06 (Focus recheck before m3, m4) and OI-08 (proofs P2, P3) still open: logged as Gate 3 decisions. 4 builders run |
 | 2026-12-08 09:35 | m2 to m5 | Builder drafts complete. Consistency and verifier reports done. Next: revise once |
+| 2026-12-08 10:30 | m2 | Gate 3 doc published, status in_review. Doc: https://claude.ai/artifact/4HKhFEP1zvJCaz8B7J8iD4. 15 questions (D1 to D15), 10 changes to approved files. Card test open |
