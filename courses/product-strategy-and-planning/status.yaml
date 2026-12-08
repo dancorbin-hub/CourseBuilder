@@ -10,7 +10,7 @@ gates:
   gate_2_spec:        { status: approved, approved_on: 2026-11-27, doc: "https://claude.ai/artifact/W2UADbKq77U3eiytxusc9J", pragmatic_review: pending, pragmatic_review_note: "Dan approved Gate 2 on 2026-11-27. Send syllabus and mapping to Pragmatic. Ask the title question. Dan chose (2026-11-27) to start Stage 3 before Pragmatic review: CEO wants speed, Dan owns content decisions. Course-modules skill check 1 is waived by Dan for this course. Pragmatic comments that arrive later come back as rework items for Dan's yes." }
   gate_3_modules:
     - { module: 1, status: content_approved, approved_on: 2026-12-08, started_on: 2026-11-27, doc: "https://claude.ai/artifact/RYW9xFUvG6FCABmtcc9C4j", card_test: open, note: "Dan approved content (D1 to D8 as recommended; D8 story optional for now). Card test on 4 platforms (doubles as proof P1) still open. If P1 fails on 2 or more platforms, rework lab 1 with Dan yes. Before Gate 4: someone with HBR access reads Trendslop (D5, OI-10). Log: modules/m1/gate-3-decisions.md" }
-  gate_4_final_qa:    { status: not_started, approved_on: null, doc: null }
+  gate_4_final_qa:    { module: 1, status: in_review, started_on: 2026-12-08, version: "deck v1, workbook and LD v2", doc: "https://claude.ai/artifact/V28j6WsrCVPQnhpveEU6LR", note: "QA: script checks pass; visual V1 and V2 fixed in v2; G1 to G4 for Dan. Before approval: HBR read of Trendslop (Gate 3 D5)" }
 blockers: []
 bond_story: { pick: Trendslop (E3), decided_on: 2026-11-26, condition: "No HBR figures on slides until a licensed copy is read (OI-10)" }   # OI-16
 hold: null   # lifted 2026-11-26: Pragmatic approved the Market Research syllabus ("looks great, keep moving forward")
