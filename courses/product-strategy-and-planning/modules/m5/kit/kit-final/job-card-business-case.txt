@@ -2,7 +2,7 @@
 
 When: the PM says "Run the business case job".
 
-Inputs: business case, business case sheet, and the pack (sources, quotes) or new evidence.
+Inputs: business case, its sheet, and the pack (sources, quotes) or new evidence.
 
 ## Rules I set (Larkspan values)
 
@@ -18,11 +18,11 @@ Inputs: business case, business case sheet, and the pack (sources, quotes) or ne
 5. New evidence: use only its values. Keep each old value beside it. Write "what changed".
 6. Write the flag report.
 
-Use the sheet order by swing. Never change Low or High or choose a value.
+Copy the sheet's swing order. It is not a priority. Never change Low or High or choose a value.
 
 ## Quality checks
 
-- Each assumption has evidence, a date, an owner, and Low, Base and High set by the PM.
+- Each assumption has evidence, a date, an owner and PM-set Low, Base, High.
 - Each market size number has one link (internal data: its source), a date, a unit and a scope.
 - Each share or rate names its denominator.
 - The red team note covers the largest swings.

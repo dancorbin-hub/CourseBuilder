@@ -1,14 +1,14 @@
 # Module 5: Outcomes, not output: the monthly check against the business case
 
-Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Last module. It also holds the course close (section 10). Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 5 entry, `course_close`, `course_agent`, `autonomy_ladder` rung 3 plus, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, P3), `outline/development-brief.md`, `outline/gate-2-decisions.md` (rows 1 to 17), the case files for lab 5, the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8) and the approved Market Research module 5 as the practice model (no slide or content copied). Case year 2027. Real source and vendor dates stay 2026.
+Course: Advanced AI for Product Strategy and Planning (`product-strategy-and-planning`). Stage 3 draft by the module builder, 2026-12-08. Revised once, 2026-12-08, after the consistency and verifier reports (`revision-notes.md`). Last module. It also holds the course close (section 10). Built from `spec.yaml` (Gate 2, approved 2026-11-27; module 5 entry, `course_close`, `course_agent`, `autonomy_ladder` rung 3 plus, `planted_error_fade`, `module_arc`, `data_safety_note`, `platform_minimums`, `google_sheet_option`, `stretch_scope`, P3), `outline/development-brief.md`, `outline/gate-2-decisions.md` (rows 1 to 17), the case files for lab 5, the approved module 1 (`modules/m1/`, Gate 3 decisions D1 to D8) and the approved Market Research module 5 as the practice model (no slide or content copied). Case year 2027. Real source and vendor dates stay 2026.
 
-Modules 2 to 4 are built in parallel with this one. Module 5 starts from kit-m5, the state after module 4. This draft defined that start state from the spec and the case in `kit-m5-expected.md`. Module 4 delivered kit-m5 in `modules/m4/kit/kit-m5/` on 2026-12-08. The module 5 builder checked it against the contract on 2026-12-08: it matches (`kit-m5-expected.md`, section 5). Brief v6 and both Copilot fallback texts now use the module 4 brief v5 text.
+Modules 2 to 4 are built in parallel with this one. Module 5 starts from kit-m5, the state after module 4. This draft defined that start state from the spec and the case in `kit-m5-expected.md`. Module 4 delivered kit-m5 in `modules/m4/kit/kit-m5/` on 2026-12-08. The module 5 builder checked it against the contract on 2026-12-08: it matches (`kit-m5-expected.md`, section 5). Revised 2026-12-08 after modules 2 to 4 were revised and kit-m5 was final: brief v6 and both Copilot fallback texts were rebuilt from the final brief v5, and the kit-final jobs 1 to 4 files were recopied byte for byte (`revision-notes.md`).
 
 ## 1. Summary
 
 | Item | Value |
 | --- | --- |
-| Workflow row and bottleneck | sp-wf-10. Track realized outcomes against the business case and OKRs each month, and flag measures that are off track for the PM's investment review (retitled per PS-14). Bottleneck: after approval, few teams compare results with the business case baseline. Reports rely on manual status updates, and output measures stand in for outcomes (W23, public sector guidance, "warning signs include"; W1 in words only until W2 is opened, OI-10). Gap: no product-team source, so no statistic |
+| Workflow row and bottleneck | sp-wf-10. Track realized outcomes against the business case and OKRs each month, and flag measures that are off track for the PM's investment review (retitled per PS-14). Bottleneck: after approval, results are not compared with the business case baseline. Reports rely on manual status updates, and output measures stand in for outcomes (W23, public sector guidance, "warning signs include"; W1 in words only until W2 is opened, OI-10). Gap: no product-team source, so no statistic and no frequency word. The spec text says "few teams"; no source supports it (question 12, change 6) |
 | Framework category and focus area | Business. Business Outcomes |
 | Capability Standards (as in spec) | Confirmed by Dan (Gate 2 Q2). Skill 2.3 Business Case Development. Competency 2.3E Success Definition and Measurement. Box role: Business Outcomes has no primary skill; 2.3 is secondary (workbook) |
 | Rung | 3 plus, Monthly run across jobs. The agent reads the module 3 baseline and the module 1 OKRs. The PM reads only the flag report and audits 2 measures. The run measures results. It changes no priority |
@@ -26,7 +26,7 @@ This is the state module 5 assumes. Module 4 delivers it in `modules/m4/kit/kit-
 
 | Part | State after lab 4 | Status |
 | --- | --- | --- |
-| Instructions | Brief v5 from module 4 (`modules/m4/kit/kit-m5/brief-v5.md`, 3,733 characters): brief v4 from module 3 plus the confidential terms and "My rules" 4 and 5 | Checked 2026-12-08: the core rule has "an investment change", "Rules the PM sets" is word for word, "My rules" is the last section. Modules 3 and 4 were still editing when this was checked: resync before Gate 3 |
+| Instructions | Brief v5 from module 4 (`modules/m4/kit/kit-m5/brief-v5.md`, 3,732 characters): brief v4 from module 3 plus the confidential terms and "My rules" 4 and 5 | Checked 2026-12-08: the core rule has "an investment change", "Rules the PM sets" is word for word, "My rules" is the last section. Rechecked on the final kit-m5 (revision, 2026-12-08) |
 | Knowledge, read by lab 5 | `business-case` (module 3: the outcome line and the outcome path), `strategy-okrs-kpis` (module 1: KR1.2, KR2.1, KR2.2, KR3.1) | Must stay word for word (contract section 2) |
 | Knowledge, not read by lab 5 | 4 job cards, `capacity-sheet`, `problem-backlog`, `request-decision-log`, `roadmap`, `business-case-sheet`, `release-plan`, `roadmap-decision-log` | Modules 2 to 4 set them |
 | Count | 14 knowledge files counting the instructions. Lab 5 adds 2. 16 at the end | Spec G2-PF-06 |
@@ -53,14 +53,14 @@ Debrief split against the spec arc: reveal 2 (5.10), fix the brief 1 (5.11), che
 | B3 | The demo runs October only, with the prompt "Run the outcome job for October 2027", and reads only the flag report | Spec demo: "Run October ... Read only the flag report". A one-month run cannot fire the 2-month rule, so the flag report shows only OS-4. Reading only the flag report is the rung 3 plus habit, and the reveal shows its limit |
 | B4 | The instructor does not open or comment on the OS-1 row in the demo | With the error, OS-1 shows "on track" from PX-1. Any comment gives the error away. The saved rehearsal output is the reveal backup |
 | B5 | Slide 5.3 defines outcome and output with Larkspan key results (KR2.1, KR3.1) as outcomes and generic outputs (a release shipped, a feature launched). No Probe X example, no trials example | Probe X is the lab error. Cloud trials is the check sample. Neither can be the example before the lab |
-| B6 | The record sheet audit table has neutral columns: business case or key result text, metric id used, the metric definition, value, source and date, finding | Fade level none: no audit hint. These columns are the audit method in the workflow row ("check that the metric measures the outcome in the business case"). They do not name a measure or a metric |
+| B6 | The record sheet audit table has neutral columns: measure, metric id the agent used, what I checked (file and line), what I found, value, source and date, my finding | Fade level none: no audit hint. The columns do not say which file or which field to read, and do not name a measure or a metric. Revised 2026-12-08: the columns "what the business case says" and "what the metric definition counts" were the finding method in `planted-errors.md`, so they were removed (consistency must fix 5) |
 | B7 | Card step 5 keeps the spec text: "the outcome named in the business case, and one other" | Spec card step and objective m5-o3. It says where to start, not what is wrong. See question 8 |
 | B8 | The investment review note (step 6) is written in the lab, before the reveal. Slide 5.13 asks "Did your audit change your note?" | Spec step order. A learner who audited OS-1 writes "change". A learner who did not finds out in the reveal that the note rested on an output. That is the lesson |
 | B9 | No log save card in module 5. The course close (C.4) saves the outcome sheet and kit-final, with the keep decision | The spec module 5 arc has no log save step. The outcome sheet is the only new log. Same pattern Dan approved in Market Research module 5 |
 | B10 | kit-final is released on the Learning Hub after slide 5.10, not with the workbook | Brief v6 and `lab-5-fix-rules.md` hold the lab 5 fix. Released before the lab, they are a full hint |
 | B11 | No stretch step on any card. The cards say a monthly schedule is not verified. No schedule slide | Spec stretch: "Run each month on a schedule, only where verified". cl-sc-07, cg-06, mb-06, mb-07, gm-07 and gm-08 are all "not verified". CAW-AI owns the scheduled task setup slide. See question 4 |
-| B12 | Connector lane: one optional card per platform, after the data check card, outside the 6 steps. It names a connector only where a dated vendor doc exists for that platform. ChatGPT Plus: none named | Gate 2 late items 13 and 14, spec `connector_lane`. See question 3 |
-| B13 | The Copilot no-license fallback holds brief v5, the outcome job card and a quoted excerpt of the business case outcome (6,325 characters, on the module 4 brief v5). The strategy file goes in chat | The full business case (2,795) does not fit with brief v5 and the job card under 8,000 with room for the lab 5 lines. The excerpt quotes the case word for word |
+| B12 | Connector lane: one optional card per platform, after the data check card, outside the 6 steps. It names a connector only where a dated vendor doc exists for that platform. ChatGPT Plus: none named | Gate 2 late items 13 and 14, spec `connector_lane`. Wording revised to the verifier findings F3, F4 and F8 (2026-12-08). See questions 3 and 13 |
+| B13 | The Copilot no-license fallback holds brief v5, the outcome job card and a quoted excerpt of the business case outcome (6,324 characters, on the final module 4 brief v5). The strategy file goes in chat | The full business case (2,795) does not fit with brief v5 and the job card under 8,000 with room for the lab 5 lines. The excerpt quotes the case word for word |
 | B14 | Story slot on 5.2 (spec: an executive team that celebrated a launch while the outcome measure did not move), optional, 30 seconds, skip path | The story is the module premise, not the planted error. It does not name a metric. See question 10 |
 | B15 | Course close slides are new designs. C.1 shows the learner's brief "My rules" (not a table of labs). C.2 shows five decision fields. C.3 and C.4 have new titles | House rule 9: Market Research close slides "Five audits, five rules", "Five calls the agent never made", "Take it home: kit-final" and "Your Monday plan" are not repeated. See section 10, "No repeated slide" |
 
@@ -70,23 +70,28 @@ Only what you must decide. Each has options and a recommendation.
 
 | # | Question | Options | Recommended |
 | --- | --- | --- | --- |
-| 1 | **Start state before module 4 exists.** kit-m5 as listed in `kit-m5-expected.md`. Module 4 must match it | A: accept the contract; module 4 matches it. B: wait for module 4, then rebuild module 5 | A. Module 4 delivered kit-m5 on 2026-12-08 and it matches the contract (`kit-m5-expected.md`, section 5). Lab 5 reads only the business case outcome and the OKRs from earlier modules |
+| 1 | **Start state before module 4 exists.** kit-m5 as listed in `kit-m5-expected.md`. Module 4 must match it | A: accept the contract; module 4 matches it. B: wait for module 4, then rebuild module 5 | A. Module 4 delivered kit-m5 on 2026-12-08. The final kit-m5 (after the module 2 to 4 revisions) matches the contract (`kit-m5-expected.md`, section 5). Lab 5 reads only the business case outcome and the OKRs from earlier modules |
 | 2 | **Google Sheet template for the outcome sheet.** It does not exist. Cards show "[Google Sheet link: added before the card test]" | A: you make it in your Drive, as for the capacity sheet (module 1 D2). B: Stage 4 makes it | A. Check after "Make a copy" that columns M to Q keep their formulas |
-| 3 | **Connector lane names.** Claude: Google Drive in chat (Google Workspace connectors page, opened 2026-12-08). Copilot: OneDrive or SharePoint as knowledge (mb-10, 2026-11-16). Gemini: Drive files in the skill (gm-05, 2026-11-16). ChatGPT: the "Connected apps" page names no plan, so the card names no connector for Plus | A: as drafted, each lane marked "not tested by the course team"; the verifier checks the docs. B: name no connector on any card; a generic lane only. C: test each lane before naming it | A. Same rule as the spec: a dated vendor doc per platform, no instructor troubleshooting, not needed to pass |
+| 3 | **Connector lane names.** Claude: Google Drive in chat (CL-E, dateModified 2026-12-06; org enable CL-F, 2026-12-07). Copilot: OneDrive or SharePoint as knowledge (MB-B, 2026-11-20). Gemini: Drive files in the skill (gm-05, 2026-11-16). ChatGPT: the "Connected apps" page names no plan, so the card names no connector for Plus. The verifier checked all 4 docs on 2026-12-08 (D2) | A: as drafted, each lane marked "not tested by the course team". B: name no connector on any card; a generic lane only. C: test each lane before naming it | A, with the verifier wording fixes (F3, F4, F8, done). Decide it together with question 13 |
 | 4 | **Monthly schedule stretch.** No schedule feature is verified for this course | A: no schedule step and no schedule slide at launch; recheck before beta. B: research and verify now (Copilot scheduled tasks roll out from 2026-11-30, mb-07) | A |
 | 5 | **"No change" value in step 2.** Spec step 2 names only the range and months. The third hand-off rule and check sample item 3 need a "no change" value | A: one rule line holds all three values (one action). B: keep the spec text; check sample item 3 then depends on the agent's own guess | A. Needs change 2 |
-| 6 | **Brief over the 3,500 course budget.** Brief v5 (module 4) is 3,733 and brief v6 is 4,187 characters. Limit 8,000 (mb-01). Fallback texts 6,325 and 6,801 | A: accept. B: shorten the rule texts | A. Rules 2 to 5 are the module 4 text; recount if Gate 3 of modules 2 to 4 changes them |
-| 7 | **kit-final assembly.** kit-final now holds copies of the jobs 2 to 4 files from module 4 `kit-m5` (working files, 2026-12-08): 3 job cards, business case, business case sheet, problem backlog, request decision log, roadmap, release plan, roadmap decision log | A: keep the copies; the coordinator recopies and recounts after Gate 3 of modules 2 to 4. B: remove them until those gates | A |
-| 8 | **Card step 5 points to the business case outcome** in a no-hint lab ("the outcome named in the business case, and one other") | A: keep the spec text. It teaches the habit "always audit the measure the case was approved on". B: random pick of 2 "on track" measures (needs a spec change) | A |
+| 6 | **Brief over the 3,500 course budget.** Brief v5 (module 4) is 3,732 and brief v6 is 4,186 characters. Limit 8,000 (mb-01). Fallback texts 6,324 and 6,800 | A: accept. B: shorten the rule texts | A. Rules 1 to 5 are the final module 4 text; recount if Gate 3 of modules 2 to 4 changes them |
+| 7 | **kit-final assembly.** kit-final now holds byte copies of the jobs 1 to 4 files from the final module 4 `kit-m5` (recopied 2026-12-08): 3 job cards, business case, business case sheet, problem backlog, request decision log, roadmap, release plan, roadmap decision log | A: keep the copies; the coordinator recopies and recounts after Gate 3 of modules 2 to 4. B: remove them until those gates | A |
+| 8 | **Card step 5 points to the business case outcome** in a no-hint lab ("the outcome named in the business case, and one other") | A: keep the spec text. It teaches the habit "always audit the measure the case was approved on". B: random pick of 2 "on track" measures (needs a spec change) | A. The record sheet audit columns are now neutral (B6, revised), so step 5 is the only pointer |
 | 9 | **No log save card in module 5.** The course close (C.4) saves the outcome sheet with the keep decision, and kit-final | A: accept. B: add a 1-minute log save slide and cut the Monday minute | A. Needs change 3 |
 | 10 | **Story slot (5.2).** No story is written, to avoid an invented client story | Supply one real story, or leave it optional with the skip path | Leave optional, as module 1 D8 |
 | 11 | **Case wording (instructor file).** `expected-results.md` lab 5 says "For OS-3, lower is better, so a negative gap (fewer days than target) is good". The sheet (note in A4) reverses the sign, so a negative gap is worse than target. OS-3 actuals (2.35, 2.29) are more days than target. The result "ok" does not change | A: case builder fixes the sentence (fingerprinted file). B: leave it; instructor notes explain | A. Needs change 1 |
+| 12 | **Slide 5.2 "few teams" claim (verifier M1).** The spec bottleneck says "After approval, few teams compare results with the business case baseline." No source gives a frequency. W23 names "no comparison to the business case baseline" as a warning sign only. The slide and talk track now ask the question ("who compares results ...?") and cite the warning sign. The spec still has the old words | A: change the spec bottleneck to "After approval, results are not compared with the business case baseline" (change 6). B: keep the spec words, and present "few teams" on the slide as the view of the Pragmatic instructor team. Only if the team holds that view; it needs your confirmation and a ledger note on sp-wf-10. C: find a 2026 primary source first | A. It matches what W23 supports, and the slide no longer needs a frequency |
+| 13 | **Connector naming rule for labs 3 to 5.** Module 4 (and module 3) names no connector: "no dated vendor doc in the course platform matrix". Module 5 names one per platform where a dated vendor doc exists (question 3). The spec rule is the same for all 3 labs (`connector_lane.naming`), so the cards disagree | A: one rule for labs 3 to 5: name a connector only on platforms with a verified, dated matrix row (Claude, Copilot, Gemini after change 5; ChatGPT none). The coordinator aligns modules 3 and 4. B: name no connector on any lab 3 to 5 card until the card test runs each lane; module 5 goes back to a generic lane. C: leave modules 3 and 4 generic and name connectors in module 5 only | A. The verifier checked the docs (D2), the spec rule allows it, and one rule across labs is easier to teach. If you choose B, module 5 takes the module 4 lane text |
+| 14 | **"Project coordinator" switch on the Claude rebuild path (verifier F5).** On Team and Enterprise with the beta, **+ New Project** can show a **Project coordinator** switch (CL-A, CL-D). The rebuild card is in approved `modules/m1/kit/kit-m1-template/README.md` | A: add "If you see **Project coordinator**, turn it off." to the module 1 rebuild card (change 8). B: leave it; the card test checks it first (card-test.md, Claude proof item) | A. Same item as module 4 F3. One line, and the vendor doc names the switch |
 
 Information only, no decision:
 - The standard data safety text and data check question 2 have sentences over 20 words. They stay word for word (as in module 1).
 - Half day: slide 5.13 is hidden. Its key line (the case PM's note) is in the 5.10 talk track.
+- Gemini labels from the undated skills page stay under module 1 D7, with the 2026-12-08 check date (verifier D1). The card test confirms them.
+- Spec `planted_error_fade.rule` puts the pass condition on the lab brief slide. Slide 5.8 gives a pointer to the card, as module 4 does (consistency Consider 5). Tell us if you want the full pass condition on the slide.
 - The PRD asks for a story slot to be optional. The 5.2 talk track works without it.
-- Cross-module (for the coordinator, not a module 5 change): the module 3 and module 4 builders were editing `kit-m4` and `kit-m5` (uncommitted) when module 5 was finished. Brief v6, both Copilot fallback texts and the kit-final copies use the kit-m5 working files as of 2026-12-08. After modules 3 and 4 commit, rerun the resync: rebuild brief v6 from brief v5 plus rules 6 and 7, rebuild the 2 fallback texts, recopy the jobs 2 to 4 files, recount. `job-card-roadmap.md` is 1,932 characters, over the 1,500 job card budget (module 4).
+- Cross-module (for the coordinator, not a module 5 change): brief v6, both Copilot fallback texts and the kit-final copies are built on the final kit-m5 (revision, 2026-12-08). If a Gate 3 review of modules 2 to 4 changes a kit-m5 file, rebuild brief v6 from brief v5 plus rules 6 and 7, rebuild the 2 fallback texts, recopy the jobs 1 to 4 files and recount. `job-card-roadmap.md` is 1,662 characters, over the 1,500 job card budget by 162 (module 4 item).
 - `kit/kit-m5-draft/` is removed. It was a placeholder brief v5 for module 4. Module 4 now owns kit-m5, and `kit-m5-expected.md` stays as the contract.
 - OI-09 (workshop overlap), OI-14 (names) and OI-08 (proof P3) are open. They do not block this draft. The lab 5 card test doubles as the module 5 half of proof P3 if you agree (as module 1 D1).
 
@@ -100,16 +105,19 @@ None of these are made. Each waits for your yes.
 | 2 | `spec.yaml`, module 5 `card_steps` step 2 and objective m5-o2 | "Write your off-target range and number of months into the brief" becomes "Write your off-target range, number of months and 'no change' value into the brief" | Question 5 |
 | 3 | `spec.yaml`, module 5 `arc` (debrief step) | Add: "No log save card. The course close saves the outcome sheet and kit-final" | Question 9 |
 | 4 | `spec.yaml`, module 5 `stretch` | Add: "None verified at Stage 3 (2026-12-08). No card step, no slide" | Question 4 |
-| 5 | `research/platform-matrix.yaml` | New rows (verifier to confirm): Claude Google Workspace connectors (https://support.claude.com/en/articles/10166901-use-google-workspace-connectors, "Updated this week", opened 2026-12-08: all users; Team and Enterprise need an Owner to enable in **Organization settings**, **Connectors**; in chat **+**, **Add from Google Drive**; private projects only). ChatGPT connected apps (https://help-lb.openai.com/en/articles/11487775, "updated yesterday", opened 2026-12-08: **Settings**, **Plugins**; in chat **+** or **@**; plans not named) | Connector lane cards (question 3) |
+| 5 | `research/platform-matrix.yaml` | Rows as proposed in `verifier-report.md` section 8 (checked 2026-12-08): new cl-cn-12 (Claude Google Workspace connectors, CL-E, dateModified 2026-12-06), new cl-cn-13 (Claude Organization settings, Connectors, CL-F, 2026-12-07), new cg-cn-16 (ChatGPT connected apps, CG-B, approx 2026-12-07, plans not stated), update mb-10 (SharePoint and OneDrive knowledge, **Attach cloud files**, MB-B, 2026-11-20), update gm-05 (Drive files in a skill, live updates, GM-D, 2026-11-16) | Connector lane cards (questions 3 and 13) |
+| 6 | `spec.yaml`, module 5 `bottleneck` (and `outline/syllabus.md` line 221, same words) | "After approval, few teams compare results with the business case baseline." becomes "After approval, results are not compared with the business case baseline." The rest stays | Question 12 (verifier M1). If you keep the spec words (option B), add a note to ledger row sp-wf-10 instead: "few teams" has no source |
+| 7 | `spec.yaml`, module 5 `planted_error.error` | "Probe X units shipped to resellers" becomes the case metric name: PX-1 "Probe X paid sites shipped" (units invoiced to resellers) | Consistency report, Consider 4. The module follows the approved case. Wording only, at the next spec change |
+| 8 | `modules/m1/kit/kit-m1-template/README.md` (rebuild card, Claude) | Add: "If you see **Project coordinator**, turn it off." | Question 14 (verifier F5, CL-A and CL-D). Same as module 4 F3 |
 
-### Screen names (builder, 2026-12-08; verifier to check)
+### Screen names (builder, 2026-12-08; checked by the verifier, 2026-12-08)
 
 | Platform | Labels on the module 5 cards | Source |
 | --- | --- | --- |
 | Claude | **Projects**, **+**, **Save instructions**, **Code execution and file creation** (**Create and edit files**), **Settings**, **Capabilities**. Connector lane: **+**, **Add from Google Drive**, **Organization settings**, **Connectors** | Module 1 verified rows (cl-pj-01, cl-ui-09, cl-ui-10, 2026-11-27). Connector page opened 2026-12-08 (change 5) |
 | ChatGPT | **Project settings**, **Default memory**, **Project-only memory**. Connector lane: **+** | Module 1 verified rows (cg-ui-09, cg-ui-15). Connected apps page opened 2026-12-08 (change 5) |
-| Copilot | **All agents**, **...**, **Edit**, **Configure**, **Instructions**, **Knowledge**, **Upload**, **Update**, **Create documents, charts, and code** | Module 1 verified rows (mb-01, mb-ui-12, mb-ui-13, 2026-11-27). Connector lane: plain words (mb-10, label not checked) |
-| Gemini | **Customize**, **Skills**, **/**, **Add**, **images or files**, **Upload**, **Save** | Module 1 rows (gm-ui-10, gm-ui-11; undated page accepted in module 1 D7). Connector lane: plain words (gm-05) |
+| Copilot | **All agents**, **...**, **Edit**, **Configure**, **Instructions**, **Knowledge**, **Upload**, **Update**, **Create documents, charts, and code**. Connector lane: **Attach cloud files** | Module 1 verified rows (mb-01, mb-ui-12, mb-ui-13, 2026-11-27). Connector lane: "Add knowledge sources" (MB-B, last updated 2026-11-20; mb-10 update, change 5) |
+| Gemini | **Customize**, **Skills**, **/**, **Add**, **images or files**, **Upload**, **Save** | Module 1 rows (gm-ui-10, gm-ui-11; undated page accepted in module 1 D7, verifier D1: keep). Connector lane: plain words (gm-05, 2026-11-16) |
 
 ## 2. Slides and talk track
 
@@ -130,28 +138,29 @@ In module 1 you loaded the OKRs. They name the results the company wants this ha
 Now the product is in the market. Each month, someone has to ask: did the results move?
 That is the outcome job.
 The agent gathers the numbers and compares them. You read the flags, audit two measures and decide what happens to the investment.
-TRANSITION: First, why this check gets skipped.
+TRANSITION: First, what happens when no one runs this check.
 ```
 
 ### Slide 5.2: Shipped is not success
 - Layout: Blank
 - Minutes: 3 (half day 3)
-- On-slide text: Headline: "Shipped is not success." Line 1: "After approval, few teams compare results with the business case baseline." Line 2: "Status reports show what shipped." Line 3: "Warning signs include: output measures that only show delivery, old evidence, no comparison to the baseline." Workflow strip: "Business case and OKRs, monthly exports, outcome check, then your investment review."
+- On-slide text: Headline: "Shipped is not success." Line 1: "After approval, who compares results with the business case baseline?" Line 2: "Status reports show what shipped." Line 3: "Warning signs include: output measures that only show delivery, old evidence, no comparison to the baseline." Workflow strip: "Business case and OKRs, monthly exports, outcome check, then your investment review."
 - Visual intent: Headline with "Shipped" in gray and "success" in orange. Three short lines, no figures. A left-to-right strip: business case icon, OKR icon, two monthly export icons, then a review table with one blank "PM decides" cell.
-- Sources: W23 (claim, verified, New Zealand Treasury, October 2026; public sector investment guidance). W1 (words only, OI-10: "manual status updates"). Spec: no product-team source, so no statistic
+- Sources: W23 (claim, verified, New Zealand Treasury, October 2026; public sector investment guidance). W1 (words only, OI-10: "manual status updates"; one vendor study, so "a vendor", singular). Spec: no product-team source, so no statistic and no frequency word ("few", "many")
 
 Notes:
 ```
-POINT: After a business case is approved, few teams check results against its baseline, so output measures stand in for outcomes.
+POINT: When no one compares results with the business case baseline after approval, output measures stand in for outcomes, and public investment guidance names both as warning signs.
 Talk Track:
 Think about the last business case your team got approved.
 Who checked, three months later, whether it delivered what it promised?
-In many companies, nobody does. The case gets approved, the work starts, and the reports switch to status. What shipped. What is late.
+[TAKE 1 OR 2 ANSWERS]
+If your answer is "nobody", that is the gap this module closes. The case gets approved, the work starts, and the reports switch to status. What shipped. What is late.
 Here is a source from outside product management. The New Zealand Treasury publishes review guidance for digital and equipment investments.
 It lists warning signs for the review after go-live.
 Warning signs include: output measures that only show delivery. Old or weak evidence. Reports with no action. And no comparison to the business case baseline.
-Portfolio software vendors describe the same pattern in their own surveys: leaders rely on manual status updates. We do not put their figures on slides until we read the primary report.
-We have no product-team study on this. So no statistic today. Just the warning signs, and your own experience.
+A portfolio software vendor describes the same pattern in its own survey: leaders rely on manual status updates. We do not put its figure on a slide until we read the primary report.
+We have no product-team study on how often this happens. So no statistic today. Just the warning signs, and your own experience.
 [OPTIONAL STORY SLOT, 30 SECONDS. Topic: an executive team that celebrated a launch while the outcome measure did not move. Use only a story you heard from executives, a client team or Pragmatic's work with companies. Tell it as their story, never as your own. If you have no such story, skip this slot and ask: "Who has seen a launch party for a number that never moved?" Take 1 answer.]
 Here is the workflow for this module.
 The business case and the OKRs set the targets. Each month, the metric exports arrive.
@@ -331,7 +340,7 @@ The goal of this activity is to run one monthly check and make the investment ca
 [AT MINUTE 4 (4): ANYONE WHO HAS NOT ADDED THE 2 FILES GETS HELP FIRST. BEHIND FROM MODULE 4: REBUILD FROM KIT-M5]
 [AT MINUTE 6 (6): "Send both months now, in a new chat."]
 [AT MINUTE 10 (10): "Read the flag report. Write a decision for each flag."]
-[AT MINUTE 14 (13): "Start your audit now. Open the exports and the business case. Do not trust the table; check it."]
+[AT MINUTE 14 (13): "Start your audit now. Do not trust the table; check it against the files."]
 [AT MINUTE 20 (19): "Write your investment review note now, even if your audit is not done."]
 [COMMON FAILURES AND RECOVERY: SEE SECTION 9]
 [DO NOT REVEAL THE ERROR. GIVE NO AUDIT HINT. IF A LEARNER ASKS "IS THIS IT?", ASK: "What does your audit say?"]
@@ -511,7 +520,7 @@ Write your choice on your record sheet. Metrics: aggregated only. Health care ou
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Strategy Evidence Agent" from module 4. Lost or behind? Rebuild it from kit-m5 first.
 - Saves: **Save instructions** saves the instructions. Files save when you add them. Chats save as you go.
-- Check date and vendor doc: 2026-12-08 (builder; verifier to recheck). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, dateModified 2026-11-06, cl-pj-01, cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, dateModified 2026-11-24, cl-fo-06, cl-ui-10). Connector lane: "Use Google Workspace connectors" (https://support.claude.com/en/articles/10166901-use-google-workspace-connectors, page says "Updated this week", opened 2026-12-08).
+- Check date and vendor doc: 2026-12-08 (verifier, 2026-12-08). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, dateModified 2026-12-07, cl-pj-01, cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, dateModified 2026-12-01, cl-fo-06, cl-ui-10). Connector lane: "Use Google Workspace connectors" (https://support.claude.com/en/articles/10166901-use-google-workspace-connectors, dateModified 2026-12-06) and "Use connectors to extend Claude's capabilities" (https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities, dateModified 2026-12-07).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -527,7 +536,7 @@ Notes: The business case and the strategy file are already in knowledge from mod
 
 Google Sheet option: [make a copy of the outcome sheet template: link added before the card test]. Work in your copy. Download it as `.xlsx` or CSV. Upload it in chat with the exports. A live write by the agent into your Sheet is not verified.
 
-Optional connector lane (Claude): In step 3, select **+**, then **Add from Google Drive**. Pick your two exports from an approved Drive folder. Team or Enterprise: an Owner must turn connectors on in **Organization settings**, then **Connectors**. Not tested by the course team.
+Optional connector lane (Claude): In step 3, select **+**, then **Add from Google Drive**. Search for each export by name, or paste its Drive link. Team or Enterprise: an Owner or Primary Owner must turn connectors on in **Organization settings**, then **Connectors**. Not tested by the course team.
 
 **Start here with sample data:** Lab files: `job-card-outcomes.md`, `outcome-sheet.xlsx` (from `kit/lab-5/`). Rule line (case path): "Outcome job: Off target means more than 15 percent below target, for 2 months in a row. No change means less than 1 point in 2 months." Step 3: `m5-metrics-oct.csv`, `m5-metrics-nov.csv`. Own work: two months of aggregated exports for one product or initiative. Put your measures, baselines and targets in the outcome sheet rows. Your business case or OKRs must be in the agent.
 
@@ -539,7 +548,7 @@ Optional connector lane (Claude): In step 3, select **+**, then **Add from Googl
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Strategy Evidence Agent" from module 4. Plan: ChatGPT Plus or higher. Project memory: **Default memory**, not **Project-only memory**. Lost or behind? Rebuild it from kit-m5 first.
 - Saves: As you go.
-- Check date and vendor doc: 2026-12-08 (builder; verifier to recheck). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, approx 2026-11-27, cg-01, cg-14, cg-ui-09, cg-ui-15). "Creating and editing documents, spreadsheets and presentations with ChatGPT Work" (https://help-lb.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work, approx 2026-11-22, cg-10). Connector lane: "Connected apps in ChatGPT" (https://help-lb.openai.com/en/articles/11487775, page says "updated yesterday", opened 2026-12-08).
+- Check date and vendor doc: 2026-12-08 (verifier, 2026-12-08). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, approx 2026-12-01, cg-01, cg-14, cg-ui-09, cg-ui-15). "Creating and editing documents, spreadsheets and presentations with ChatGPT Work" (https://help-lb.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work, approx 2026-11-22, checked 2026-11-22, cg-10). Connector lane: "Connected apps in ChatGPT" (https://help-lb.openai.com/en/articles/11487775, approx 2026-12-07, page says "Updated: yesterday" on 2026-12-08).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -567,7 +576,7 @@ Optional connector lane (ChatGPT): The vendor doc does not say which plans have 
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the agent "Strategy Evidence Agent" from module 4. To open it: **All agents**, then **...** next to it, then **Edit**. Lost or behind? Rebuild it from kit-m5 first.
 - Saves: **Update** after each change.
-- Check date and vendor doc: 2026-12-08 (builder; verifier to recheck). Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, last updated 2026-11-16, mb-01, mb-04). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, last updated 2026-11-16, mb-02, mb-10, mb-14, mb-ui-12). "Code interpreter" (https://learn.microsoft.com/microsoft-365-copilot/extensibility/code-interpreter, last updated 2026-11-16, mb-11, mb-13).
+- Check date and vendor doc: 2026-12-08 (verifier, 2026-12-08). Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, last updated 2026-11-16, mb-01, mb-04). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, last updated 2026-11-20, mb-02, mb-10, mb-14, mb-ui-12). "Code interpreter" (https://learn.microsoft.com/microsoft-365-copilot/extensibility/code-interpreter, last updated 2026-11-16, mb-11, mb-13).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -583,7 +592,7 @@ Notes: Use the `.txt` copies and the `.xlsx` files. Copilot does not take `.md` 
 
 Google Sheet option: [make a copy of the outcome sheet template: link added before the card test]. Work in your copy. Download it as `.xlsx` only. Upload it in chat. A live write by the agent into your Sheet is not verified.
 
-Optional connector lane (Copilot, license or billing only): On **Configure**, in **Knowledge**, add the OneDrive or SharePoint folder that holds your monthly exports. Still upload `outcome-sheet.xlsx` in chat at step 3. Not tested by the course team.
+Optional connector lane (Copilot): On **Configure**, in **Knowledge**, enter the link to the folder that holds your monthly exports. Or select **Attach cloud files**. SharePoint needs a Copilot license or billing. For OneDrive, check with IT. New files can take several minutes to show. Still upload `outcome-sheet.xlsx` in chat at step 3. Not tested by the course team.
 
 **No Copilot license or billing?** Your agent cannot read Knowledge files. Do this instead:
 1. Paste all of `copilot-fallback-instructions-m5.txt` into **Instructions**. Add no Knowledge files.
@@ -602,7 +611,7 @@ The fallback agent runs the outcome job only. The business case outcome is in it
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the skill "strategy-evidence-agent" from module 4. Find it in **Customize**, then **Skills**. This is a Gemini skill. Gems are now skills. Lost or behind? Rebuild it from kit-m5 first.
 - Saves: **Save** after each change.
-- Check date and vendor doc: 2026-12-08 (builder; verifier to recheck). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-01, gm-ui-10, gm-14). Google Workspace Updates, "An easier way to customize how Gemini works for you" (https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html, 2026-10-21, gm-ui-11). Connector lane: Google Workspace Updates, skill files from Google Drive (https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html, 2026-11-16, gm-05).
+- Check date and vendor doc: 2026-12-08 (verifier, 2026-12-08). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-01, gm-ui-10, gm-14). Google Workspace Updates, "An easier way to customize how Gemini works for you" (https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html, 2026-10-21, gm-ui-11). Connector lane: Google Workspace Updates, skill files from Google Drive (https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html, 2026-11-16, gm-05).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
 | Step | Do this |
@@ -618,7 +627,7 @@ Notes: Type **/** in the chat and pick your skill from the list. No **Customize*
 
 Google Sheet option: [make a copy of the outcome sheet template: link added before the card test]. This is your main sheet on Gemini.
 
-Optional connector lane (Gemini): Add the export from Google Drive to your skill files instead of an upload. Drive files update live, so next month's run reads the new export. Not tested by the course team.
+Optional connector lane (Gemini): Add the export from Google Drive to your skill files instead of an upload. Drive files update live. Put next month's numbers in the same Drive file, and the skill reads them. If you share the skill, share the Drive files too. Not tested by the course team.
 
 **Start here with sample data:** Same files as the Claude card.
 
@@ -659,25 +668,25 @@ Character counts measured with Python `len` on 2026-12-08 (characters, line brea
 | --- | --- | --- | --- |
 | `kit/lab-5/job-card-outcomes.md` | Knowledge | 1,495 (budget 1,500) | yes |
 | `kit/lab-5/outcome-sheet.xlsx` (copy of the case file, B3 blank) | Knowledge (Copilot: also in chat each run) | sheet, not counted | n/a; `outcome-sheet.csv` copy for Claude, ChatGPT, Gemini |
-| `kit/lab-5/copilot-fallback-instructions-m5.txt` | Copilot Instructions, no license | 6,325 (limit 8,000). About 6,694 with the 2 lab 5 lines (369 characters in brief v6) | is a `.txt` |
+| `kit/lab-5/copilot-fallback-instructions-m5.txt` | Copilot Instructions, no license | 6,324 (limit 8,000). About 6,693 with the 2 lab 5 lines (369 characters in brief v6) | is a `.txt` |
 | `kit/lab-5/lab-5-record-sheet.md` | Not loaded. Learner keeps it | not counted | no |
 | `kit/lab-5/README.md` | Not loaded | not counted | no |
-| `modules/m4/kit/kit-m5/brief-v5.md` (module 4; the start state, and inside the lab 5 fallback) | Instructions | 3,733 (budget 3,500; question 6) | yes |
-| `kit/kit-final/brief-v6.md` | Instructions | 4,187 (budget 3,500; question 6) | yes |
+| `modules/m4/kit/kit-m5/brief-v5.md` (module 4; the start state, and inside the lab 5 fallback) | Instructions | 3,732 (budget 3,500; question 6) | yes |
+| `kit/kit-final/brief-v6.md` | Instructions | 4,186 (budget 3,500; question 6) | yes |
 | `kit/kit-final/job-card-outcomes.md` | Knowledge | 1,495 | yes |
-| `kit/kit-final/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet` (copies of `modules/m1/kit/kit-m2/`) | Knowledge | 1,365; 2,770 (`.txt`); sheet | yes |
+| `kit/kit-final/job-card-portfolio-pack.md`, `strategy-okrs-kpis.md`, `capacity-sheet` (copies of kit-m5, same bytes as `modules/m1/kit/kit-m2/`) | Knowledge | 1,365; 2,770 (`.txt`); sheet | yes |
 | `kit/kit-final/outcome-sheet.xlsx` (+ `.csv`) | Knowledge | sheet | n/a |
-| `kit/kit-final/job-card-requests.md`, `job-card-business-case.md`, `job-card-roadmap.md` (copies of kit-m5, question 7) | Knowledge | 1,495; 1,499; 1,932 (over the 1,500 budget, module 4) | yes |
+| `kit/kit-final/job-card-requests.md`, `job-card-business-case.md`, `job-card-roadmap.md` (copies of kit-m5, question 7) | Knowledge | 1,499; 1,500; 1,662 (over the 1,500 budget by 162, module 4) | yes |
 | `kit/kit-final/business-case.md` (copy of kit-m5, same as the case file) | Knowledge | 2,795 (`.txt`) | yes |
 | `kit/kit-final/` sheets: `problem-backlog`, `request-decision-log`, `roadmap`, `business-case-sheet`, `release-plan`, `roadmap-decision-log` (`.xlsx` + `.csv`, copies, question 7) | Knowledge | sheets | n/a |
-| `kit/kit-final/copilot-fallback-instructions-m5-v6.txt` | Copilot Instructions, no license | 6,801 (limit 8,000) | is a `.txt` |
+| `kit/kit-final/copilot-fallback-instructions-m5-v6.txt` | Copilot Instructions, no license | 6,800 (limit 8,000) | is a `.txt` |
 | `kit/kit-final/lab-5-fix-rules.md` | Not loaded. Handout, released after 5.10 | not counted | yes |
 | `kit/kit-final/monday-plan.md` | Not loaded. Course close | not counted | no |
 | `kit/kit-final/production-readiness-checklist.md` | Not loaded. Take-home (spec `data_safety_note`) | not counted | no |
 | `kit/kit-final/README.md` (manifest and own-work steps) | Not loaded | not counted | no |
 | `kit-m5-expected.md` (module folder) | Contract for the module 4 builder | n/a | n/a |
 
-Fallback sum check (`copilot-fallback-instructions-m5.txt`, rebuilt 2026-12-08 on the module 4 brief v5): header 455 + brief v5 3,732 + job card 1,494 + business case excerpt 627 + separators 17 = 6,325 (each part without its last line break). The excerpt quotes `business-case.txt` word for word: outcome line and outcome path; the source line restates the title, version, owner and decision line. Checked against `kit-m5/business-case.txt` and module 3 `kit-m4/business-case.txt` (both the same as the case file). Kit-final version: header 477 + brief v6 4,186 + 1,494 + 627 + 17 = 6,801.
+Fallback sum check (`copilot-fallback-instructions-m5.txt`, rebuilt 2026-12-08 on the final module 4 brief v5): header 455 + brief v5 3,731 + job card 1,494 + business case excerpt 627 + separators 17 = 6,324 (each part without its last line break). The excerpt quotes `business-case.txt` word for word: outcome line and outcome path; the source line restates the title, version, owner and decision line. Checked against `kit-m5/business-case.txt` and module 3 `kit-m4/business-case.txt` (both the same as the case file). Kit-final version: header 477 + brief v6 4,185 + 1,494 + 627 + 17 = 6,800. All kit-final jobs 1 to 4 files are byte copies of kit-m5 (checked with `cmp`, 2026-12-08).
 
 Catch-up kit for the next module: none. Module 5 is the last module. kit-final is the take-home (spec `catch_up_kits`). Its README lists every file and the own-work steps.
 
@@ -852,7 +861,7 @@ Thank you. You came in to learn a tool. You leave as the manager of an agent tha
 | Timing | Full day 10 minutes (C.3 2, C.4 8). Half day 6 minutes (C.3 1, C.4 5) |
 | Setup (Zoom) | Main room. Learners work alone. Chat for the 2 answers. No breakout rooms |
 | Setup (in person) | Learners work alone at their tables. Instructor walks the room |
-| Steps per platform | None. Same on all 4 platforms. Saving the brief: copy the instructions text (Claude **Save instructions** field, ChatGPT **Project settings**, Copilot **Instructions**, Gemini skill instructions) into `my-brief.txt` |
+| Steps per platform | None. Same on all 4 platforms. Saving the brief: copy the instructions text (Claude project instructions, ChatGPT **Project settings**, Copilot **Instructions**, Gemini skill instructions) into `my-brief.txt` |
 | Materials | `kit/kit-final/` (README with the rebuild steps, brief v6, 5 job cards, case files, `monday-plan.md`, `production-readiness-checklist.md`). The learner's 5 record sheets. The learner's outcome sheet |
 | Success criteria | `monday-plan.md` has a job, a first run date, an audit date and sample, and a cadence. kit-final and `my-brief.txt` are saved. The outcome sheet is saved with a keep, change or stop decision and a reason |
 | Debrief questions | Which job first, and when is your audit? (2 answers) |

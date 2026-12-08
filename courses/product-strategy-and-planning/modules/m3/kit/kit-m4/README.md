@@ -14,7 +14,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | `job-card-portfolio-pack.md` | Job 1: the portfolio pack job (no change) | Knowledge | 1,365 |
 | `strategy-okrs-kpis.md` | Larkspan 2028 strategy, OKRs and KPIs (no change) | Knowledge | 2,770 for the `.txt` |
 | `capacity-sheet.xlsx` (+ `.csv`) | The capacity sheet after the module 1 Q4 run (no change) | Knowledge | not counted (sheet) |
-| `job-card-requests.md` | Job 2: the request job | Knowledge | 1,495 (copy of `kit-m3`, module 2) |
+| `job-card-requests.md` | Job 2: the request job | Knowledge | 1,499 (copy of `kit-m3`, module 2) |
 | `problem-backlog.xlsx` (+ `.csv`) | Copy of the case file (no change in modules 2 and 3) | Knowledge | not counted (sheet) |
 | `request-decision-log.xlsx` (+ `.csv`) | The log with the lab 2 decisions on request batch 1, including the yes on REQ-112 (DL-2027-16). No change in lab 3 | Knowledge | not counted (sheet). Copy of `kit-m3`, module 2 |
 | `roadmap.xlsx` (+ `.csv`) | Copy of the case file (no change) | Knowledge | not counted (sheet) |

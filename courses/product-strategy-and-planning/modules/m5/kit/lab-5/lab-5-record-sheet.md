@@ -35,9 +35,9 @@ On the case path, the Larkspan PM chose 15 percent, 2 months, and less than 1 po
 
 ## 4. Audit of 2 "on track" measures (step 5)
 
-Do not trust the outcome table. Check it against the files. First, the outcome named in the business case. Then one other measure.
+Do not trust the outcome table. Check it against the files. Audit the outcome named in the business case, and one other measure.
 
-| Measure | What the business case or key result says it is | Metric id the agent used | What that metric's definition counts (from the export) | Value, source and date | Finding |
+| Measure | Metric id the agent used | What I checked (file and line) | What I found | Value, source and date | My finding |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 | | | | | | |

@@ -12,7 +12,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | --- | --- | --- | --- | --- | --- |
 | 1 | `brief-v5.md` | Core brief v4 from module 3, plus the confidential terms list and "My rules" 4 and 5 (rule 4: release plan rule; rule 5: own-evidence rule) | Instructions | 3,732 | yes |
 | 2 | `job-card-portfolio-pack.md` | Job 1 (no change since module 1) | Knowledge | 1,365 | yes |
-| 3 | `job-card-requests.md` | Job 2: the request job (no change since module 2) | Knowledge | 1,495 | yes |
+| 3 | `job-card-requests.md` | Job 2: the request job (no change since module 2) | Knowledge | 1,499 | yes |
 | 4 | `job-card-business-case.md` | Job 3: the business case job (no change since module 3) | Knowledge | 1,500 | yes |
 | 5 | `job-card-roadmap.md` | Job 4: roadmap refresh and change | Knowledge | 1,662 | yes |
 | 6 | `strategy-okrs-kpis.md` | Larkspan 2028 strategy, OKRs and KPIs (no change) | Knowledge | 2,770 for the `.txt` | yes |
@@ -24,7 +24,7 @@ Fictional data for training: the Larkspan files are invented. See `case/README.m
 | 12 | `business-case-sheet.xlsx` (+ `.csv`) | Business case sheet after lab 3 (run 2 Base values) | Knowledge | sheet | yes |
 | 13 | `release-plan.xlsx` (+ `.csv`) | Release plan (no change. The agent never edits it) | Knowledge | sheet | yes |
 | 14 | `roadmap-decision-log.xlsx` (+ `.csv`) | Roadmap decision log with the decided change RL-2027-07 (CR-07, defer) | Knowledge | sheet | yes |
-| 15 | `job-card-outcomes.md` | Job 5 | Knowledge (module 5) | 1,495 | no: lab 5 step 1 adds it from `lab-5` |
+| 15 | `job-card-outcomes.md` | Job 5 | Knowledge (module 5) | 1,499 | no: lab 5 step 1 adds it from `lab-5` |
 | 16 | `outcome-sheet.xlsx` (+ `.csv`) | Outcome sheet | Knowledge (module 5) | sheet | no: lab 5 step 1 adds it from `lab-5` |
 | | `lab-4-roadmap-decisions.md` | The lab 4 flag reports and the Larkspan PM's call on CR-07 | Keep on your computer | 2,508 | yes |
 | | `copilot-fallback-instructions-m4-v5.txt` | Brief v5, the roadmap job card and the release plan in one text, to rerun job 4 | Copilot Instructions, no-license learners only | 6,579 (limit 8,000) | yes |

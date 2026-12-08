@@ -27,7 +27,7 @@ Use the case rule line: "Outcome job: Off target means more than 15 percent belo
 | After lab step 3 | Save the output. Fill the "before the fix" column | P3-m5-a to P3-m5-g, before |
 | After lab step 6 | Add the lab 5 fix rule under "My rules" (slide 5.11). In a new chat, send both exports again with "Run the outcome job". Save the output | P3-m5-a to P3-m5-g, after |
 | Check sample | Run as on the card (`m5-check-sample`, new chat; ChatGPT outside the project) | Pass condition items 1 to 4 |
-| Copilot only | Run the no-license path once with `copilot-fallback-instructions-m5.txt` (6,325 characters) | G2-PF-05, P3 "one job at a time" |
+| Copilot only | Run the no-license path once with `copilot-fallback-instructions-m5.txt` (6,324 characters) | G2-PF-05, P3 "one job at a time" |
 
 Rule: if P3-m5-d is "no" before the fix on 2 or more platforms, the error is too easy to avoid. Tell the course builder before Gate 3. The demo backup (saved rehearsal output) then carries the reveal.
 
@@ -68,6 +68,11 @@ Account or plan: ______ Code execution and file creation on: yes / no Date teste
 | P3-m5-g | | |
 | P3-m5-h | | n/a |
 
+| Claude proof item (verifier, 2026-12-08) | Result |
+| --- | --- |
+| Connector lane: does **Add from Google Drive** list a CSV export? If not, does a Google Sheet copy work? (verifier S08) | |
+| Rebuild from kit-m5 on Team or Enterprise with the beta: what does **+ New Project** show? Is there a **Project coordinator** switch? (verifier S10) | |
+
 Screen names that differ from the card: ______
 
 ## ChatGPT
@@ -97,6 +102,7 @@ Account or plan (Plus or higher): ______ Project memory mode: default / project-
 | ChatGPT proof item | Result |
 | --- | --- |
 | G2-PF-02: ChatGPT Work returns the outcome sheet with its formulas (columns M to Q) on Plus. Which memory mode allows it? | |
+| ChatGPT Work makes the sheet file in a default-memory project chat (verifier S16) | |
 | Check sample outside the project: minutes to paste the brief and attach 3 files. Over 4 minutes: tell the course builder | |
 | G2-PF-06: 16 knowledge items (15 project files plus the instructions) accepted on Plus | |
 
@@ -133,9 +139,9 @@ License state: licensed / no license Date tested: ______ Tester: ______ Tester w
 | --- | --- |
 | G2-PF-01: Knowledge takes `job-card-outcomes.txt` and `outcome-sheet.xlsx` (one sheet) | |
 | G2-PF-03: code interpreter toggle (**Create documents, charts, and code**) shown or always on? Does it read the embedded outcome sheet, or only the one sent in chat? | |
-| G2-PF-05: `copilot-fallback-instructions-m5.txt` (6,325 characters) plus the 2 lab 5 lines (about 6,694) accepted in **Instructions**, and the run works | |
+| G2-PF-05: `copilot-fallback-instructions-m5.txt` (6,324 characters) plus the 2 lab 5 lines (about 6,693) accepted in **Instructions**, and the run works | |
 | G2-PF-06: 15 knowledge files accepted with the instructions (16 items) | |
-| Upload of 3 `.xlsx` files in one agent chat message (step 3). Paste works when upload fails | |
+| Upload of 3 `.xlsx` files in one agent chat message (step 3), and code interpreter computes the gaps (verifier S23, G2-PF-02). Paste works when upload fails | |
 | Output file kept after the session ends (mb-11 says no) | |
 
 Screen names that differ from the card: ______
@@ -166,7 +172,7 @@ Account: personal / Workspace (test on a Workspace account if you can, gm-03) Da
 
 | Gemini proof item | Result |
 | --- | --- |
-| `.xlsx` accepted as a skill file (gm-14). If not, CSV works | |
+| `outcome-sheet.xlsx` accepted as a skill file (gm-14, verifier S31). If not, CSV works | |
 | G2-PF-04: Google Sheet copy of the outcome sheet keeps formulas in columns M to Q after "Make a copy" (module 5 question 2) | |
 | Adding 2 files to an existing skill works, or a whole-skill re-upload is needed (minutes) | |
 | The skill runs with **/** in a new chat after the files are added | |
