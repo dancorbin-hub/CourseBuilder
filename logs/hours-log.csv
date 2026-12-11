@@ -17,3 +17,4 @@ date,course,phase_or_stage,module,activity,hours,source,notes
 2026-12-08,market-research,stage-3,3,gate-review,,manual,"Module 3 Gate 3 approval applied: 7 file changes, decisions record, status and fingerprints. Dan adds review hours."
 2026-12-08,market-research,stage-4,3,final-qa,,manual,"Module 3 deck plan, renders, workbook, LD spec, QA, fix round (V14 workbook renderer), Gate 4 doc (04:01 to 04:25 UTC). Dan adds review hours."
 2026-12-08,market-research,stage-3,5,gate-review,,manual,"Module 5 Gate 3 approval applied: kit-m5 check, 7 file changes, decisions record, status and fingerprints. Dan adds review hours."
+2026-12-11,market-research,stage-4,2;3,final-qa,,manual,"Learner-voice fix (m3 Gate 4 G2) in modules 2 and 3: section 5 intro, workbooks m2 v3 and m3 v2, fingerprints. Dan adds review hours."

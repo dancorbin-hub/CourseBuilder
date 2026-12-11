@@ -12,3 +12,14 @@ Dan answered in doc comments on 2026-12-11.
 Gate 4 approved: Dan in the thread on 2026-12-11, "Module 3 Gate 4 is approved". Card test (Gate 3) still open.
 
 Files under review: `MR_m3_DRAFT_v1.pptx`, `MR_m3_half_DRAFT_v1.pptx`, `MR_m3_Workbook_DRAFT_v1`, `MR_m3_CatchUp_kit-m4_DRAFT_v1`, `MR_m3_LD_lab3_DRAFT_v1`. QA report: `build/MR_m3_QA_report.md` (project folder `course-builder/market-research/build/m3/`).
+
+## G2 follow-up: learner-voice fix (2026-12-11)
+
+Dan asked to start the fix on 2026-12-11. The fix goes in one PR for modules 2 and 3. Merging the PR is Dan's yes.
+
+| Item | Before | After |
+| --- | --- | --- |
+| `module.md` section 5 intro | "Saving is in each card header, not a step. ... Learners use the files in `kit/lab-3/` ... Copilot learners use the `.txt` copies. No fast-start card in module 3 (module 1 only)." | "The "Saves" line at the top of each card tells you how your work saves. ... Use the files in `kit/lab-3/` ... On Copilot, use the `.txt` copies. Module 3 has no fast-start card." |
+| Workbook | `MR_m3_Workbook_DRAFT_v1` | `MR_m3_Workbook_DRAFT_v2`. Text diff against v1: only this paragraph (workbook p2) |
+| Not re-rendered | Decks, catch-up kit, LD spec lab 3 | The decks do not use this paragraph. The LD spec prints it for designers, so v1 stays |
+| Fingerprint | `modules/m3/module.md` | Recomputed in `status.yaml` |
