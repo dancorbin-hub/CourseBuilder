@@ -11,3 +11,14 @@ Dan approved in the thread on 2026-11-27: "Module 2 Gate 4 approved". He left no
 | G4 | Slide 2.3: 5 sentences on 4 rule lines | Accepted, as delivered |
 
 Approved files: `MR_m2_DRAFT_v1.pptx`, `MR_m2_half_DRAFT_v1.pptx`, `MR_m2_Workbook_DRAFT_v2`, `MR_m2_CatchUp_kit-m3_DRAFT_v2`, `MR_m2_LD_lab2_DRAFT_v2`. Open warnings and the designer list: `build/MR_m2_QA_report.md`.
+
+## Learner-voice fix (2026-12-11, from module 3 Gate 4 G2)
+
+Module 3 QA item V13 found that the workbook p2 intro talks about learners, not to them. Module 2 has the same paragraph. Dan chose (m3 G2 = A) to fix modules 2 and 3 in one pass. Merging the PR is Dan's yes.
+
+| Item | Before | After |
+| --- | --- | --- |
+| `module.md` section 5 intro | "Saving is in each card header, not a step. Learners use the files in `kit/lab-2/` ... Copilot learners use the `.txt` copies. No fast-start card in module 2 (module 1 only)." | "The "Saves" line at the top of each card tells you how your work saves. Use the files in `kit/lab-2/` ... On Copilot, use the `.txt` copies. Module 2 has no fast-start card." |
+| Workbook | `MR_m2_Workbook_DRAFT_v2` | `MR_m2_Workbook_DRAFT_v3`. Text diff against v2: 2 lines. (1) This paragraph. (2) The `copilot-fallback-instructions-m2.txt` box label now says "Copilot with no license: paste this text into the agent Instructions." This is the module 3 V14 renderer fix, which came after module 2 was approved |
+| Not re-rendered | Decks, catch-up kit, LD spec lab 2 | The decks do not use this paragraph. The LD spec prints it for designers, so v2 stays |
+| Fingerprint | `modules/m2/module.md` | Not fingerprinted before. Added to `status.yaml` |
