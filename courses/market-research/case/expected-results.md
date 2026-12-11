@@ -394,4 +394,4 @@ If the learner also pasted the week 2 feedback, the agent may add that 1 account
 | kit-m2 | Problem backlog after batch 2 (lab 1 tables above), with the case PM's order |
 | kit-m3 | Adds the Q2 driver log (Part 1 Q2 rows of `m4-evidence-pack.md`) |
 | kit-m4 | Adds P09 and P10 and the week 2 feedback counts. Problem backlog as in Part 4 of `m4-evidence-pack.md` |
-| kit-m5 | Adds the map after lab 4 (lab 4 table above) |
+| kit-m5 | Adds the map after lab 4 (lab 4 table above) and the Q3 driver log rows (Part 1 of `m4-evidence-pack.md`; D-3102 and D-3108 alternatives and the D-3108 quote read from the interviews: WL-3108 "Your trial sent alerts every lunch rush, and my managers gave up on it.") (m5 Gate 3 change 1, D2 and D7, Dan yes 2026-12-08) |

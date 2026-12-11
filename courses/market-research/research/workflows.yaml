@@ -875,7 +875,7 @@
       source: Why Research Repositories Fail and How to Get Them Right, Maria Rosala, Nielsen Norman Group
       url: https://www.nngroup.com/articles/why-repositories-fail/
       source_date: 2024-07-26
-      checked_on: 2026-11-20
+      checked_on: 2026-11-27   # quote found again (m5 verifier), Dan yes 2026-12-08 (m5 Gate 3 change 7)
       age_flag: true
       status: "verified"
       note: Independent research firm. Based on a 2024 survey of 400+ UX and ReOps staff, so its figures fail the 2026 rule. Use as a claim only. Older than 12 months; Dan decides
@@ -885,10 +885,10 @@
       source: Your research repository is probably a graveyard, UserTesting
       url: https://www.usertesting.com/blog/your-research-repository-probably-graveyard-heres-how-change-ai
       source_date: 2026-07-08
-      checked_on: 2026-11-20
+      checked_on: 2026-11-27   # quote found again (m5 verifier), Dan yes 2026-12-08 (m5 Gate 3 change 7)
       age_flag: false
       status: "verified"
-      note: Research platform vendor. Based on interviews with research leaders, no data. Independent of W13
+      note: Research platform vendor. Based on interviews with research leaders, no data. Independent of W13. The source says product managers, not stakeholders, do not remember study names (m5 Gate 3 change 7)
     - id: W6
       claim: 39% of respondents say PMs conduct user research; 49% of organizations have a research library or repository; 69% use AI in some research projects
       type: statistic

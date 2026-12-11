@@ -67,6 +67,8 @@ Debrief minutes follow the spec arc: reveal 2, brief fix 2 (half day 1), Run Q4 
 
 Open decisions for the Gate 3 doc, most important first. One line each, with a recommendation. Revised once on 2026-11-27 (`revision-notes.md` maps the old numbers). The audit pick is no longer a decision: step 5 uses a random pick (B4).
 
+Dan agreed with all D1 to D17 at the recommended answers on 2026-12-08 (D8 already closed; D15: skip path, no story supplied; D16: accept; D17: keep module 3 D2 option A). Record: `gate-3-decisions.md`.
+
 | # | Decision | Recommended |
 | --- | --- | --- |
 | D1 | Start state before module 4 exists: kit-m5 as listed in `kit/kit-m5-expected.md`. Module 4 must match it. B: wait for module 4 | A |
@@ -89,7 +91,7 @@ Open decisions for the Gate 3 doc, most important first. One line each, with a r
 
 ### Changes needing Dan's yes
 
-None of these are made. Each waits for your yes.
+All 7 approved by Dan 2026-12-08 ("I agree with ... the seven changes to approved files") and applied. Record: `gate-3-decisions.md`.
 
 | # | File (fingerprinted or approved) | Change | Why |
 | --- | --- | --- | --- |
