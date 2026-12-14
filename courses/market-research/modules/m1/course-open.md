@@ -265,7 +265,7 @@ Saves: as you go.
 
 | Step | Do this |
 | --- | --- |
-| 1 | Select **New project** in the sidebar. Name it "Market Evidence Agent". |
+| 1 | In the sidebar, select **+** next to **Projects**. Name it "Market Evidence Agent", then select **Create project**. |
 | 2 | Paste the starter instruction in **•••**, then **Project settings**. |
 | 3 | Add `code-book.md` to the project's files. |
 | 4 | In a new chat in the project, ask the question. |

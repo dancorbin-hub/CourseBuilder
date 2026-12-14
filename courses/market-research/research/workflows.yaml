@@ -941,7 +941,7 @@
         - An alternative that is not in the map
         - A deal where the CRM competitor field and the buyer's answer differ
         - A segment where "do nothing" or a workaround is the top alternative
-      audit: 3 random map entries per batch, traced back to their source interviews and deal records
+      audit: 3 map entries per batch, every growing or fading entry first, then at random, traced back to their source interviews and deal records (Gate 3 m4 D3, change 5, Dan yes 2026-12-14)
     pm_decides:
       - The alternative types and the minimum deals per entry
       - Which alternatives the team must beat, by segment
@@ -985,8 +985,9 @@
       source: Competitive Intelligence in 2026, Why Most Teams Still Get It Wrong, YurijL, DEV Community
       url: https://dev.to/yl_seeto/competitive-intelligence-in-2026-why-most-teams-still-get-it-wrong-eb8
       source_date: 2026-02-10 (page shows "Posted on Feb 10"; year inferred from 2026 references; metadata 2026-11-11)
-      checked_on: 2026-11-20
+      checked_on: 2026-11-27
       age_flag: false
+      verifier_note_2026_11_27: "Page says 'Originally published at seeto.ai'. No sentence says the author makes Seeto. Only source for 'hand-built' (m4 verifier, Dan yes 2026-12-14)"
       status: "verified, weak"
       verifier_note: "Opened 2026-11-20. 'dozens of tabs', 'internal documents that age quickly' and 'positioning shifts now happen quarterly instead of yearly' confirmed. Byline 'Feb 10', no year; author joined 2026-01-30, so 2026 is sound. Author promotes Seeto. No figure has a source link. Claim only"
       note: >-

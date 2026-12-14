@@ -44,8 +44,8 @@ features:
     limits: No file size or count limit on the page. On paid plans, RAG mode turns on when knowledge nears the context window limit. Chats in a project do not share context, except through project knowledge
     use_in_core_lab: "yes"
     url: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
-    source_date: approx 2026-11-05 (page says "updated over 2 weeks ago")
-    checked_on: 2026-11-20
+    source_date: 2026-11-06 (dateModified)
+    checked_on: 2026-11-27
     status: "verified"
     verifier_note: "Opened 2026-11-20 (curl). All users; Free max 5 projects; RAG on paid plans. Relative date only"
   - id: cl-pj-02
@@ -100,11 +100,11 @@ features:
     platform: claude
     feature: Create and edit files (.xlsx, .pptx, .docx, .pdf, .csv, .md, .html, PNG charts)
     plans: Free, Pro, Max, Ultra, Team, Enterprise. Web, desktop and mobile
-    limits: 30 MB per file for upload and download. Code execution and file creation must be on (user setting, or org owner on Team and Enterprise)
+    limits: "30 MB per file for upload and download. Code execution and file creation must be on (user setting, or org owner on Team and Enterprise). Download directly from the conversation. Plain text files .csv, .md and .html (m4 verifier, Dan yes 2026-12-14)"
     use_in_core_lab: "yes"
     url: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
-    source_date: approx 2026-11-05 (page says "updated over 2 weeks ago")
-    checked_on: 2026-11-20
+    source_date: 2026-11-24 (dateModified)
+    checked_on: 2026-11-27
     status: "verified"
     verifier_note: "Opened 2026-11-20. All plans, 30 MB per file, formats confirmed; owners can disable on Team and Enterprise. Relative date only"
     note: Files in a project are available to the code environment. An org owner can turn code execution off. Check this with company learners before class
@@ -131,11 +131,11 @@ features:
     platform: chatgpt
     feature: Projects with project instructions and project files
     plans: Signed-in users, subject to plan and workspace settings
-    limits: Files per project are 5 (Free), 25 (Go, Plus), 40 (Edu, Pro, Business, Enterprise). Up to 10 files per upload. Project instructions override global custom instructions in that project
+    limits: "Files per project are 5 (Free), 25 (Go, Plus), 40 (Edu, Pro, Business, Enterprise). Up to 10 files per upload. Project instructions override global custom instructions in that project. Users can create an unlimited amount of projects. Conflict with cg-03 resolved (m4 verifier, Dan yes 2026-12-14)"
     use_in_core_lab: "yes"
     url: https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt
-    source_date: approx 2026-11-17 (page says "updated 3 days ago")
-    checked_on: 2026-11-20
+    source_date: "approx 2026-11-26 (page 'Updated: 19 hours ago' on 2026-11-27)"
+    checked_on: 2026-11-27
     status: "verified"
     verifier_note: "Opened on help-lb.openai.com 2026-11-20. Files 5 / 25 / 40 and 10 per upload confirmed. help-lb is an openai.com subdomain, so OpenAI controls it. Cite help.openai.com in learner materials"
     note: Recheck of E9. The main URL (help.openai.com/en/...) failed again on 2026-11-20, and the sr-rs language URL failed too. The help-lb.openai.com host loaded the same article. The Verifier must confirm that help-lb is an official OpenAI host. Conflict with cg-03, which says Plus has 20 files per project. Use the lower number (20 on Plus) in step cards until resolved
@@ -155,16 +155,16 @@ features:
     note: Catch-up template. No documented way to copy the project instructions and files into the learner's own project. "Copy" on leave copies chats only, as the page describes it. Use a catch-up kit (text brief + files) instead
   - id: cg-03
     platform: chatgpt
-    feature: File upload limits
+    feature: "File upload limits and screen names ('Uploading files and audio to ChatGPT'): + in the message box, then Add photos & files (m4 verifier, Dan yes 2026-12-14)"
     plans: All plans
-    limits: 512 MB per file. 2M tokens per text or document file. About 50 MB per spreadsheet or CSV. 20 MB per image. 25 GB per user, 100 GB per organization. 80 files every 3 hours. Projects 20 files (Plus) or 40 (Pro, Team, Education, Business)
+    limits: "512 MB per file. 2M tokens per text or document file. About 50 MB per spreadsheet or CSV. 20 MB per image. Documents on Free and paid plans. Free 3 uploads per day. Projects: Free 5, Go and Plus 25, Edu, Pro, Business, Enterprise 40"
     use_in_core_lab: "yes"
-    url: https://help-lb.openai.com/en/articles/8555545-file-uploads-faq
-    source_date: approx 2026-11-15 (page says "updated 5 days ago")
-    checked_on: 2026-11-20
+    url: https://help-lb.openai.com/en/articles/8555545-uploading-files-and-audio-and-video-in-chatgpt
+    source_date: "approx 2026-11-26"
+    checked_on: 2026-11-27
     status: "verified"
     verifier_note: "Opened on help-lb.openai.com 2026-11-20. Limits confirmed. Conflict with cg-01 is real (Plus 20 here, 25 there). Also: Free users get 3 uploads per day. No file-output content"
-    note: Project file counts conflict with cg-01 (Plus 20 here, 25 there; Go and Free not listed here)
+    note: "Plus 20 conflict with cg-01 removed: the page now says Go and Plus 25 (m4 verifier, Dan yes 2026-12-14)"
   - id: cg-04
     platform: chatgpt
     feature: Skills (create with chat, create in editor, or upload; use with @-mention or automatic)
@@ -217,8 +217,9 @@ features:
     use_in_core_lab: "no"
     url: https://academy.openai.com/public/clubs/work-users-ynjqu/resources/working-with-files
     source_date: 2026-09-04 (published 2025-08-06, "Last updated on September 4, 2026")
-    checked_on: 2026-11-20
+    checked_on: 2026-11-27
     status: partly verified
+    recheck_2026_11_27: "Stays partly verified. Help article 20001278 now loads; it names no download labels, no Projects, and only .docx, .xlsx and .pptx templates. Data analysis article 8437071 names no downloads. Academy page found again (m4 verifier, Dan yes 2026-12-14)"
     verifier_note: "Opened Academy page 2026-11-20. Published 2025-08-06, last updated 2026-09-04. 'downloading ChatGPT-generated outputs (e.g., updated spreadsheets or PDFs)' confirmed. CSV, XLSX, PDF, DOCX are named as upload formats only, not outputs. No plans, no Projects. help.openai.com article 20001278 failed again (client error). Plans, formats and Projects scope not verified"
     note: >-
       Rerun 2026-11-20. OpenAI Academy "Working with files" says users can download "ChatGPT-generated outputs
@@ -533,12 +534,12 @@ features_stage3_m1:
     verifier_note: "Added from the m3 verifier report, Dan yes 2026-12-08 (m3 Gate 3 change 6). Used by the module 3 Claude schedule stretch"
   - id: cg-ui-09
     platform: chatgpt
-    feature: Project screen names (New project in the sidebar; more options menu ••• > Project settings for instructions; add files by upload or paste; open a file from the project sources list to preview, download or delete it)
+    feature: "Project screen names: hover over Projects in the sidebar and select the plus icon (+) for New project, then Create project; ••• (upper right) > Project settings > Instructions field; project sources list to preview, download or delete; Add to project sources on a response (m4 verifier, Dan yes 2026-12-14)"
     plans: See cg-01. Files per project 5 (Free), 25 (Go, Plus), 40 (Edu, Pro, Business, Enterprise)
     limits: No button name for adding files or for starting a new chat in a project
     use_in_core_lab: "yes"
     url: https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt
-    source_date: "approx 2026-11-23 (page says \"Updated: 3 days ago\")"
+    source_date: "approx 2026-11-26"
     checked_on: 2026-11-27
     status: "verified"
     verifier_note: "Loaded 2026-11-26 (WebFetch). New project, •••, Project settings and 'project sources list' quoted. 25 files for Go and Plus confirmed again. Relative date only"

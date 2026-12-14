@@ -683,7 +683,7 @@ modules:
       - { minutes: 8, mode: instructor-led, step: "Live demo. Add the map job. The win/loss job hands its driver log to the map job" }
       - { minutes: 7, mode: instructor-led, step: "Build pattern and lab brief. What a hand-off rule is. One slide names the platform gap: second-agent stretch only where verified (decision 10). Hint: audit before you approve" }
       - { minutes: 25, mode: hands-on, step: "Lab 4" }
-      - { minutes: 8, mode: hands-on, step: "Debrief. Rerun with the fixed hand-off rule (3 minutes). Reveal the error (2 minutes). Check sample: the instructor shows the m4-check-sample.md result from the demo run against the pass condition; learners run it after class (1 minute). Which alternative to beat in each segment. What you do Monday (1 minute). Log save card (1 minute)" }
+      - { minutes: 8, mode: hands-on, step: "Debrief. Rerun with the fixed hand-off rule (3 minutes). Reveal the error (2 minutes). Check sample: the instructor shows the m4-check-sample.md result from a tuned instructor project (kit-m5), run before class, against the pass condition; learners run it after class (1 minute). Which alternative to beat in each segment. What you do Monday (1 minute). Log save card (1 minute)" }
     rung: 3
     rung_name: Hand-off between jobs
     objectives:
@@ -712,20 +712,23 @@ modules:
         - An alternative that is not in the map
         - A deal where the CRM competitor field and the buyer's answer differ
         - A segment where "do nothing" or a workaround is the top alternative
+      handoff_rules_note: >-
+        The job card holds rules 1 and 3. Rule 2 (CRM competitor and buyer differ) is the learner's fix, rule 4 in the
+        brief ("My rules"). After lab 4 the agent has all 3 (Gate 3 m4 D2, change 1, Dan yes 2026-12-14)
       card_steps:   # 6 or fewer, 1 action each (critic S5). Rerun is in the debrief. Same core steps on all 4 platforms
         - Add the alternatives map job card and the current map to your agent
         - Write one hand-off rule from the win/loss job to the map job
         - Send the evidence pack with the prompt "Run the alternatives map job"
         - Decide each flag in the flag report
-        - Audit 3 random map entries against the interviews and deal records
+        - Audit 3 map entries, every growing or fading entry first, then at random, against the interviews and deal records
         - Fix the hand-off rule for what you found
       core_path_no_connectors: yes. Own work uses the driver log and problem backlog in the agent plus the CRM export. The case sends one evidence pack
       inputs:
         own_work: Your module 2 driver log, or your CRM export of decided deals with a competitor field, plus any interview notes
         fallback_case: "Larkspan: m4-alternatives-map.md (knowledge; .txt copy for Copilot), m4-evidence-pack.md (run; holds the driver log, CRM export, interviews and problem backlog), m4-check-sample.md (check)"
       stretch:
-        - Run the map job on each new win/loss batch. Schedule stretch, only on step cards where verified (stretch_scope)
-        - Build the map job as a second agent that reads the first agent's output file. Only on step cards where verified (stretch_scope). Copilot and Gemini cards say it is not available in this course
+        - Not on the module 4 cards. The module 3 Claude schedule stretch covers the schedule (Gate 3 m4 D7, change 3)
+        - "Manual file hand-off, Claude and ChatGPT cards: a second project runs the map job on the driver log file from the first project. After class. Vendor doc checked 2026-11-27, not yet tested by the course team. Copilot and Gemini: standard line (stretch_scope) (Gate 3 m4 D5, change 2)"
       planted_error:
         error: >-
           A named competitor is counted where the buyer chose "do nothing". The CRM competitor field says
@@ -743,7 +746,7 @@ modules:
         top alternative in Food service. Counts: case/expected-results.md
       check_sample: >-
         Critic S10. The debrief has no room for a learner run. The instructor shows the m4-check-sample.md result
-        from the demo run (1 minute). Learners run it after class on the fixed brief (about 5 minutes) and compare
+        from a tuned instructor project (kit-m5), run before class (1 minute; Gate 3 m4 D6, change 4). Learners run it after class on the fixed brief (about 5 minutes) and compare
         with the pass condition (case/expected-results.md, lab 4 second sample). The step card says so
       learner_evidence: [hand-off rule as written and as fixed, audit findings for 3 traced entries, the alternative to beat in one segment with its evidence]
       data_safety: standard (see data_safety_note). Deal records hold customer names, deal values and competitor prices

@@ -225,11 +225,12 @@ Course implication (for the Synthesizer, not a finding): the PM keeps the questi
   source: How B2B SaaS marketers get competitive intelligence, MarketingProfs, reporting Wynter research
   url: https://www.marketingprofs.com/charts/2026/55007/how-b2b-saas-marketers-get-competitive-intelligence
   source_date: 2026 (survey April 2026)
-  checked_on: 2026-11-20
+  checked_on: 2026-11-27
   age_flag: false
   status: verified
   verifier_note: "Rerun check 2026-11-20. Opened MarketingProfs and the Wynter primary (https://wynter.com/research/the-state-of-competitive-intelligence-in-b2b-saas). Primary published May 2026, survey 2026-04-27 to 2026-04-28, 101 B2B SaaS PMMs (60 mid-market, 41 enterprise). 52%, 21%, sales calls (44%), 21% LLMs, 14% CI tools confirmed. Figures are shares of respondents. Primary also says 24% find CI 'goes stale fast' and 28% say the market moves faster than the CI cycle. No time data"
   note: 101 PMMs at B2B SaaS firms. Primary Wynter page found but not opened (fetch budget)
+  verifier_note_2026_11_27: "Wynter says battlecards go stale within 3 months (47%) and within 6 months (82%). Wynter's own wording is 'PMM owns it on the side' (52%), not 'one task among many'. No wording on manual or hand-built work (m4 verifier, Dan yes 2026-12-14)"
 - id: N15
   claim: AI-moderated win/loss cut time to insight from 41 to 4 days; coverage rose from about 6% to 71% of closed deals; interviews about 24 minutes
   type: statistic
