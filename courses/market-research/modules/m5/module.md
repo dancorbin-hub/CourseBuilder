@@ -555,7 +555,7 @@ Do not comment on R-2025-07, the Food service or Pharmacy and lab proposals, or 
 
 ## 5. Step cards
 
-All four cards have the same 6 core steps. Saving is in each card header, not a step. The debrief steps are on each card under the steps. Learners use the files in `kit/lab-5/` and the questions file from the case folder. Copilot learners use the `.txt` copies. No fast-start card (module 1 only). Card step minutes (spec): 3, 4, 3, 6, 5, 6 (half day 3, 4, 3, 6, 5, 5).
+All four cards have the same 6 core steps. The "Saves" line at the top of each card tells you how your work saves. The debrief steps are on each card, under the steps. Use the files in `kit/lab-5/` and the questions file from the case folder. On Copilot, use the `.txt` copies. Module 5 has no fast-start card. Minutes for steps 1 to 6: 3, 4, 3, 6, 5, 6 (half day: 3, 4, 3, 6, 5, 5).
 
 ### Card: Claude
 Build and save your own agent. Share your screen only when someone is stuck.

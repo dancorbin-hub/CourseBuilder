@@ -23,3 +23,15 @@ Dan asked to start the fix on 2026-12-11. The fix goes in one PR for modules 2 a
 | Workbook | `MR_m3_Workbook_DRAFT_v1` | `MR_m3_Workbook_DRAFT_v2`. Text diff against v1: only this paragraph (workbook p2) |
 | Not re-rendered | Decks, catch-up kit, LD spec lab 3 | The decks do not use this paragraph. The LD spec prints it for designers, so v1 stays |
 | Fingerprint | `modules/m3/module.md` | Recomputed in `status.yaml` |
+
+## G2 follow-up: modules 1, 4 and 5 (2026-12-14)
+
+Dan said yes on 2026-12-14: "Yes, I want the same learner-voice fix in modules 1, 4 and 5."
+
+| Module | Change | Render |
+| --- | --- | --- |
+| 1 | Same fix | Workbook v6 (see `modules/m1/gate-4-decisions.md`) |
+| 4 | Same fix | No Stage 4 render yet. The fix is in the source for the first render |
+| 5 | Same fix. "Card step minutes (spec): ..." becomes "Minutes for steps 1 to 6: ..." so learners can read it | No Stage 4 render yet |
+
+Fingerprints for `modules/m1`, `m4` and `m5` `module.md` are recomputed. Check: 49 fingerprints, 0 mismatch.
