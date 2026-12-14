@@ -566,7 +566,7 @@ Do not comment on the Rimecore count, on its change, on D-3108 or on D-3102 on s
 
 ## 5. Step cards
 
-All four cards have the same 6 core steps. Saving is in each card header, not a step. The debrief rerun is on each card under the steps. Learners use the files in `kit/lab-4/` and the run file from the case folder. Copilot learners use the `.txt` copies. No fast-start card in module 4 (module 1 only).
+All four cards have the same 6 core steps. The "Saves" line at the top of each card tells you how your work saves. The debrief rerun is on each card, under the steps. Use the files in `kit/lab-4/` and the run file from the case folder. On Copilot, use the `.txt` copies. Module 4 has no fast-start card.
 
 ### Card: Claude
 Build and save your own agent. Share your screen only when someone is stuck.

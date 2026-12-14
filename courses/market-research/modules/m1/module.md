@@ -495,7 +495,7 @@ Do not audit or comment on lower ranks on screen. P05 may show near the top. Tha
 
 ## 5. Step cards
 
-All four cards have the same 6 core steps. Saving is in each card header, not a step. Learners use the kit in `kit/kit-m1-template/` and the run files from the case folder. Copilot learners use the `.txt` copies.
+All four cards have the same 6 core steps. The "Saves" line at the top of each card tells you how your work saves. Use the kit in `kit/kit-m1-template/` and the run files from the case folder. On Copilot, use the `.txt` copies.
 
 ### Card: Claude
 Build and save your own agent. Share your screen only when someone is stuck.
