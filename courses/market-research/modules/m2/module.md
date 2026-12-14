@@ -536,7 +536,7 @@ Do not comment on the match rate numbers, the price row or D-2214 on screen. The
 
 ## 5. Step cards
 
-All four cards have the same 6 core steps. Saving is in each card header, not a step. Learners use the files in `kit/lab-2/` and the run files from the case folder. Copilot learners use the `.txt` copies. No fast-start card in module 2 (module 1 only).
+All four cards have the same 6 core steps. The "Saves" line at the top of each card tells you how your work saves. Use the files in `kit/lab-2/` and the run files from the case folder. On Copilot, use the `.txt` copies. Module 2 has no fast-start card.
 
 ### Card: Claude
 Build and save your own agent. Share your screen only when someone is stuck.
