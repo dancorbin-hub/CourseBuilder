@@ -67,7 +67,7 @@ Open decisions for the Gate 3 doc, most important first. One line each, with a r
 | D5 | Second-agent stretch on the Claude and ChatGPT cards only: a second project runs the map job on the driver log file alone (file-only hand-off, with a card note). After class, "not yet tested by the course team". Your stretch tests 3 and 4 decide it | A: keep, marked. Needs change 2 |
 | D6 | Check sample on 4.15 shown from a tuned instructor project built from `kit-m5` before class | A. Needs change 4 |
 | D7 | No schedule stretch on the module 4 cards (spec stretch item 1) | A. Needs change 3 |
-| D8 | Pragmatic client story on 4.3: confirm Pragmatic is fine with it in licensed course content | Confirm before Gate 3 approval |
+| D8 | Pragmatic client story on 4.3: confirm Pragmatic is fine with it in licensed course content | CONFIRMED by Dan 2026-12-14 (doc comment "They're fine with it!"). Story stays, company unnamed |
 | D9 | Card pass condition names D-4102 and D-4104 with no reason text, and says "run this after class" (as module 3 D14) | A. Same spec change as module 3 change 3 |
 | D10 | Slide 4.2 says "Competitor documents age fast" (2 sources). B: keep "Hand-built" with W21 alone (weak) | A |
 | D11 | "Controller alarms" is not added to the driver code book. The map holds it as ALT-03 | A: no change |
