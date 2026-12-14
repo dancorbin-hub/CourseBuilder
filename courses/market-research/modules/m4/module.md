@@ -60,21 +60,21 @@ Open decisions for the Gate 3 doc, most important first. One line each, with a r
 
 | # | Decision | Recommended |
 | --- | --- | --- |
-| D1 | Where the lab 4 hand-off rule lives. A: brief "My rules" 4, the job card points to it (built). B: in the job card (learners re-upload a knowledge file in steps 2 and 6; module 5 renumbers its rule) | A. Module 5 is built on it |
-| D2 | The job card holds 2 of the 3 spec hand-off rules. The CRM-and-buyer mismatch rule enters through the learner's fixed rule 4, so the planted error can reach the audit | A. Needs change 1 |
-| D3 | Audit pick: every entry labeled growing or fading first, then random picks up to 3 (spec says 3 random). Every learner audits what moved, so no one misses the planted entry by chance | A. Needs change 5 |
-| D4 | The log save card saves the driver log with the Q3 rows and the map (module 5 D2 option A). The job card writes both | A |
-| D5 | Second-agent stretch on the Claude and ChatGPT cards only: a second project runs the map job on the driver log file alone (file-only hand-off, with a card note). After class, "not yet tested by the course team". Your stretch tests 3 and 4 decide it | A: keep, marked. Needs change 2 |
-| D6 | Check sample on 4.15 shown from a tuned instructor project built from `kit-m5` before class | A. Needs change 4 |
-| D7 | No schedule stretch on the module 4 cards (spec stretch item 1) | A. Needs change 3 |
-| D8 | Pragmatic client story on 4.3: confirm Pragmatic is fine with it in licensed course content | Confirm before Gate 3 approval |
-| D9 | Card pass condition names D-4102 and D-4104 with no reason text, and says "run this after class" (as module 3 D14) | A. Same spec change as module 3 change 3 |
-| D10 | Slide 4.2 says "Competitor documents age fast" (2 sources). B: keep "Hand-built" with W21 alone (weak) | A |
-| D11 | "Controller alarms" is not added to the driver code book. The map holds it as ALT-03 | A: no change |
-| D12 | `kit-m5` Copilot no-license text: map in chat, not in Instructions (8,681 with it, over 8,000). The lab 4 text follows the spec | A |
-| D13 | A learner's own saved driver log may keep the Part 1 D-3108 quote. `kit-m5` uses the WL-3108 quote (module 5 D7). Lab 5 Q4 needs only D-3108 on alert accuracy | A: accept |
-| D14 | Lab brief as 3 short slides (4.9 to 4.11) so each fits 36 pt | A |
-| D15 | The demo runs the untuned brief on the lab data, so the planted error may show. The instructor does not comment (module 3 pattern) | A |
+| D1 | Where the lab 4 hand-off rule lives. A: brief "My rules" 4, the job card points to it (built). B: in the job card (learners re-upload a knowledge file in steps 2 and 6; module 5 renumbers its rule) | A. Module 5 is built on it. AGREED by Dan 2026-12-14 ("agree to all") |
+| D2 | The job card holds 2 of the 3 spec hand-off rules. The CRM-and-buyer mismatch rule enters through the learner's fixed rule 4, so the planted error can reach the audit | A. Needs change 1. AGREED by Dan 2026-12-14 ("agree to all") |
+| D3 | Audit pick: every entry labeled growing or fading first, then random picks up to 3 (spec says 3 random). Every learner audits what moved, so no one misses the planted entry by chance | A. Needs change 5. AGREED by Dan 2026-12-14 ("agree to all") |
+| D4 | The log save card saves the driver log with the Q3 rows and the map (module 5 D2 option A). The job card writes both | A. AGREED by Dan 2026-12-14 ("agree to all") |
+| D5 | Second-agent stretch on the Claude and ChatGPT cards only: a second project runs the map job on the driver log file alone (file-only hand-off, with a card note). After class, "not yet tested by the course team". Your stretch tests 3 and 4 decide it | A: keep, marked. Needs change 2. AGREED by Dan 2026-12-14 ("agree to all") |
+| D6 | Check sample on 4.15 shown from a tuned instructor project built from `kit-m5` before class | A. Needs change 4. AGREED by Dan 2026-12-14 ("agree to all") |
+| D7 | No schedule stretch on the module 4 cards (spec stretch item 1) | A. Needs change 3. AGREED by Dan 2026-12-14 ("agree to all") |
+| D8 | Pragmatic client story on 4.3: confirm Pragmatic is fine with it in licensed course content | CONFIRMED by Dan 2026-12-14 (doc comment "They're fine with it!"). Story stays, company unnamed |
+| D9 | Card pass condition names D-4102 and D-4104 with no reason text, and says "run this after class" (as module 3 D14) | A. Same spec change as module 3 change 3. AGREED by Dan 2026-12-14 ("agree to all") |
+| D10 | Slide 4.2 says "Competitor documents age fast" (2 sources). B: keep "Hand-built" with W21 alone (weak) | A. AGREED by Dan 2026-12-14 ("agree to all") |
+| D11 | "Controller alarms" is not added to the driver code book. The map holds it as ALT-03 | A: no change. AGREED by Dan 2026-12-14 ("agree to all") |
+| D12 | `kit-m5` Copilot no-license text: map in chat, not in Instructions (8,681 with it, over 8,000). The lab 4 text follows the spec | A. AGREED by Dan 2026-12-14 ("agree to all") |
+| D13 | A learner's own saved driver log may keep the Part 1 D-3108 quote. `kit-m5` uses the WL-3108 quote (module 5 D7). Lab 5 Q4 needs only D-3108 on alert accuracy | A: accept. AGREED by Dan 2026-12-14 ("agree to all") |
+| D14 | Lab brief as 3 short slides (4.9 to 4.11) so each fits 36 pt | A. AGREED by Dan 2026-12-14 ("agree to all") |
+| D15 | The demo runs the untuned brief on the lab data, so the planted error may show. The instructor does not comment (module 3 pattern) | A. AGREED by Dan 2026-12-14 ("agree to all") |
 
 ### Changes needing Dan's yes
 
