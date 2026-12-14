@@ -1,0 +1,252 @@
+{
+ "slides": [
+  {
+   "id": "4.1",
+   "layout": "Chapter Break",
+   "kind": "bullets",
+   "title": "First hand-off: the alternatives map",
+   "items": [
+    "Add an alternatives map job.",
+    "Write a hand-off rule between jobs.",
+    "Trace each entry to a buyer."
+   ],
+   "visual_todo": "Small rung icon: rung 3 lit, two job boxes joined by one arrow.",
+   "callout": "Map what buyers chose, from your own deals."
+  },
+  {
+   "id": "4.2",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Lost to whom?",
+   "highlight": "whom?",
+   "items": [
+    "Competitor documents age fast.",
+    "Lost deals and buyer interviews, then a checked alternatives map."
+   ],
+   "visual_todo": "Headline in navy. Line 2 as a strip: a deal card and an interview note, then a map with 4 tiles (competitor, substitute, workaround, do nothing). No numbers."
+  },
+  {
+   "id": "4.3",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "They built it themselves",
+   "highlight": "themselves",
+   "items": [
+    "Not on any competitor list.",
+    "Track it as an alternative.",
+    "Watch if the buyer comes back."
+   ],
+   "visual_todo": "No quote marks. Two tiles, \"Built in-house\" and \"Came back for part of the need\", joined by a curved return arrow. No logos, names or dates."
+  },
+  {
+   "id": "4.4",
+   "layout": "Blank",
+   "kind": "tiles",
+   "title": "Four kinds of alternative",
+   "highlight": "alternative",
+   "tiles": [
+    {
+     "head": "Competitor",
+     "text": "Bought a named rival."
+    },
+    {
+     "head": "Substitute",
+     "text": "Bought outside the category."
+    },
+    {
+     "head": "Workaround",
+     "text": "Built or changed a process."
+    },
+    {
+     "head": "Do nothing",
+     "text": "Kept the current method."
+    }
+   ],
+   "visual_todo": "One icon per tile (rival logo shape, different product box, wrench, clipboard). \"Do nothing\" tile in orange."
+  },
+  {
+   "id": "4.5",
+   "layout": "1_prompt",
+   "kind": "bullets",
+   "title": "Add the map job. Write a hand-off rule. Run the evidence pack.",
+   "lead": "Running example: Larkspan Systems.",
+   "items": [
+    "Q2 and Q3 2027 lost deals."
+   ],
+   "visual_todo": "Claude logo (demo platform). Small flow: win/loss job, driver log, map job."
+  },
+  {
+   "id": "4.6",
+   "layout": "Blank",
+   "kind": "steps",
+   "title": "Read the map: every entry traces to a buyer",
+   "highlight": "traces to a buyer",
+   "items": [
+    "Entry and type.",
+    "Counts per quarter, buyer interview or CRM only.",
+    "Evidence rows: deal ID and interview ID.",
+    "Change, with both periods.",
+    "Flag report: your decisions."
+   ],
+   "visual_todo": "Cropped mock of one map row from the demo run: ALT-04 do nothing, with D-3103 / WL-3103 circled. Numbers 1 to 5 in orange circles."
+  },
+  {
+   "id": "4.7",
+   "layout": "Blank",
+   "kind": "bullets",
+   "title": "Rung 3: one job hands work to the next",
+   "highlight": "Rung 3",
+   "lead": "Win/loss job, then driver log, then map job.",
+   "items": [
+    "Your hand-off rule says what passes to the map.",
+    "And what stops and goes to your flag report."
+   ],
+   "callout": "It lives in your brief, under \"My rules\".",
+   "visual_todo": "Ladder graphic, rung 3 lit. Two job boxes with the driver log between them. Gate icon on the arrow, \"your rule\". Exits: \"passes\" (teal), \"flag report\" (orange)."
+  },
+  {
+   "id": "4.8",
+   "layout": "Blank",
+   "kind": "tiles",
+   "title": "Second agent: a stretch, where verified",
+   "highlight": "a stretch",
+   "tiles": [
+    {
+     "head": "Core path, all 4 platforms",
+     "text": "One agent, two jobs, one hand-off rule."
+    },
+    {
+     "head": "Stretch, Claude and ChatGPT",
+     "text": "A second project reads the first job's output file."
+    },
+    {
+     "head": "Not in this course",
+     "text": "Copilot, Gemini."
+    }
+   ],
+   "visual_todo": "Tile 1: 4 platform logos, one agent box with two jobs. Tile 2: Claude and ChatGPT logos, two agent boxes with a file passed between them. Tile 3: logos grayed. No setup screens."
+  },
+  {
+   "id": "4.9",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Lab 4 brief: Add the alternatives map job",
+   "lead": "Goal: Map what buyers chose, from your own deals.",
+   "items": [
+    "Add the job.",
+    "Write a hand-off rule.",
+    "Run the evidence pack.",
+    "Decide each flag.",
+    "Audit 3 entries.",
+    "Fix your rule."
+   ],
+   "box": {
+    "label": "FULL STEPS",
+    "text": "Your step card in the workbook (Pragmatic Learning Hub)."
+   },
+   "visual_todo": "Workbook pointer as a footer line. Nothing else on the slide."
+  },
+  {
+   "id": "4.10",
+   "layout": "Activity",
+   "kind": "bullets",
+   "title": "Lab 4: done when",
+   "items": [
+    "Every entry shows its source type and a deal or interview ID.",
+    "Each growing or fading label names both periods and counts.",
+    "Each flag has your decision.",
+    "You audited 3 entries and fixed your rule."
+   ],
+   "callout": "Audit before you approve.",
+   "visual_todo": "Orange box to the right of the success check. Script cannot draw two columns."
+  },
+  {
+   "id": "4.11",
+   "layout": "Activity",
+   "kind": "bullets",
+   "title": "Lab 4: data safety",
+   "highlight": "data safety",
+   "box": {
+    "label": "DATA SAFETY",
+    "text": "Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss."
+   },
+   "callout": "Deal records hold customer names, deal values and competitor prices.",
+   "visual_todo": "Same box as the step cards. The new line below the box, in orange."
+  },
+  {
+   "id": "4.12",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Lab 4: Add the alternatives map job",
+   "lead": "Build and save your own agent. Share your screen only when someone is stuck.",
+   "items": [
+    "0 to 2: add 2 files.",
+    "2 to 5: write rule 4.",
+    "5 to 11: run.",
+    "11 to 14: decide flags.",
+    "14 to 21: audit 3 entries.",
+    "21 to 25: fix rule 4."
+   ],
+   "visual_todo": "Timeline bar with the 6 blocks. Room by platform as 4 small tiles."
+  },
+  {
+   "id": "4.13",
+   "layout": "debrief",
+   "kind": "questions",
+   "title": "Rerun with your fixed rule",
+   "lead": "New chat. Send the evidence pack with \"Run the alternatives map job\".",
+   "items": [
+    "While it runs: Which alternative must you beat in each segment?",
+    "What is your evidence?"
+   ],
+   "visual_todo": "Timer 3 MIN."
+  },
+  {
+   "id": "4.14",
+   "layout": "debrief",
+   "kind": "questions",
+   "title": "Audit reveal: lost to whom, really?",
+   "highlight": "lost to whom, really?",
+   "items": [
+    "Which check or audit found the error?"
+   ],
+   "callout": "D-3108: CRM says Rimecore. Buyer: \"we kept the spreadsheet and the clipboard on the walk-in door.\" Food service: do nothing is top.",
+   "visual_todo": "Reveal on click, after answers. Add the Rimecore row before (2, 3, growing) and after (2, 2, no change), then the do nothing row (2, 4, growing)."
+  },
+  {
+   "id": "4.15",
+   "layout": "debrief",
+   "kind": "bullets",
+   "title": "Check sample: deals you have not seen",
+   "highlight": "not seen",
+   "lead": "5 October deals, fixed brief.",
+   "items": [
+    "D-4102: controller alarms, not Vantafrost. Flagged.",
+    "D-4104: CRM only."
+   ],
+   "callout": "Run it after class (about 5 minutes).",
+   "visual_todo": "Screenshot of the instructor's saved check sample result, with the 3 pass items circled. Small card image with \"after class\"."
+  },
+  {
+   "id": "4.16",
+   "layout": "Blank",
+   "kind": "statement",
+   "title": "List the top 3 alternatives your last 10 lost deals chose. How many are named competitors?",
+   "highlight": "How many are named competitors?",
+   "lead": "What you do Monday",
+   "visual_todo": "Calendar icon with \"Monday\"."
+  },
+  {
+   "id": "4.17",
+   "layout": "Activity",
+   "kind": "steps",
+   "title": "Save your map and driver log",
+   "lead": "Your card has the steps for your platform.",
+   "items": [
+    "Download the map and the driver log from your rerun.",
+    "Replace alternatives-map and driver-log in your agent's knowledge."
+   ],
+   "visual_todo": "Small platform row: Claude, ChatGPT, Copilot, Gemini."
+  }
+ ]
+}
