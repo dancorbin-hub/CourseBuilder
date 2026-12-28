@@ -6,9 +6,7 @@ The product in this document is one course: Advanced AI for Market Research. It 
 
 ## How to read this document
 
-Each persona has one positioning set. Do not mix the sets. Personas can share a problem, but they do not share language.
-
-The course is a Layer 2 route. Learners take it after the entry AI workshops, or when they already use AI in their work. Pragmatic core courses are not a prerequisite.
+The course is more advanced than the AI workshops and the core courses. Learners take it after the entry AI workshops, or when they already use AI in their work. Pragmatic core courses are not a prerequisite.
 
 The course is not for every person in a role. It is for a person who already uses AI often, or who works closely with product teams that do.
 
@@ -328,7 +326,6 @@ All four sources were published in 2026. They support the problem in general. Th
 - The “66% shadow AI” and “47% want to prototype” figures in the backlog. The survey is from October 2025, so it is older than 12 months.
 - The “18 of 26 professionals missed AI errors” study in the backlog. It is from 2025, so it fails the 2026 rule.
 - Vendor figures on faster synthesis and on wrong CRM loss reasons. Their methods are not clear.
-- All scores in the August 2026 rebrand document. The backlog has new records and new counts since then.
 
 ## Known limitations
 
