@@ -84,3 +84,27 @@ The module 5 stretch is "share the agent with a stakeholder", not a second agent
 - No Microsoft-hosted public doc for agent builder scheduled workflows (MC1302906). Message Center needs a tenant admin login.
 - No vendor doc for automatic agent-to-agent hand-off in Claude chat, ChatGPT, Copilot agent builder or Gemini skills.
 - Gemini schedule pages have no date.
+
+## 6. Schedule recheck, 2026-12-28
+
+Dan: "all platforms now allow some sort of scheduled task. We have to assume going forward being able to run agents on a scheduled basis is going to get easier and easier." The vendor pages were read. Nothing was tested. Some pages were stored copies up to 10 days old.
+
+| Platform | Can it schedule the course agent today? | Source |
+| --- | --- | --- |
+| Claude | Yes, on paid plans. Runs work with the computer off, unless the task uses a local folder. The page does not say if a task can read project files | https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork |
+| ChatGPT | Not with its files. A task in a project cannot read files stored in that project | https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt |
+| Copilot | Prompts yes, with a Copilot license. Scheduled prompts for agent builder agents are on hold since 2026-12-08 (MC1302906, third-party mirror) | https://learn.microsoft.com/copilot/microsoft-365/scheduled-prompts ; https://mc.merill.net/message/MC1302906 |
+| Gemini | A schedule can use a skill on personal accounts only. Work accounts can have scheduled actions. That page does not mention skills or files | https://support.google.com/gemini/answer/17094710?hl=en ; https://support.google.com/gemini/answer/16316416?hl=en |
+
+This section replaces the module 3 card text in section 4. All 4 cards now carry a schedule plan. Check the 4 platforms each month.
+
+## 7. Step card screen recheck, 2026-12-28
+
+Vendor help pages were read. The live screens were not opened. Full report: https://claude.ai/artifact/S9oQ8TBivL6mjiukYMucYk. Dan yes: "Fix modules 1 to 4" (decision card, 2026-12-28).
+
+| Platform | Result |
+| --- | --- |
+| Claude | A new version of projects (beta) is one conversation with threads. It starts to turn on by default for Team plans from 2026-12-17. The labs use classic projects. Learners turn off **Project coordinator** when they create a project |
+| ChatGPT | Names match |
+| Copilot | Names match. The build page says **Skip to configure**. The knowledge page says **Skip**. The card test must confirm the label |
+| Gemini | Names match. Google's pages still disagree about skills on work accounts. Test with a work account |

@@ -21,3 +21,7 @@ Dan said yes on 2026-12-14 to the same fix in modules 1, 4 and 5.
 | Workbook | `MR_m1_Workbook_DRAFT_v5` | `MR_m1_Workbook_DRAFT_v6`. Text diff against v5: only this paragraph |
 | Not re-rendered | Deck, catch-up kit (v5), LD specs | The deck does not use this paragraph. The catch-up kit text is the same. The LD spec prints it for designers |
 | Fingerprint | `modules/m1/module.md` | Recomputed in `status.yaml` |
+
+## Platform recheck renders (2026-12-28)
+
+Workbook v7 and LD specs v4 hold the Claude card fixes and new check dates. The deck and catch-up kit do not change.

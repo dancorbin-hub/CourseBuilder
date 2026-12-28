@@ -469,7 +469,7 @@ Platform: Claude (Project). Before class: build the project "Market Evidence Age
 
 | Step | Instructor does | Screen shows | If it fails |
 | --- | --- | --- | --- |
-| 1 | Open **Projects**, then the project "Market Evidence Agent" | The project page with the 3-line starter instruction and `code-book` from the build check | Create it now: **+ New Project**, name "Market Evidence Agent". Say: "This is what you did in the build check." |
+| 1 | Open **Projects**, then the project "Market Evidence Agent" | The project page with the 3-line starter instruction and `code-book` from the build check | Create it now: **+ New Project**, name "Market Evidence Agent". Turn off **Project coordinator** if you see it. Say: "This is what you did in the build check." |
 | 2 | Select **Set project instructions**. Replace the starter text with all of `brief-v1.md`. Select **Save instructions** | The brief in the instructions panel. "My rules: None yet." at the end | If the panel will not save, paste the brief as the first chat message instead and say so. Continue |
 | 3 | Select **+** in project knowledge. Add `job-card-problem-backlog.md` and `problem-backlog.md` (`code-book.md` is already there) | 3 files in project knowledge | Paste the file texts into the chat with the run in step 4 |
 | 4 | Start a new chat in the project. Upload `m1-interviews-batch-1.md`. Send "Run the problem backlog job" | The agent codes 8 interviews. It returns a downloadable file, or the full tables in one message, and a short summary with the number of flags | If no file: say "No file today. Rule 7 in the brief asks for the full tables in one message." If the run fails: switch to the ChatGPT backup. If both fail: show the rehearsal output |
@@ -501,7 +501,7 @@ All four cards have the same 6 core steps. The "Saves" line at the top of each c
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Market Evidence Agent" from the opening build check.
 - Saves: **Save instructions** saves the instructions. Files save when you add them. Chats save as you go.
-- Check date and vendor doc: 2026-11-26. Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, "Updated over 2 weeks ago", seen 2026-11-26). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, "Updated yesterday", seen 2026-11-26).
+- Check date and vendor doc: 2026-12-28. Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, no exact page date). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, no exact page date).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -513,7 +513,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 5 | Add one flag rule for what you found under "My rules" in the project instructions. |
 | 6 | In a new chat, send batch 1 and batch 2 with the prompt "Run the problem backlog job". |
 
-Notes: `code-book` may already be in knowledge from the build check. Skip a file that is already there. No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. It is in **Organization settings**, then **Capabilities**. Your project opens as one conversation with a Library? Tell the instructor. Claude is moving some projects to a new version.
+Notes: `code-book` may already be in knowledge from the build check. Skip a file that is already there. No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. It is in **Organization settings**, then **Capabilities**. Your project opens as one conversation with threads? Create a classic project: select **+ New Project** and turn off **Project coordinator**. Then rebuild from your kit.
 
 **Start here with sample data:** Kit: `brief-v1.md`, `job-card-problem-backlog.md`, `code-book.md`, `problem-backlog.md`. Batch 1: `m1-interviews-batch-1.md`. Batch 2: `m1-interviews-batch-2.md`. Own work: replace `code-book` with your codes in the same format. Label each interview with its date, segment and PM-held or AI-moderated.
 
@@ -527,7 +527,7 @@ Notes: `code-book` may already be in knowledge from the build check. Skip a file
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Market Evidence Agent" from the opening build check. Plan: Go or Plus or higher.
 - Saves: As you go.
-- Check date and vendor doc: 2026-11-26. OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, "Updated: 3 days ago", seen 2026-11-26).
+- Check date and vendor doc: 2026-12-28. OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, no exact page date).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -553,7 +553,7 @@ Notes: `code-book` may already be in the project from the build check. Skip a fi
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the agent "Market Evidence Agent" from the opening build check. To open it: **All agents**, then **...** next to it, then **Edit**.
 - Saves: **Create** the first time. **Update** after each change.
-- Check date and vendor doc: 2026-11-26. Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, "Last updated on 2026-11-16"). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, "Last updated on 2026-11-16"). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, "Last updated on 2026-11-16"). All seen 2026-11-26.
+- Check date and vendor doc: 2026-12-28. Microsoft Learn, "Build agents with Agent Builder" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents, "Last updated on 2026-11-16"). "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, "Last updated on 2026-12-15"). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, "Last updated on 2026-11-16").
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -585,7 +585,7 @@ If the instructions do not fit, keep only `brief-v1.txt` in **Instructions**. Pa
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the skill "market-evidence-agent" from the opening build check. Skill names use lowercase and hyphens. Find it in **Customize**, then **Skills**. This is a Gemini skill. Gems are now skills.
 - Saves: **Create** the first time. **Save** after each change.
-- Check date and vendor doc: 2026-11-26. Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, seen 2026-11-26). Google Workspace Updates, "Share skills and add files from Drive, Notebook and Photos to skills in the Gemini app" (https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html, 2026-11-16). Google blog, "Let skills in Gemini tackle your most repetitive tasks" (https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/, 2026-09-30) for **/**. The skills Help page has no date: Dan decides if it counts (decision D3).
+- Check date and vendor doc: 2026-12-28. Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date). Google Workspace Updates, "Share skills and add files from Drive, Notebook and Photos to skills in the Gemini app" (https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html, 2026-11-16). Google blog, "Let skills in Gemini tackle your most repetitive tasks" (https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/, 2026-09-30) for **/**. The skills Help page has no date: Dan decides if it counts (decision D3).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |

@@ -228,6 +228,7 @@ Promise: Check each month whether the business case outcomes moved, not only whe
 - Lab: Add the outcome job and the course sheet. Set your off-target range, number of months and "no change" value. Run two months of metrics. Read only the flag report and a sample. In the debrief, fix the brief and run the check sample. The monthly run measures results. It changes no priority.
 - Your input: Two months of metric exports for one product or initiative, plus its business case measures or OKRs, aggregated, or the case exports.
 - Learner evidence: Your off-target range, "no change" value and hand-off rules, your flag report decisions, your audit findings for 2 measures, your tuned brief and your investment review note.
+- Stretch: Write a schedule plan for the monthly run. Turn it on after class if your platform can reach your files.
 - Optional connector lane: Read the metric exports from a connected source, or send the flag report to a connected tool.
 
 ### Agendas
@@ -286,7 +287,7 @@ Day 2
 
 You get a platform readiness checklist in your pre-class email. Run it. It takes a few minutes and finds access problems before the class starts. The checklist asks you to upload one test .xlsx file and to open a Google Sheet copy. It also holds the "know before you design" check: which tools your company approves, and its rules on connectors, sharing, code execution and web search. We repeat this check in the first minutes of the course, because few learners do it before class.
 
-The core lab steps are the same on all four platforms. Some stretch steps (a second agent, a live web search) are only on the step cards of platforms that support them. Copilot Studio, Power Automate and Google Antigravity are not used in this course.
+The core lab steps are the same on all four platforms. All four platforms have scheduled tasks. What they can reach differs and changes often, so in the labs you start each run yourself. Some stretch steps (a second agent, a live web search) are only on the step cards of platforms that support them. Copilot Studio, Power Automate and Google Antigravity are not used in this course.
 
 | Platform | What you build | What you need |
 | --- | --- | --- |
