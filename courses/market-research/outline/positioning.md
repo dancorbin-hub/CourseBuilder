@@ -226,11 +226,11 @@ Advanced AI for Market Research gives your product people one day of practice on
 
 ### Hannah: product description (42 words)
 
-This one-day advanced course is for product people who already use AI. At least half is hands-on. Learners use their own work or a practice company. Each lab names the work sample that a learner produces, and the Pragmatic skills it practices.
+This one-day advanced course is for product people who already use AI. At least half is hands-on. Learners use their own work or a practice company. Each lab names the work sample that a learner produces and the Pragmatic skills it practices.
 
 ### Hannah: problem-oriented capabilities
 
-1. **Practice on Real Work.** Lets learners use their own approved inputs in class, so the first use at work is not a new start.
+1. **Practice on Real Work.** Let learners use their own approved inputs in class, so their first use at work isn't a new start.
 2. **Visible Work Samples.** Names what each learner produces in each lab, so you have more to show than attendance.
 3. **A Clear Level and Skill Map.** States who the course is for and which skills it practices, so you can judge fit without market research expertise.
 4. **Data-Safe Labs.** Gives a data rule and a practice company in each lab, so nobody needs to upload restricted data to take part.
@@ -241,10 +241,10 @@ Obey these rules in all copy that comes from this document.
 
 1. **Lead with the market evidence problem, not with AI.** Every competitor can say “AI-powered”. Say what the learner can defend after the course.
 2. **State the level before the purchase.** Say “for product people who already use AI”. Past learners marked AI workshops as too basic, and one asked to see the level before registration. Send new AI users to an entry workshop first.
-3. **Do not say that the agent decides.** The agent gathers, organizes, flags and proposes a ranking. The product manager decides what is a pattern and which problem comes first.
+3. **Do not say that the agent decides.** The agent gathers, organizes, flags, and proposes a ranking. The product manager decides what a pattern is and which problem comes first.
 4. **Do not promise a speed figure.** The available speed data comes from vendors, and one 2026 peer-reviewed study found no time saved. Say “less manual reading and sorting”.
 5. **Do not promise an always-on system.** Learners upload or paste files. Scheduled runs are a stretch step on some platforms only.
-6. **Do not claim that the labs are proven on four platforms yet.** Wait until the lab card tests on Claude, ChatGPT, Copilot and Gemini pass.
+6. **Do not claim that the labs are proven on four platforms yet.** Wait until the lab card tests on Claude, ChatGPT, Copilot, and Gemini pass.
 7. **Do not sell Hannah measured behavior change.** The course gives work samples from each lab. It has no before-and-after assessment.
 8. **Do not sell Blake a transformation.** This is a one-day course on how product teams do market research with AI. It can support a larger program, but it is not that program.
 9. **Do not frame win/loss as proof that sales is wrong.** Say “match rate”. The aim is better data, not blame.
@@ -336,10 +336,9 @@ New input on these points can change this document.
 1. **Blake has no tagged backlog record.** Attendance shows that executives come to the AI classes. It does not show which problems they want to solve. The problem text uses the 2023 persona and statements from other people. Two or three CPO interviews would close this gap.
 2. **Hannah has one tagged record.** It is about training transfer in general, not about AI or market research. Do not use the Hannah set in a campaign until an L&D buyer confirms it.
 3. **The personas are from 2023.** They do not mention AI. All AI problems come from the 2026 backlog and research.
-4. **Robin does not match the syllabus.** The sheet says Robin is “fairly new to product management”. This document follows the sheet: Robin is an associate or new product manager. The approved syllabus says “experienced product managers”. Make the two agree before the course is promoted.
-5. **Product marketers are not covered.** The syllabus names them as learners. This document covers four personas only and has no set for them.
-6. **The AI and competitive evidence leans on workshop attendees.** All 9 competitive entries and 8 of the 11 AI entries come from September 2026 workshop betas. These people had already chosen an AI class.
-7. **Much of the backlog comes from sales calls.** These people were already looking at training. They do not represent the full market.
-8. **No backlog record has a validation status yet.** Entry counts show frequency in Pragmatic’s channels, not proven demand for this course.
-9. **Willingness to pay is not tested.** No source shows what a learner or a team would pay for this course.
-10. **The course has not run yet.** No learner results or testimonials exist. The lab card tests on the four platforms are still open.
+4. **Product marketers are not covered.** The syllabus names them as learners. This document covers four personas only and has no set for them.
+5. **The AI and competitive evidence leans on workshop attendees.** All 9 competitive entries and 8 of the 11 AI entries come from September 2026 workshop betas. These people had already chosen an AI class.
+6. **Much of the backlog comes from sales calls.** These people were already looking at training. They do not represent the full market.
+7. **No backlog record has a validation status yet.** Entry counts show frequency in Pragmatic’s channels, not proven demand for this course.
+8. **Willingness to pay is not tested.** No source shows what a learner or a team would pay for this course.
+9. **The course has not run yet.** No learner results or testimonials exist. The lab card tests on the four platforms are still open.

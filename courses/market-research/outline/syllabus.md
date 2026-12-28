@@ -20,7 +20,7 @@ After this course, you can build and manage one AI agent that turns your intervi
 
 ## Who this course is for
 
-- Experienced product managers who run or use market research.
+- Product managers, new or experienced, who already use AI and work with market research.
 - Product marketers and product leaders who act on buyer, deal and feedback evidence.
 - PMs in software, hardware, services and internal platform teams.
 

@@ -35,3 +35,9 @@ Numbers 2 to 13 follow packet v1 and the module 1 thread. C1 and C2 are Dan's co
 | v2-7 | Win/loss minimum of 10 deals per batch (PA-04) | B: remove. Dan: win/loss covers the whole buyer journey and is rarer than discovery interviews; do not wait for 10 before acting | Final | 2026-11-22 | Reverses the Gate 1 PA-04 minimum only. "Match rate" and "someone outside sales" stay. Applied to spec, case code book, syllabus, brief, workflows.yaml row 02 |
 | v2-8 | Screening as a lab 1 stretch step | A: keep for now | Final, can revisit | 2026-11-22 | |
 | v2-9 | Update fingerprinted Gate 1 files to the backlog model | A: yes | Final | 2026-11-22 | workflows.yaml rows 01 and 02, worked-example-row.yaml v4. New fingerprints in status.yaml |
+
+## Changes after Gate 2
+
+| # | Decision | Dan chose | Status | Date | Note |
+| --- | --- | --- | --- | --- | --- |
+| P-1 | Audience line for product managers | "Product managers, new or experienced, who already use AI and work with market research". Replaces "Experienced product managers who run or use market research" | Final | 2026-12-28 | Dan: "I agree with your update to the syllabus audience." Reason: persona Robin is an associate or new PM. Applied to syllabus and spec. Pragmatic approved the earlier line on 2026-11-26 and has not seen this one |
