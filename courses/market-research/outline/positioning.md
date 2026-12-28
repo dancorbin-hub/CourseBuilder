@@ -26,7 +26,7 @@ Learners build one Market Evidence Agent in module 1 and add one job to it in ea
 | Module | What the learner builds | What the learner decides | Framework 2027 focus area |
 | --- | --- | --- | --- |
 | 1. Run your first batch | An agent that turns interviews into a problem backlog | Which problems come first, by segment | Market Problems |
-| 2. Win/loss and the match rate | A job that compares CRM loss reasons with buyer reasons | Which findings go to sales, marketing or leadership | Win/Loss Analysis |
+| 2. Win/loss and the match rate | A job that compares CRM loss reasons with buyer reasons | Which findings go to sales, marketing, or leadership | Win/Loss Analysis |
 | 3. The weekly run | A job that tags a week of feedback and says “no fit” when it is not sure | Which problems move up or down | Market Problems |
 | 4. The alternatives map | A job that shows what buyers chose instead, from the team’s own deals | Which alternative to beat in one segment | Competitive Landscape |
 | 5. Stakeholder answers | A job that answers questions with sources, dates and limits | Whether to send, change or hold each answer | Market Problems |
@@ -41,9 +41,11 @@ These features apply to all modules:
 - **Step cards for four platforms.** Claude, ChatGPT, Microsoft Copilot and Gemini.
 - **Take-home set.** The agent, the brief template, five job cards, the audit checklist and a Monday plan.
 
-Format: one day of 7.5 hours, or two half days of 3.5 hours each. Each module is 60% hands-on.
+**Format**: one day of 7.5 hours, or two half days of 3.5 hours each. Each module is 60% hands-on.
 
-Capability Standards (proposed in the syllabus): 1.1 Market Problem Identification, 1.2 Market Segmentation and 1.3 Market Discovery. Supporting skills: 8.1 Market Data Context and Pattern Recognition, and 8.4 Data Narrative and Stakeholder Communication.
+**Capability Standards (proposed in the syllabus):** 1.1 Market Problem Identification, 1.2 Market Segmentation and 1.3 Market Discovery.
+
+**Supporting skills**: 8.1 Market Data Context and Pattern Recognition, and 8.4 Data Narrative and Stakeholder Communication.
 
 ## Persona 1: Robin, product management contributor
 
@@ -116,7 +118,7 @@ In one day, you build an agent that reads your interviews, deals and feedback. I
 
 Every product manager on my team does research. No two of them do it the same way. One runs ten interviews, another runs three and calls it a trend, and a third asks sales. When they bring me findings, I can’t compare them, because I don’t know what sits behind each one. If someone leaves, whatever they learned about the market leaves with them.
 
-AI made this faster, not better. I now get beautiful summaries. When I ask where a claim came from, I get a pause. Some of my people check the output line by line, and some paste it straight into a requirements document. I worry that we’re going to simply trust what comes out and skip the part where somebody does the thinking. I don’t have a rule for what has to be checked, so everyone made up their own.
+AI made this faster, not better. I now get beautiful summaries. When I ask where a claim came from, I get a pause. Some of my people check the output line by line, and some paste it straight into a requirements document. I worry we’ll simply trust what comes out and skip the part where somebody does the thinking. I don’t have a rule for what has to be checked, so everyone made up their own.
 
 So the roadmap still bends to whoever talked to a customer last. Sales has a deal, an executive had a dinner, and my team’s evidence sits in a slide nobody can trace. I can’t tell my people that evidence wins here when I watch it lose.
 
@@ -126,13 +128,13 @@ And I couldn’t tell you why we lose. The CRM says price, or missing features, 
 
 *The ideal solution to this problem is...*
 
-The ideal solution gives my whole team one way to go from raw evidence to a ranked problem. It has the same inputs, the same definitions, and the same checks before anything reaches me. When I ask “how do we know that?”, anybody on the team can open the source and show me.
+The ideal solution gives my whole team one way to go from raw evidence to a ranked problem. It uses the same inputs, definitions, and checks before anything reaches me. When I ask, “How do we know that?” anybody on the team can open the source and show me.
 
 It uses AI for the volume and keeps my people responsible for the judgment, with a written rule for where one stops and the other starts. It has to be light enough that they’ll still be doing it in three months, because a method that needs a hero isn’t a method.
 
-### Robert: positioning statement (24 words)
+### Robert: positioning statement (26 words)
 
-Advanced AI for Market Research gives your product managers one way to turn raw market evidence into a problem backlog that you can question.
+Advanced AI for Market Research gives your product managers one way to turn market evidence into a problem backlog, and to answer your questions with confidence.
 
 ### Robert: product description (46 words)
 
