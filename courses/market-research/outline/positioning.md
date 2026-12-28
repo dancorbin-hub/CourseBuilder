@@ -14,7 +14,7 @@ The course is not for every person in a role. It is for a person who already use
 | --- | --- | --- | --- | --- |
 | **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong | A way to use AI on market evidence and stand behind the result |
 | **Robert**, product management leader | Attends to learn how the team works now. Also approves the course or sends a team | Strong | Strong | One research method that the whole team can repeat |
-| **Blake**, EVP Product or CPO | Attends to learn how product teams work now. Can also sponsor a team | Strong | Thin | A first-hand view of how teams work with AI, and priorities that trace back to market evidence |
+| **Blake**, EVP Product or CPO | Attends to learn how product teams work now. Can also sponsor a team | Strong | Strong for attendance: executives come to every AI class. Few direct quotes on their problems | A first-hand view of how teams work with AI, and priorities that trace back to market evidence |
 | **Hannah**, L&D partner | Validates the purchase. If Hannah attends, it is usually to check that the course delivers what was paid for | Weak | Thin | An advanced AI course with a clear level and visible work samples |
 
 Each set has the same parts: segment, worksheet, problem, solution, positioning statement, product description and four capabilities. The problem and solution text is in the voice of the persona. It is written for this document and is not a customer quote. Real quotes are in the evidence appendix.
@@ -149,7 +149,7 @@ Your product managers learn one method to run market research with an AI agent. 
 
 **Market segment:** Executive product leaders who need to understand how their teams work with AI, and who want product decisions to start from the market.
 
-**Fit:** Strong. Blake attends to learn how product teams work in the age of AI. Teams do not work the way they did when Blake was a product manager. Blake can also sponsor the course for a team. The evidence is thin, so this set is shorter. Most of it is inferred from what product managers and leaders say about their executives.
+**Fit:** Strong. Blake attends to learn how product teams work in the age of AI. Teams do not work the way they did when Blake was a product manager. Blake can also sponsor the course for a team. Attendance is well supported: a good number of executives come to every AI class that Pragmatic hosts. The backlog has few direct quotes from them, so this set is shorter. Most of the problem text is inferred from what product managers and leaders say about their executives.
 
 ### Blake: positioning worksheet
 
@@ -300,7 +300,7 @@ The course reduces the evidence part of the supporting problems. It does not sol
 
 - **Opinion.** “We need to become data-dependent, rather than opinion-dependent” (Key Personas, 2023). One 2026 win/loss summary says a CPO knows that sales driving product is “unsustainable”. This is a sales summary, not the words of the CPO.
 - **Why buyers choose others.** Inferred from the Robin and Robert win/loss entries.
-- **AI changed how teams work.** Directors, senior directors and executives attend Pragmatic classes to learn how their teams work now (Pragmatic instructor view, December 2026, no count). Several backlog entries from late 2026 describe some people who use AI heavily and others who avoid it. They come from sales summaries and team leads.
+- **AI changed how teams work.** A good number of executives come to every AI class that Pragmatic hosts (Pragmatic attendance numbers, reported by Dan Corbin, December 2026). They come to learn how their teams work now (Pragmatic instructor view). Several backlog entries from late 2026 describe some people who use AI heavily and others who avoid it. They come from sales summaries and team leads.
 - **AI can be wrong with confidence.** Inferred from the VP quote in the Robert list.
 
 ### Hannah: evidence by problem
@@ -331,7 +331,7 @@ All four sources were published in 2026. They support the problem in general. Th
 
 New input on these points can change this document.
 
-1. **Blake has no tagged backlog record.** The set uses the 2023 persona and statements from other people. Two or three CPO interviews would close this gap.
+1. **Blake has no tagged backlog record.** Attendance shows that executives come to the AI classes. It does not show which problems they want to solve. The problem text uses the 2023 persona and statements from other people. Two or three CPO interviews would close this gap.
 2. **Hannah has one tagged record.** It is about training transfer in general, not about AI or market research. Do not use the Hannah set in a campaign until an L&D buyer confirms it.
 3. **The personas are from 2023.** They do not mention AI. All AI problems come from the 2026 backlog and research.
 4. **Robin does not match the syllabus.** The sheet says Robin is “fairly new to product management”. This document follows the sheet: Robin is an associate or new product manager. The approved syllabus says “experienced product managers”. Make the two agree before the course is promoted.
