@@ -14,7 +14,7 @@ The course is not for every person in a role. It is for a person who already use
 
 | Persona | Role for this course | Fit | Evidence | What this persona buys |
 | --- | --- | --- | --- | --- |
-| **Robin**, product management contributor | Learner. Pays from a small budget or gets approval | Strong, if Robin already uses AI | Strong | A way to use AI on market evidence and stand behind the result |
+| **Robin**, product management contributor | Learner. An associate or new product manager. Pays from a small budget or gets approval | Strong, if Robin already uses AI | Strong | A way to use AI on market evidence and stand behind the result |
 | **Robert**, product management leader | Approves or sends a team. Can also attend | Strong | Strong | One research method that the whole team can repeat |
 | **Blake**, EVP Product or CPO | Sponsor. Does not attend | Partial | Thin | Priorities that trace back to market evidence |
 | **Hannah**, L&D partner | Validates the purchase. Does not attend | Weak | Thin | An advanced AI course with a clear level and visible work samples |
@@ -49,9 +49,9 @@ Capability Standards (proposed in the syllabus): 1.1 Market Problem Identificati
 
 ## Persona 1: Robin, product management contributor
 
-**Market segment:** Product managers who run or use market research and already use AI most weeks. They work in software, hardware, services or internal product teams.
+**Market segment:** Associate product managers and new product managers who already use AI most weeks. They run or use market research in software, hardware, services or internal product teams.
 
-**Fit:** Strong. A Robin who is new to AI starts with an entry workshop.
+**Fit:** Strong. Robin is new to product management, not new to AI. A Robin who is also new to AI starts with an entry workshop. A Robin with no market evidence yet uses the case company.
 
 ### Robin: positioning worksheet
 
@@ -222,7 +222,7 @@ The ideal solution tells me plainly who it’s for, who should not come, and whi
 
 ### Hannah: positioning statement (24 words)
 
-Advanced AI for Market Research gives experienced product people one day of practice on real work, with a named work sample from each lab.
+Advanced AI for Market Research gives your product people one day of practice on real work, with a named work sample from each lab.
 
 ### Hannah: product description (45 words)
 
@@ -266,7 +266,7 @@ Four records in the Pragmatic problem backlog match this course directly. They h
 
 Total score is evidence count times impact (1 to 5).
 
-| Record | Entries | Impact | Score | Personas tagged | Used for |
+| Record | Entries | Impact | Score | Tagged personas (of these four) | Used for |
 | --- | --- | --- | --- | --- | --- |
 | **Core to this course** |  |  |  |  |  |
 | [Product Decisions Made Without Market Evidence](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13134952334) | 50 | 5 | 250 | Robin, Robert | Robin, Robert, Blake |
@@ -274,11 +274,11 @@ Total score is evidence count times impact (1 to 5).
 | [Unsure How to Use AI Reliably for Requirements and Research](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13152686739) | 11 | 3 | 33 | Robin | Robin, Robert, Blake |
 | [Competitive Information Hard to Gather and Use](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13152701380) | 9 | 3 | 27 | None | Robin, Robert |
 | **Supporting** |  |  |  |  |  |
-| [Stakeholders Not Aligned on Direction](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13134943794) | 56 | 5 | 280 | Robin, Robert, Linda | Robin, Robert |
+| [Stakeholders Not Aligned on Direction](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13134943794) | 56 | 5 | 280 | Robin, Robert | Robin, Robert |
 | [Competing Priorities](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13134943793) | 23 | 5 | 115 | Robin, Robert | Robin |
 | [Roadmaps Driven by Requests Instead of Problems](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13134952335) | 15 | 5 | 75 | Robin, Robert | Robert, Blake |
 | [Anxiety About AI Changing the Role](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13134948852) | 14 | 3 | 42 | Robin | Robert, Blake |
-| [Content Doesn’t Match Experience Level or Industry](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13152686738) | 22 | Not set | Not set | Robin, Ahne | Hannah, guardrail 2 |
+| [Content Doesn’t Match Experience Level or Industry](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13152686738) | 22 | Not set | Not set | Robin | Hannah, guardrail 2 |
 | [Learners Can’t Apply Training After the Course](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13152686519) | 17 | Not set | Not set | Hannah | Hannah |
 | [Curriculum Doesn’t Keep Pace With AI](https://pragmaticinstitute.monday.com/boards/18432719123/pulses/13152700834) | 6 | Not set | Not set | None | Hannah |
 
@@ -337,8 +337,8 @@ New input on these points can change this document.
 1. **Blake has no tagged backlog record.** The set uses the 2023 persona and statements from other people. Two or three CPO interviews would close this gap.
 2. **Hannah has one tagged record.** It is about training transfer in general, not about AI or market research. Do not use the Hannah set in a campaign until an L&D buyer confirms it.
 3. **The personas are from 2023.** They do not mention AI. All AI problems come from the 2026 backlog and research.
-4. **Robin does not match the persona sheet fully.** The sheet says Robin is “fairly new to product management”. The approved syllabus is for experienced product managers. This document uses the syllabus.
-5. **Product marketers are not covered.** The syllabus names them as learners. Two Pragmatic personas, Ahne (contributor) and Linda (leader), represent them. Ahne is a better fit for modules 2 and 4 than Hannah is for any module.
+4. **Robin does not match the syllabus.** The sheet says Robin is “fairly new to product management”. This document follows the sheet: Robin is an associate or new product manager. The approved syllabus says “experienced product managers”. Make the two agree before the course is promoted.
+5. **Product marketers are not covered.** The syllabus names them as learners. This document covers four personas only and has no set for them.
 6. **The AI and competitive evidence leans on workshop attendees.** All 9 competitive entries and 8 of the 11 AI entries come from September 2026 workshop betas. These people had already chosen an AI class.
 7. **Much of the backlog comes from sales calls.** These people were already looking at training. They do not represent the full market.
 8. **No backlog record has a validation status yet.** Entry counts show frequency in Pragmatic’s channels, not proven demand for this course.
