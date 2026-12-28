@@ -283,23 +283,24 @@ TRANSITION: You start this run yourself. Here is why, and where a schedule fits.
 ### Slide 3.9: Who starts the weekly run?
 - Layout: Blank
 - Minutes: 1
-- On-slide text: Core path, all 4 platforms: you start the run when the export arrives. Schedule: stretch on the Claude card only. Not in this course: ChatGPT, Copilot, Gemini.
-- Visual intent: Two rows. Row 1: 4 platform logos with a hand icon ("you start it"). Row 2: Claude logo with a clock icon ("stretch"), the other 3 logos grayed. No setup screens.
-- Sources: `research/stretch-verification-2026-11.md` (2026-11-27): cl-sc-07 verified by doc (support article 13854387, 2026-11-18), test pending; cg-06 (a project task cannot read project files); mb-06 not verified; gm-07 not for Workspace accounts. Spec `stretch_scope.slides` (name the gap once)
+- On-slide text: In the lab: You start the run when the export arrives. Your schedule plan: When it runs. Which files it must reach. What you check. After class: Turn it on when your platform can reach your files.
+- Visual intent: Three tiles. Tile 1: a hand icon ("you start it"). Tile 2: a short checklist with 3 lines. Tile 3: a clock icon. No platform logos and no setup screens.
+- Sources: `research/stretch-verification-2026-11.md` (2026-11-27): cl-sc-07 verified by doc (support article 13854387, 2026-11-18), test pending; cg-06 (a project task cannot read project files); mb-06 not verified; gm-07 not for Workspace accounts. Section 6 of the same file (vendor pages read 2026-12-28). Spec `stretch_scope.schedule_plan`
 
 Notes:
 ```
-POINT: You start the weekly run, and a schedule is a stretch only where the course verified it.
+POINT: You start the run in the lab, and you leave with a plan to put it on a schedule.
 Talk Track:
 In this lab you start each run by hand.
 A schedule with no new input does nothing. With no connectors, the new export has to reach the agent somehow. Today, you bring it.
 On Monday, you can also run it by hand when the export lands. That is still rung 2.
-A schedule is a stretch step on the Claude card only. It uses Claude Cowork scheduled tasks, on paid plans.
-The course team has checked the vendor doc. A hands-on test is still open, and the card says so.
-ChatGPT can schedule tasks, but a task in a project cannot read the project's files. So no tag list, no backlog.
-Copilot's agent builder schedule has no Microsoft doc we can check yet. Gemini's schedule for skills works on personal accounts only.
-So those three cards stay on the core path.
-[DO NOT SHOW SETUP SCREENS FOR ANY PLATFORM. THE CLAUDE CARD HAS THE STEPS]
+All four platforms now have scheduled tasks. Expect them to get easier each quarter.
+What differs is what a scheduled task can reach. Can it open your tag list? Can it open your saved backlog?
+So write the plan now. Three lines. When does the agent run? Which files must it reach? What do you check after each run?
+The third line matters most. A schedule starts the run. It does not check the run. You still read the flag report and audit a sample.
+When your platform can reach your files, turn the plan on.
+[IF ASKED: "Can my platform do it today?"] Your step card names the limit today. The Claude card also has setup steps. The course team has not tested them yet.
+[DO NOT SHOW SETUP SCREENS FOR ANY PLATFORM]
 TRANSITION: Here is your lab.
 ```
 
@@ -555,7 +556,8 @@ Notes: No file in the answer? Check that **Code execution and file creation** (o
 
 **Stretch (only where verified):**
 - Survey wave (all platforms, after step 6 only). Send `m3-stretch-survey-wave.csv` with the prompt "Add this survey wave as a source. Code the open-text answers. Set them next to the closed answers, by segment."
-- Schedule (Claude only). Paid plan and Claude Desktop. Vendor doc checked 2026-11-27. Not yet tested by the course team.
+- Schedule plan (all platforms). Write 3 lines for your agent: when it runs, which files it must reach, and what you check after each run.
+- Schedule setup (Claude only). Paid plan. This setup uses a folder on your computer, so it needs Claude Desktop. Vendor doc checked 2026-12-28. Not yet tested by the course team.
   1. In Cowork, select **+** next to **Projects**, then **Import from project**.
   2. Pick "Market Evidence Agent", choose a folder on your computer, and select **Create**.
   3. Save next week's feedback export in that folder.
@@ -593,7 +595,7 @@ Notes: **Project settings** is in the **•••** menu of the project. No file
 
 **Stretch (only where verified):**
 - Survey wave: same as the Claude card, after step 6 only.
-- The schedule stretch step is not available on this platform in this course. A scheduled task in a project cannot read project files.
+- Schedule plan: same 3 lines as the Claude card. Limit today: a scheduled task in a project cannot read the project's files (checked 2026-12-28). Start the run yourself for now.
 
 ### Card: Copilot agent builder
 Build and save your own agent. Share your screen only when someone is stuck.
@@ -631,7 +633,7 @@ If the instructions do not fit, keep only `brief-v3.txt` in **Instructions**. Pa
 
 **Stretch (only where verified):**
 - Survey wave: same as the Claude card, after step 6 only. Upload the file, or paste the text.
-- The schedule and second-agent stretch steps are not available on this platform in this course.
+- Schedule plan: same 3 lines as the Claude card. Limit today: Copilot can schedule a prompt, but not an agent from agent builder (checked 2026-12-28). Start the run yourself for now.
 
 ### Card: Gemini
 Build and save your own agent. Share your screen only when someone is stuck.
@@ -661,7 +663,7 @@ Notes: Type **/** (or **@**) in the chat and pick your skill from the list. If a
 
 **Stretch (only where verified):**
 - Survey wave: same as the Claude card, after step 6 only.
-- The schedule and second-agent stretch steps are not available on this platform in this course.
+- Schedule plan: same 3 lines as the Claude card. Limit today: a scheduled task can use a skill on personal accounts only, not on work accounts (checked 2026-12-28). Start the run yourself for now.
 
 ## 6. Debrief
 
@@ -695,7 +697,7 @@ Rename the new file `problem-backlog` before you add it. Use the debrief rerun, 
 | Timing | Lab 28 minutes. Debrief 8 (rerun 3, reveal 2, check sample shown 1, Monday 1, log save 1). Lab brief before it: 3 minutes (2 short slides; full steps on the step cards in the workbook). Same in full day and half days. Check sample after class: about 5 minutes |
 | Setup (Zoom) | Breakout rooms by platform (Claude, ChatGPT, Copilot, Gemini), 3 to 5 learners each. Learners keep their own screen. Share only when stuck. Instructor visits rooms in turn, Copilot first |
 | Setup (in person) | Tables by platform, 3 to 5 learners. One laptop per learner. Instructor walks the tables, Copilot first |
-| Steps per platform | See section 5 (4 cards with the same 6 core steps and the same debrief rerun). No fast-start card. Stretch: survey wave on all 4 cards (after step 6). Schedule on the Claude card only (not yet tested by the course team) |
+| Steps per platform | See section 5 (4 cards with the same 6 core steps and the same debrief rerun). No fast-start card. Stretch: survey wave (after step 6) and schedule plan on all 4 cards. Schedule setup on the Claude card only (not yet tested by the course team) |
 | Materials | `kit/lab-3/` (job card, tag list, Copilot fallback text, record sheet, README). Case files `m3-feedback-week-1.csv`, `m3-feedback-week-2.csv`, `m3-check-sample.md`, `m3-stretch-survey-wave.csv` (stretch). `modules/m2/kit/kit-m3/` to rebuild before the lab. `kit/kit-m4/` for catch-up after. Instructor only: `case/planted-errors.md`, `case/expected-results.md`, saved demo output, saved check sample result from the tuned project |
 | Success criteria | The week 2 what changed summary is complete and counted by unique account. Each flag has the learner's decision. 10 items and the "no fit" group audited. A "no fit" rule added to the brief. After class: the check sample passes the 5-item pass condition |
 | Debrief questions | Which problems move up or down in your backlog, and which need discovery? Which check or audit found the error? What was in your "no fit" group? What makes an agent say "no fit"? |

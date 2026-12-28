@@ -604,7 +604,7 @@ Notes: No file in the answer? Check that **Code execution and file creation** (o
   6. In a new chat in the second project, send the driver log file with "Run the alternatives map job".
   Pass: each map entry links to a deal ID or interview ID.
   Note: the second project sees only the file you send. That file is the hand-off. It has no interviews, CRM export or backlog. So your rule 4 interview check runs in the first project, and the map has no backlog links. Do not save the first project's driver log back to your agent. The win/loss job recounts its match rates.
-- The schedule stretch step is not on this card in module 4.
+- Schedule plan: see your module 3 card. Add this job to your plan.
 
 ### Card: ChatGPT
 Build and save your own agent. Share your screen only when someone is stuck.
@@ -641,7 +641,7 @@ Notes: **Project settings** is in the **•••** menu of the project. No file
   5. Download that driver log file. No file? Copy the driver log table into a text file.
   6. In a new chat in the second project, attach the file with **+**, then **Add photos & files**. Send "Run the alternatives map job".
   Pass and note: same as the Claude card.
-- The schedule stretch step is not available on this platform in this course. A scheduled task in a project cannot read project files.
+- Schedule plan: see your module 3 card. Add this job to your plan.
 
 ### Card: Copilot agent builder
 Build and save your own agent. Share your screen only when someone is stuck.
@@ -678,7 +678,8 @@ The fallback agent does one job at a time. Keep the map and the driver log from 
 **Done early:** Same as the Claude card.
 
 **Stretch:**
-- The schedule and second-agent stretch steps are not available on this platform in this course.
+- Schedule plan: see your module 3 card. Add this job to your plan.
+- The second-agent stretch step is not available on this platform in this course.
 
 ### Card: Gemini
 Build and save your own agent. Share your screen only when someone is stuck.
@@ -707,7 +708,8 @@ Notes: Type **/** (or **@**) in the chat and pick your skill from the list. If a
 **Done early:** Same as the Claude card.
 
 **Stretch:**
-- The schedule and second-agent stretch steps are not available on this platform in this course.
+- Schedule plan: see your module 3 card. Add this job to your plan.
+- The second-agent stretch step is not available on this platform in this course.
 
 ## 6. Debrief
 

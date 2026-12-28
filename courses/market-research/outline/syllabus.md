@@ -143,7 +143,7 @@ Minutes show the one-day format first, then the two-half-day format where it dif
 - **Lab:** Add the weekly feedback job. Run week 1, then week 2. Read only the flag report and a sample. Decide which problems move up or down the backlog.
 - **Your input:** One or two weeks of feedback items with personal data removed, or the case feedback exports.
 - **Learner evidence:** Your flag report decisions for week 2, your audit findings and the "no fit" rule in your brief.
-- **Stretch:** Add a survey wave as a source for the evidence profile. Set a weekly schedule (Claude only, paid plan and desktop app).
+- **Stretch:** Add a survey wave as a source for the evidence profile. Write a schedule plan for the weekly run. The Claude card also shows the setup (paid plan).
 
 ### Module 4. First hand-off: the alternatives map from your own deals (55 minutes)
 
@@ -235,7 +235,7 @@ You get a platform readiness checklist before class. Run it. It takes a few minu
 | Microsoft Copilot | An agent in Copilot agent builder | Permission to create agents in agent builder. A Microsoft 365 Copilot license or pay-as-you-go billing for knowledge files. Not GCC. Learners with Copilot Chat only use a reduced path that runs one job at a time |
 | Gemini | A Gemini skill with instructions and files | The Gemini app on a personal or Workspace account |
 
-The core lab steps are the same on all four platforms. Some stretch steps (a scheduled run, a second agent) are only on the step cards of platforms that support them. Copilot Studio, Power Automate and Google Antigravity are not used in this course.
+The core lab steps are the same on all four platforms. All four platforms have scheduled tasks. What they can reach differs and changes often, so in the labs you start each run yourself. Some stretch steps (a second agent, the setup of a scheduled run) are only on the step cards of platforms that support them. Copilot Studio, Power Automate and Google Antigravity are not used in this course.
 
 Also bring:
 

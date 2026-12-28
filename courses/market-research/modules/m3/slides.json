@@ -116,19 +116,19 @@
    "highlight": "starts",
    "tiles": [
     {
-     "head": "Core path, all 4 platforms",
+     "head": "In the lab",
      "text": "You start the run when the export arrives."
     },
     {
-     "head": "Schedule",
-     "text": "Stretch on the Claude card only."
+     "head": "Your schedule plan",
+     "text": "When it runs. Which files it must reach. What you check."
     },
     {
-     "head": "Not in this course",
-     "text": "ChatGPT, Copilot, Gemini."
+     "head": "After class",
+     "text": "Turn it on when your platform can reach your files."
     }
    ],
-   "visual_todo": "Tile 1: 4 platform logos with a hand icon. Tile 2: Claude logo with a clock icon. Tile 3: the other 3 logos grayed. No setup screens."
+   "visual_todo": "Tile 1: hand icon. Tile 2: short checklist with 3 lines. Tile 3: clock icon. No platform logos. No setup screens."
   },
   {
    "id": "3.10",

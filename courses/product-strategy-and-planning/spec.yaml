@@ -127,7 +127,10 @@ learner_profile:
     core_path: The same on all 4 platforms in every lab
     stretch_rule: Stretch steps only on the step cards of platforms whose features Stage 3 verifies with a dated vendor doc and a test
     live_search: Market size refresh by live search is stretch on Claude, ChatGPT and Copilot only (decision f4). One link per number
-    schedule: Stretch only, where verified (cl-sc-07, cg-06, mb-06, gm-07 are not verified). New slides; not the CAW-AI setup slide
+    schedule: >-
+      A schedule plan is a stretch step on all 4 module 5 cards. Schedule plan, 3 lines: when the agent runs, which files it must reach, what the PM checks after each run. No setup steps until a platform is
+      verified. Assume that scheduled agent runs get easier. Check the 4 platforms each month. New slides; not the CAW-AI
+      setup slide (Dan yes 2026-12-28)
     out_of_scope_at_launch: [Copilot Studio, Power Automate, Google Antigravity]
   data_access_limits:
     - The core path of every lab needs no connectors. Learners upload or paste files
@@ -276,7 +279,7 @@ autonomy_ladder:   # decision 35. Climbs across the day
       meaning: >-
         The agent updates a living record (the assumption register) when new evidence arrives, at the PM's own cadence
         (often each quarter). The PM reads the "what changed" note and the flag report, not each assumption. The update
-        changes evidence and values. It changes no priority. Schedule or file trigger is stretch only
+        changes evidence and values. It changes no priority. The PM starts the update by hand
       modules: [3]
     - rung: 3
       name: Hand-off between jobs
@@ -294,8 +297,8 @@ autonomy_ladder:   # decision 35. Climbs across the day
       name: Monthly run across jobs
       meaning: >-
         The agent runs each month on new exports and reads other jobs' records (module 3 baseline, module 1 OKRs). The
-        PM reads only the flag report and audits 2 measures. The run measures results. It changes no priority. Schedule
-        is stretch only
+        PM reads only the flag report and audits 2 measures. The run measures results. It changes no priority. The
+        PM starts it by hand. A schedule plan is stretch
       modules: [5]
 
 planted_error_fade:   # house rule 13, decision 34
@@ -917,7 +920,7 @@ modules:
         own_work: Two months of metric exports for one product or initiative, plus its business case measures or OKRs, aggregated, with no customer or patient data
         fallback_case: "Larkspan: outcome sheet (knowledge); business case baseline and OKRs (in the agent); m5-metrics-oct and m5-metrics-nov (run); m5-check-sample (check)"
       stretch:
-        - None. No schedule is verified (checked 2026-12-08). No card step, no slide
+        - Schedule plan for the monthly run, all 4 cards. Turn it on after class if the platform can reach the files. No setup steps (Dan yes 2026-12-28)
       connector_lane:   # Gate 2 late items 13 and 14. Labs 3 to 5 only. Not one of the 6 steps. Not needed for the pass condition
         card: Optional connector lane, a separate card after the data check card. Outside the 6 steps
         what: The learner reads the input from a connected source instead of an upload, or sends the output to a connected tool. Same quality checks and hand-off rules apply
@@ -948,8 +951,8 @@ modules:
     catch_up_kit: kit-m5 (start); kit-final (complete agent, take home)
     registry_guard: >-
       Focus teaches success measures; Build teaches the metrics story; MKT-2026 teaches marketing metrics. This lab
-      starts after measures exist: monthly tracking against the business case with checks and an audit. Schedule is
-      stretch with new slides (CAW-AI overlap)
+      starts after measures exist: monthly tracking against the business case with checks and an audit. The schedule
+      plan is stretch, with no setup slide (CAW-AI overlap)
     talk_track_slots:
       why_this_matters: Most reviews report what shipped. The business case promised an outcome
       story_slot: Optional. An executive team that celebrated a launch while the outcome measure did not move. Told as a story heard from executives

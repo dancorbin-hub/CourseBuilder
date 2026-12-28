@@ -48,6 +48,7 @@ Dan answers in the Gate 2 doc. Apply to repo files only after Dan's full set of 
 | P-1 | Audience line for product managers | "Yes, new or experienced" (decision card). New line: "Product managers, new or experienced, who already use AI and work with quarterly reviews, requests, business cases, roadmaps or outcome reviews" | Final | 2026-12-28 | Reason: persona Robin is an associate or new PM, same as Market Research P-1. Applied to syllabus and spec. The Pragmatic review of the syllabus is still open |
 | P-2 | Course title (OI-02, SP-1) | "Assume we are not going to change the title of the planning course." | Final unless Dan reopens it | 2026-12-28 | The title question to Pragmatic is dropped. The line that explains "planning" stays in the syllabus |
 | P-3 | Syllabus review, rows SP-2 to SP-15, B-1 and B-2 | "Apply all recommended updates" (decision card) | Final | 2026-12-28 | Review doc: https://claude.ai/artifact/NTMMfMkuMHPmGmznnpGxU6. Applied to syllabus and spec. The Google Sheets for modules 3 and 5, and link access for all three, are still to do |
+| P-4 | Scheduled agent runs | "Schedule plan on all four platforms" (decision card) | Final | 2026-12-28 | The monthly run starts by hand in the lab. All 4 module 5 cards carry a schedule plan as stretch. Evidence: Market Research `research/stretch-verification-2026-11.md` section 6 |
 
 ### Gate 3 answers that P-3 also gives
 
@@ -62,6 +63,18 @@ These answers cover only the questions below. Modules 2 to 5 stay in review. App
 | 3 | Change 2. Projected share | Yes: share of evaluations |
 | 4 | 7. Second-agent stretch | A: keep on Claude and ChatGPT, after class, marked "not yet tested" |
 | 5 | 2. Google Sheet for outcomes | A: make it before the card test |
-| 5 | 4. Monthly schedule stretch | A: none at launch |
+| 5 | 4. Monthly schedule stretch | Changed by P-4: a schedule plan on all 4 cards |
 | 5 | 5. "No change" value | A: one rule line holds all three values |
 | 5 | 12. "Few teams" claim | A: "results are not compared" |
+
+### Module 5 text for P-4
+
+Apply this text to `modules/m5/module.md` in pull request 18.
+
+| Where | New text |
+| --- | --- |
+| Slide 5.6 talk track, "Can it run itself each month?" | All four platforms have scheduled tasks. What differs is what a scheduled task can reach. For now, run it by hand on the first workday of the month. Write your schedule plan, and turn it on when your platform can reach your files. |
+| Claude card stretch | Schedule plan. Write 3 lines for your agent: when it runs, which files it must reach, and what you check after each run. Scheduled tasks need a paid plan. The course team has not tested this run yet. |
+| ChatGPT card stretch | Schedule plan: same 3 lines as the Claude card. Limit today: a scheduled task in a project cannot read the project's files (checked 2026-12-28). |
+| Copilot card stretch | Schedule plan: same 3 lines as the Claude card. Limit today: Copilot can schedule a prompt, but not an agent from agent builder (checked 2026-12-28). |
+| Gemini card stretch | Schedule plan: same 3 lines as the Claude card. Limit today: a scheduled task can use a skill on personal accounts only (checked 2026-12-28). |
