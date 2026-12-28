@@ -134,7 +134,7 @@ It uses AI for the volume and keeps my people responsible for the judgment, with
 
 ### Robert: positioning statement (24 words)
 
-Advanced AI for Market Research gives your product managers one way to build a problem backlog and confidently answer your questions with market evidence.
+Advanced AI for Market Research teaches your product managers to gather more market evidence with AI, decide what matters, and confidently answer your questions.
 
 ### Robert: product description (46 words)
 
