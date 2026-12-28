@@ -47,7 +47,7 @@ course:
     business is trying to do. The agent gathers and organizes. You bring the context and make the call.
     (Dan, Gate 2 comment, 2026-11-22.)
   themes:
-    - There is no magic number. The agent reports the evidence and proposes a ranking. The PM decides the order.
+    - The agent proposes. The PM decides the order. The agent reports the evidence and proposes a ranking. (Syllabus words changed from 'There is no magic number', Dan yes 2026-12-28, MR-8. Slide 1.14 keeps the phrase, because it gives the context)
     - Be great at product management before you are great at AI.
     - Win/loss is the data most teams do not get. Module 2 shows what it reveals (module 2 highlight, not a course theme).
 
@@ -71,8 +71,8 @@ course_objectives:
       decision with sourced evidence, not a count alone
 
 learner_profile:
-  audience: Product managers, new or experienced, who already use AI and work with market research. Also product marketers and product leaders who act on buyer, deal and feedback evidence
-  prerequisites: None. Familiarity with building agents or skills is recommended. Lab 1 has a fast-start card per platform
+  audience: Product managers, new or experienced, who already use AI and work with market research. Also product marketers and product leaders who act on buyer, deal and feedback evidence, and product executives who want to see how their teams work with AI now
+  prerequisites: None. No Pragmatic core course is a prerequisite. People who are new to AI take an entry AI workshop first. Familiarity with building agents or skills is recommended. Lab 1 has a fast-start card per platform
   readiness_checklist: >-
     Learners get a platform readiness checklist before class (decision 44). It is a checklist they run, not a survey.
     It checks the platform minimums below, agent creation permission (Copilot), code execution (Claude) and one test upload.
@@ -425,7 +425,7 @@ modules:
         fallback_case: "Larkspan: m1-code-book.md (knowledge), m1-interviews-batch-1.md and m1-interviews-batch-2.md (run), m1-check-sample.md (check)"
       stretch:
         - Screen the next round of applicants against the study criteria and hand only edge cases to the PM (row 05 fold; see OI-04)
-        - Turn the job into a custom skill (Claude all plans, ChatGPT business plans, Gemini)
+        - Turn the job into a custom skill (Claude card only, all plans)
       planted_error:
         error: >-
           One vocal buyer ranks near the top. Interview I-104 (problem P05) gives 3 real quotes in 1 interview, and
@@ -457,8 +457,8 @@ modules:
     catch_up_kit: kit-m1-template (start); kit-m2 (end state)
     registry_guard: >-
       PDW-AI teaches one-pass synthesis and the quote check. Refer to them as known. No slides on them. PDW-AI and
-      Foundations teach urgency, pervasiveness and willingness to pay, and PDW-AI uses a planted outlier. Refer to
-      the three tests as known. New slides only on how the agent reports them in the evidence profile and how the
+      Foundations teach urgency, pervasiveness and willingness to pay, and PDW-AI uses a planted outlier. They are
+      not prerequisites, so explain the three tests briefly at first use (MR-2, Dan yes 2026-12-28). New slides only on how the agent reports them in the evidence profile and how the
       manager audits that report (critic S8). Time goes to
       batches, the backlog over time, the evidence profile, the flag report, the audit and tuning. AI Agents course
       boundaries and guardrails are referred to, with new slides only (decision 33). Not CAW-AI buyer voice watch.

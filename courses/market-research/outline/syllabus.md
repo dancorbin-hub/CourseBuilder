@@ -1,6 +1,6 @@
 # Advanced AI for Market Research
 
-Syllabus and course outline. Draft for Pragmatic review, 2026-11-22.
+Syllabus and course outline. Approved by Pragmatic 2026-11-26. Updated 2026-12-28.
 
 ## Course promise
 
@@ -22,9 +22,12 @@ After this course, you can build and manage one AI agent that turns your intervi
 
 - Product managers, new or experienced, who already use AI and work with market research.
 - Product marketers and product leaders who act on buyer, deal and feedback evidence.
+- Product executives who want to see how their teams work with AI now.
 - PMs in software, hardware, services and internal platform teams.
 
 This course is not an introduction to AI prompts. It does not teach persona creation, market definition or market sizing.
+
+No Pragmatic core course is a prerequisite. If you are new to AI, take an entry AI workshop first.
 
 ## What you learn to do
 
@@ -42,7 +45,7 @@ You become the **agent manager**. The agent does the routine research work. You 
 
 **Ideas that run through the day:**
 
-- **There is no magic number.** The agent reports the evidence and proposes a ranking. You decide the order.
+- **The agent proposes. You decide the order.** The agent reports the evidence and proposes a ranking. You weigh it and set the order.
 - **Be great at product management before you are great at AI.**
 - **Win/loss is the data most teams do not get.** Module 2 shows what it reveals.
 
@@ -71,7 +74,7 @@ By the end of the course, you can:
 | Willingness to pay clues | Signs that buyers spend money or effort on the problem |
 | Source dates | When each piece of evidence was collected |
 
-You know urgency, pervasiveness and willingness to pay from Pragmatic Foundations and Product Discovery with AI. In this course the agent reports them, and you check its report.
+The course explains urgency, pervasiveness and willingness to pay when it first uses them. The agent reports them, and you check its report.
 
 The agent also states facts such as "single source" (one interview, however many quotes) and "one segment only". These are facts, not verdicts. The problem stays in the backlog, so you can track it over time. The agent proposes a ranking with a reason for each problem. You decide the order, what is a pattern and what goes to validation. Priority is relative: you judge each problem against the others.
 
@@ -110,7 +113,7 @@ Minutes show the one-day format first, then the two-half-day format where it dif
 - **Lab:** Build the agent. Run two batches of interviews. Read the evidence profiles and the proposed ranking. Audit, tune and rerun. A fast-start card per platform helps learners who are new to the builders.
 - **Your input:** 5 to 15 of your own interview notes or transcripts, or the case interviews.
 - **Learner evidence:** Your tuned brief (with one new flag rule), your flag report decisions, your audit findings for 3 problems and your order of the top problems by segment.
-- **Stretch:** Screen the next round of study applicants and hand only edge cases to the PM. Turn the job into a custom skill.
+- **Stretch:** Screen the next round of study applicants and hand only edge cases to the PM. Turn the job into a custom skill (Claude only).
 
 ### Module 2. Win/loss and the match rate (70 minutes; 75 in half days)
 
@@ -140,7 +143,7 @@ Minutes show the one-day format first, then the two-half-day format where it dif
 - **Lab:** Add the weekly feedback job. Run week 1, then week 2. Read only the flag report and a sample. Decide which problems move up or down the backlog.
 - **Your input:** One or two weeks of feedback items with personal data removed, or the case feedback exports.
 - **Learner evidence:** Your flag report decisions for week 2, your audit findings and the "no fit" rule in your brief.
-- **Stretch:** Add a survey wave as a source for the evidence profile. Set a schedule or a file trigger, on the platforms whose step card includes this step.
+- **Stretch:** Add a survey wave as a source for the evidence profile. Set a weekly schedule (Claude only, paid plan and desktop app).
 
 ### Module 4. First hand-off: the alternatives map from your own deals (55 minutes)
 
@@ -156,7 +159,7 @@ Minutes show the one-day format first, then the two-half-day format where it dif
 - **Lab:** Add the map job. Write the hand-off rule from the win/loss job. Run, audit and fix the rule.
 - **Your input:** Your module 2 driver log or a deal export with a competitor field, or the case evidence pack.
 - **Learner evidence:** Your hand-off rule as written and as fixed, your audit findings for 3 traced entries, and the alternative to beat in one segment with its evidence.
-- **Stretch:** Build the map job as a second agent that reads the first agent's output, on the platforms whose step card includes this step.
+- **Stretch:** After class, on Claude or ChatGPT: build the map job as a second agent. You pass it the first agent's output file.
 
 ### Module 5. The agent answers stakeholders, and you stay accountable (65 minutes; 60 in half days)
 
@@ -172,6 +175,7 @@ Minutes show the one-day format first, then the two-half-day format where it dif
 - **Lab:** Add the answer job. Set an age limit and hand-off rules. Ask it three stakeholder questions, including one from an internal platform team. Open the citations before anything goes out. In the debrief, fix the brief and ask one more question to check it.
 - **Your input:** Your logs from this course plus one or two past study reports, or the case reports.
 - **Learner evidence:** Your send, change or hold decisions, your audit findings for one cited answer, your hand-off rules, and your order and validation decisions by segment.
+- **Stretch:** Plan how to share the agent with a stakeholder. On Claude (Team or Enterprise) and ChatGPT, share it after class.
 
 ## Agendas
 

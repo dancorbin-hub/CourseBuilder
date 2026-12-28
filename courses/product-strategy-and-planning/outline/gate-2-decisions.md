@@ -40,3 +40,28 @@ Dan answers in the Gate 2 doc. Apply to repo files only after Dan's full set of 
 | 16 | Funding scenario stretch stays in module 1 (Dan, 2026-11-26). O1 closed. | Planner marks O1 closed in packet and spec. |
 
 | 17 | Market Research case moves to 2027 later (option B, Dan 2026-11-27): shift before module 2, module 1 stays as approved, one quick re-render at the end. Real stats and sources stay 2026. Only the Larkspan case is set in 2027. | Market Research thread owns the shift. Do not edit the MR case from this thread. |
+
+## Changes after Gate 2
+
+| # | Decision | Dan chose | Status | Date | Note |
+| --- | --- | --- | --- | --- | --- |
+| P-1 | Audience line for product managers | "Yes, new or experienced" (decision card). New line: "Product managers, new or experienced, who already use AI and work with quarterly reviews, requests, business cases, roadmaps or outcome reviews" | Final | 2026-12-28 | Reason: persona Robin is an associate or new PM, same as Market Research P-1. Applied to syllabus and spec. The Pragmatic review of the syllabus is still open |
+| P-2 | Course title (OI-02, SP-1) | "Assume we are not going to change the title of the planning course." | Final unless Dan reopens it | 2026-12-28 | The title question to Pragmatic is dropped. The line that explains "planning" stays in the syllabus |
+| P-3 | Syllabus review, rows SP-2 to SP-15, B-1 and B-2 | "Apply all recommended updates" (decision card) | Final | 2026-12-28 | Review doc: https://claude.ai/artifact/NTMMfMkuMHPmGmznnpGxU6. Applied to syllabus and spec. The Google Sheets for modules 3 and 5, and link access for all three, are still to do |
+
+### Gate 3 answers that P-3 also gives
+
+These answers cover only the questions below. Modules 2 to 5 stay in review. Apply them to the module files in pull request 18.
+
+| Module | Question | Answer |
+| --- | --- | --- |
+| 2 | 4. Worked example | A: PB-01 leads, PB-02 is second |
+| 2 | 6. Intake form stretch | A: remove it |
+| 2 | 14. Data safety line on logs | A: "The log stays in the agent's knowledge and feeds every run" |
+| 3 | 3. Google Sheet for the business case | A: make it before the card test |
+| 3 | Change 2. Projected share | Yes: share of evaluations |
+| 4 | 7. Second-agent stretch | A: keep on Claude and ChatGPT, after class, marked "not yet tested" |
+| 5 | 2. Google Sheet for outcomes | A: make it before the card test |
+| 5 | 4. Monthly schedule stretch | A: none at launch |
+| 5 | 5. "No change" value | A: one rule line holds all three values |
+| 5 | 12. "Few teams" claim | A: "results are not compared" |
