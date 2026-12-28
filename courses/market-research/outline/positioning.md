@@ -224,9 +224,9 @@ The ideal solution tells me plainly who it’s for, who should not come, and whi
 
 Advanced AI for Market Research gives your product people one day of practice on real work, with a named work sample from each lab.
 
-### Hannah: product description (45 words)
+### Hannah: product description (42 words)
 
-This one-day advanced course is for product people who already use AI. More than half of the time is hands-on. Learners use their own work or a practice company. Each lab names the work sample that a learner produces, and the Pragmatic skills it practices.
+This one-day advanced course is for product people who already use AI. At least half is hands-on. Learners use their own work or a practice company. Each lab names the work sample that a learner produces, and the Pragmatic skills it practices.
 
 ### Hannah: problem-oriented capabilities
 
