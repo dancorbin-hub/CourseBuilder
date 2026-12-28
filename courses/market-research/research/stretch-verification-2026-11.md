@@ -97,3 +97,14 @@ Dan: "all platforms now allow some sort of scheduled task. We have to assume goi
 | Gemini | A schedule can use a skill on personal accounts only. Work accounts can have scheduled actions. That page does not mention skills or files | https://support.google.com/gemini/answer/17094710?hl=en ; https://support.google.com/gemini/answer/16316416?hl=en |
 
 This section replaces the module 3 card text in section 4. All 4 cards now carry a schedule plan. Check the 4 platforms each month.
+
+## 7. Step card screen recheck, 2026-12-28
+
+Vendor help pages were read. The live screens were not opened. Full report: https://claude.ai/artifact/S9oQ8TBivL6mjiukYMucYk. Dan yes: "Fix modules 1 to 4" (decision card, 2026-12-28).
+
+| Platform | Result |
+| --- | --- |
+| Claude | A new version of projects (beta) is one conversation with threads. It starts to turn on by default for Team plans from 2026-12-17. The labs use classic projects. Learners turn off **Project coordinator** when they create a project |
+| ChatGPT | Names match |
+| Copilot | Names match. The build page says **Skip to configure**. The knowledge page says **Skip**. The card test must confirm the label |
+| Gemini | Names match. Google's pages still disagree about skills on work accounts. Test with a work account |

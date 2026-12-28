@@ -27,3 +27,7 @@ Dan answered in the Gate 3 doc on 2026-11-26: "I agree with all of these" (the r
 Module 1 stays in review until Dan's card test on 4 platforms and his approval.
 
 Gate 3 outcome (2026-11-26): Dan approved module 1 content before the card test (decision card). Card test stays open.
+
+## Platform recheck fixes (2026-12-28)
+
+Dan chose "Fix modules 1 to 4" on the decision card. The Claude cards now tell learners how to create a classic project. All check dates are 2026-12-28. Evidence: `research/stretch-verification-2026-11.md` section 7.

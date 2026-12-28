@@ -532,7 +532,7 @@ All four cards have the same 6 core steps. The "Saves" line at the top of each c
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Market Evidence Agent" from module 2. Lost or behind? Rebuild it from `kit-m3` first.
 - Saves: **Save instructions** saves the instructions. Files save when you add them. Chats save as you go.
-- Check date and vendor doc: 2026-11-27 (module 2 verifier reopened both docs; same screen names as module 2). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, page metadata 2026-11-06, platform matrix cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, page metadata 2026-11-24, cl-ui-10). Stretch: "Schedule recurring tasks in Claude Cowork" (https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork, page metadata 2026-11-18, cl-sc-07) and "Organize your tasks with projects in Claude Cowork" (https://support.claude.com/en/articles/14116274-organize-your-tasks-in-claude-cowork, page metadata 2026-11-12). Both seen 2026-11-27.
+- Check date and vendor doc: 2026-12-28. Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, platform matrix cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, cl-ui-10). Stretch: "Schedule recurring tasks in Claude Cowork" (https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork, cl-sc-07) and "Organize your tasks with projects in Claude Cowork" (https://support.claude.com/en/articles/14116274-organize-your-tasks-in-claude-cowork).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -546,7 +546,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 
 **Debrief rerun:** In a new chat, send both exports with the prompt "Run the weekly feedback job".
 
-Notes: No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. Your project opens as one conversation with a Library? Tell the instructor.
+Notes: No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. Your project opens as one conversation with threads? Create a classic project: select **+ New Project** and turn off **Project coordinator**. Then rebuild from your kit.
 
 **Start here with sample data:** Add: `job-card-weekly-feedback.md`, `tag-list.md`. Week 1: `m3-feedback-week-1.csv`. Week 2: `m3-feedback-week-2.csv`. Own work: replace `tag-list` with your problem codes and a definition for each. Use one or two weeks of feedback with personal data removed.
 
@@ -558,12 +558,13 @@ Notes: No file in the answer? Check that **Code execution and file creation** (o
 - Survey wave (all platforms, after step 6 only). Send `m3-stretch-survey-wave.csv` with the prompt "Add this survey wave as a source. Code the open-text answers. Set them next to the closed answers, by segment."
 - Schedule plan (all platforms). Write 3 lines for your agent: when it runs, which files it must reach, and what you check after each run.
 - Schedule setup (Claude only). Paid plan. This setup uses a folder on your computer, so it needs Claude Desktop. Vendor doc checked 2026-12-28. Not yet tested by the course team.
-  1. In Cowork, select **+** next to **Projects**, then **Import from project**.
-  2. Pick "Market Evidence Agent", choose a folder on your computer, and select **Create**.
+  1. In Cowork, select **+** or **New** next to **Projects**, then **Import from project**.
+  2. Pick "Market Evidence Agent", name the project, choose a folder on your computer, and select **Create**.
   3. Save next week's feedback export in that folder.
   4. In the project's **Scheduled tasks**, select **New task**, then **Set up manually**.
   5. Fill in a name, the prompt "Run the weekly feedback job on the newest export", **Weekly** and that folder.
   6. Keep the default approval mode. Select **Save**.
+  New look? Open your library, then the **Projects** tab.
   No **New task** in the project? Select **Scheduled** in the left sidebar, then **New task**. Pick the project folder.
   With a folder, the task runs only while your computer is awake and Claude Desktop is open. Your company must allow Cowork and Computer access. Use no connectors. Your screens look different (new Claude experience)? Stop the stretch and tell the instructor.
 
@@ -571,7 +572,7 @@ Notes: No file in the answer? Check that **Code execution and file creation** (o
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Market Evidence Agent" from module 2. Plan: Go or Plus or higher. Lost or behind? Rebuild it from `kit-m3` first.
 - Saves: As you go.
-- Check date and vendor doc: 2026-11-27 (module 2 verifier reopened the doc; same screen names as module 2). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, "Updated: 3 days ago" when seen 2026-11-27, platform matrix cg-ui-09). Schedule line: "Scheduled tasks in ChatGPT" (https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt, cg-06, seen 2026-11-27).
+- Check date and vendor doc: 2026-12-28. OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, no exact page date, platform matrix cg-ui-09). Schedule line: "Scheduled tasks in ChatGPT" (https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt, cg-06).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -601,7 +602,7 @@ Notes: **Project settings** is in the **•••** menu of the project. No file
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the agent "Market Evidence Agent" from module 2. To open it: **All agents**, then **...** next to it, then **Edit**. Lost or behind? Rebuild it from `kit-m3` first.
 - Saves: **Update** after each change.
-- Check date and vendor doc: 2026-11-27 (module 2 verifier reopened all docs; same screen names as module 2). Microsoft Learn, "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, "Last updated on 2026-11-16", mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, "Last updated on 2026-11-16", mb-ui-13). Microsoft Support, "Add content to Microsoft 365 Copilot Chat prompts" (https://support.microsoft.com/en-US/Microsoft-365-Copilot/add-content-to-microsoft-365-copilot-chat-prompts, ms.date 2026-11-18, mb-ui-14, partly verified).
+- Check date and vendor doc: 2026-12-28. Microsoft Learn, "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, "Last updated on 2026-12-15", mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, "Last updated on 2026-11-16", mb-ui-13). Microsoft Support, "Add content to Microsoft 365 Copilot Chat prompts" (https://support.microsoft.com/en-US/Microsoft-365-Copilot/add-content-to-microsoft-365-copilot-chat-prompts, ms.date 2026-11-18, mb-ui-14, partly verified).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -639,7 +640,7 @@ If the instructions do not fit, keep only `brief-v3.txt` in **Instructions**. Pa
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the skill "market-evidence-agent" from module 2. Find it in **Customize**, then **Skills**. Click it to edit. This is a Gemini skill. Gems are now skills. Lost or behind? Rebuild it from `kit-m3` first.
 - Saves: **Save** after each change.
-- Check date and vendor doc: 2026-11-27 (module 2 verifier reopened all docs; same screen names as module 2). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-ui-10; module 1 decision D3 accepts it with a check date). Google blog, "Let skills in Gemini tackle your most repetitive tasks" (https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/, 2026-09-30) for **/**. The Help page names **Add files** for an existing skill.
+- Check date and vendor doc: 2026-12-28. Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-ui-10; module 1 decision D3 accepts it with a check date). Google blog, "Let skills in Gemini tackle your most repetitive tasks" (https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/, 2026-09-30) for **/**. The Help page names **Add files** for an existing skill.
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |

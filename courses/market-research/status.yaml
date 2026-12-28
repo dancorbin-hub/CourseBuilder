@@ -67,11 +67,11 @@ fingerprints:         # approved item -> content hash. A change to a fingerprint
   case/m5-past-reports.txt: sha256:ddceecb96af427e9   # Gate 2, 2026-11-26; recomputed 2026-11-27 for case year move to 2027 (Dan, option B)
   case/m5-stakeholder-questions.md: sha256:2484a8495ce0ea85   # Gate 2, 2026-11-26; recomputed 2026-11-27 for case year move to 2027 (Dan, option B)
   case/planted-errors.md: sha256:6832ece9eeb6f5de   # Gate 2, 2026-11-26; recomputed 2026-11-27 for case year move to 2027 (Dan, option B)
-  modules/m1/module.md: sha256:8ada786dfcdffaf2   # Gate 3 content approved 2026-11-26; Gemini card fix (m2 change 4), Dan yes 2026-11-27; learner-voice section 5 intro (m3 Gate 4 G2 follow-up), Dan yes 2026-12-14
+  modules/m1/module.md: sha256:a0bd9b8afb347ee6   # Gate 3 content approved 2026-11-26; Gemini card fix (m2 change 4), Dan yes 2026-11-27; learner-voice section 5 intro (m3 Gate 4 G2 follow-up), Dan yes 2026-12-14; platform recheck fixes, Dan yes 2026-12-28
   modules/m1/slides.json: sha256:57401ddbc650ffd1   # Gate 4 approved, 2026-11-27
-  modules/m4/module.md: sha256:7d873b965fe5ee7c   # Gate 3 content approved 2026-12-14; learner-voice section 5 intro (m3 Gate 4 G2 follow-up), Dan yes 2026-12-14; schedule plan, Dan yes 2026-12-28
-  modules/m2/module.md: sha256:16acb2aff1715e0e   # Gate 3 content approved 2026-11-27; first fingerprinted 2026-12-11 after the section 5 intro learner-voice fix (m3 Gate 4 G2)
+  modules/m4/module.md: sha256:dad48b51a2cc5804   # Gate 3 content approved 2026-12-14; learner-voice section 5 intro (m3 Gate 4 G2 follow-up), Dan yes 2026-12-14; schedule plan, Dan yes 2026-12-28; platform recheck fixes, Dan yes 2026-12-28
+  modules/m2/module.md: sha256:3d51220427438009   # Gate 3 content approved 2026-11-27; first fingerprinted 2026-12-11 after the section 5 intro learner-voice fix (m3 Gate 4 G2); platform recheck fixes, Dan yes 2026-12-28
   modules/m2/slides.json: sha256:9f4da113b9132f14   # Gate 4 approved, 2026-11-27
-  modules/m3/module.md: sha256:784b1733b69f83f0   # Gate 3 content approved 2026-12-08; section 5 intro in learner voice (m3 Gate 4 G2), Dan's yes in PR 2026-12-11; schedule plan, Dan yes 2026-12-28
+  modules/m3/module.md: sha256:eb42464d3a933127   # Gate 3 content approved 2026-12-08; section 5 intro in learner voice (m3 Gate 4 G2), Dan's yes in PR 2026-12-11; schedule plan, Dan yes 2026-12-28; platform recheck fixes, Dan yes 2026-12-28
   modules/m3/slides.json: sha256:397e0fb48e4bec3e   # Gate 4 approved, 2026-12-11; schedule plan, Dan yes 2026-12-28
   modules/m5/module.md: sha256:b13f78849af3b4ee   # Gate 3 content approved 2026-12-08; learner-voice section 5 intro (m3 Gate 4 G2 follow-up), Dan yes 2026-12-14

@@ -44,4 +44,4 @@ Dan chose "Schedule plan on all four platforms" on 2026-12-28. Dan sees the new 
 | --- | --- |
 | Slide 3.9 and its talk track | The three tiles now show the lab run, the schedule plan and the step after class |
 | Step cards | All 4 cards carry the schedule plan. ChatGPT, Copilot and Gemini cards name the limit today |
-| New renders | Deck v2 (full and half day), workbook v3, LD spec v2. The catch-up kit does not change |
+| New renders | Deck v2 (full and half day), workbook v4, LD spec v4. The catch-up kit does not change |

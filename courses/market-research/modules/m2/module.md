@@ -542,7 +542,7 @@ All four cards have the same 6 core steps. The "Saves" line at the top of each c
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Market Evidence Agent" from module 1. Lost or behind? Rebuild it from `kit-m2` first.
 - Saves: **Save instructions** saves the instructions. Files save when you add them. Chats save as you go.
-- Check date and vendor doc: 2026-11-27 (all docs reopened by the module 2 verifier). Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, page metadata 2026-11-06, seen 2026-11-26, platform matrix cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, page metadata 2026-11-24, seen 2026-11-26, cl-ui-10).
+- Check date and vendor doc: 2026-12-28. Claude Help Center, "How can I create and manage projects?" (https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, platform matrix cl-ui-09). "Create and edit files with Claude" (https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, cl-ui-10).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -554,7 +554,7 @@ Build and save your own agent. Share your screen only when someone is stuck.
 | 5 | Add one rule for what you found under "My rules" in the project instructions. |
 | 6 | In a new chat, send the same 2 files with the prompt "Run the win/loss job". |
 
-Notes: No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. Your project opens as one conversation with a Library? Tell the instructor.
+Notes: No file in the answer? Check that **Code execution and file creation** (or **Create and edit files**) is on in **Settings**, then **Capabilities**. Team or Enterprise: ask your owner. Your project opens as one conversation with threads? Create a classic project: select **+ New Project** and turn off **Project coordinator**. Then rebuild from your kit.
 
 **Start here with sample data:** Add: `job-card-win-loss.md`, `driver-code-book.md`. Run files: `m2-crm-export-q2.csv` and `m2-winloss-notes-q2.md`. Own work: replace `driver-code-book` with your drivers in the same format. Use an export of recent decided deals and your win/loss notes.
 
@@ -568,7 +568,7 @@ Notes: No file in the answer? Check that **Code execution and file creation** (o
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the Project "Market Evidence Agent" from module 1. Plan: Go or Plus or higher. Lost or behind? Rebuild it from `kit-m2` first.
 - Saves: As you go.
-- Check date and vendor doc: 2026-11-27 (all docs reopened by the module 2 verifier). OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, "Updated: 3 days ago", seen 2026-11-26, platform matrix cg-ui-09).
+- Check date and vendor doc: 2026-12-28. OpenAI Help Center, "Projects in ChatGPT" (https://help-lb.openai.com/en/articles/10169521-projects-in-chatgpt, no exact page date, platform matrix cg-ui-09).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -594,7 +594,7 @@ Notes: **Project settings** is in the **•••** menu of the project. No file
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the agent "Market Evidence Agent" from module 1. To open it: **All agents**, then **...** next to it, then **Edit**. Lost or behind? Rebuild it from `kit-m2` first.
 - Saves: **Update** after each change.
-- Check date and vendor doc: 2026-11-27 (all docs reopened by the module 2 verifier). Microsoft Learn, "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, "Last updated on 2026-11-16", mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, "Last updated on 2026-11-16", mb-ui-13). Microsoft Support, "Add content to Microsoft 365 Copilot Chat prompts" (https://support.microsoft.com/en-US/Microsoft-365-Copilot/add-content-to-microsoft-365-copilot-chat-prompts, ms.date 2026-11-18, mb-ui-14, partly verified). All seen 2026-11-26.
+- Check date and vendor doc: 2026-12-28. Microsoft Learn, "Add knowledge sources" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge, "Last updated on 2026-12-15", mb-ui-12). "Share and manage agents" (https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents, "Last updated on 2026-11-16", mb-ui-13). Microsoft Support, "Add content to Microsoft 365 Copilot Chat prompts" (https://support.microsoft.com/en-US/Microsoft-365-Copilot/add-content-to-microsoft-365-copilot-chat-prompts, ms.date 2026-11-18, mb-ui-14, partly verified).
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |
@@ -626,7 +626,7 @@ If the instructions do not fit, keep only `brief-v2.txt` in **Instructions**. Pa
 Build and save your own agent. Share your screen only when someone is stuck.
 - Your agent: the skill "market-evidence-agent" from module 1. Find it in **Customize**, then **Skills**. Click it to edit. This is a Gemini skill. Gems are now skills. Lost or behind? Rebuild it from `kit-m2` first.
 - Saves: **Save** after each change.
-- Check date and vendor doc: 2026-11-27 (all docs reopened by the module 2 verifier). Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, seen 2026-11-26, gm-ui-10; module 1 decision D3 accepts it with a check date). Google blog, "Let skills in Gemini tackle your most repetitive tasks" (https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/, 2026-09-30) for **/**. The Help page names **Add files** for an existing skill (verifier, 2026-11-27).
+- Check date and vendor doc: 2026-12-28. Gemini Apps Help, skills page (https://support.google.com/gemini?p=pn_skills, page shows no date, gm-ui-10; module 1 decision D3 accepts it with a check date). Google blog, "Let skills in Gemini tackle your most repetitive tasks" (https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/, 2026-09-30) for **/**. The Help page names **Add files** for an existing skill.
 - Data safety: Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Get consent before you record an interview. Agree confidentiality for win/loss.
 
 | Step | Do this |

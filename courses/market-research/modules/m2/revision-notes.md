@@ -48,3 +48,7 @@ The open decisions are now D1 to D10, one line each with a recommendation (secti
 - No em or en dashes in `modules/m2/`. No banned terms.
 - No step card, pass condition, notes or stretch sentence over 20 words (the standard data safety sentence is accepted, module 1 D15).
 - Kit unchanged. Every `.txt` copy matches its `.md`.
+
+## Platform recheck fixes (2026-12-28)
+
+Dan chose "Fix modules 1 to 4" on the decision card. The Claude cards now tell learners how to create a classic project. All check dates are 2026-12-28. Evidence: `research/stretch-verification-2026-11.md` section 7.

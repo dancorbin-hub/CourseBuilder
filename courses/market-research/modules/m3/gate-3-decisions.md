@@ -42,3 +42,7 @@ New fingerprints for `spec.yaml`, `research/platform-matrix.yaml`, `research/wor
 - If the card test fails on a point above, the fallback option in that decision applies, with Dan's yes.
 
 Gate 3 outcome (2026-12-08): Dan approved module 3 content before the card test, as modules 1 and 2. Card test stays open.
+
+## Platform recheck fixes (2026-12-28)
+
+Dan chose "Fix modules 1 to 4" on the decision card. The Claude cards now tell learners how to create a classic project. All check dates are 2026-12-28. Evidence: `research/stretch-verification-2026-11.md` section 7.

@@ -22,3 +22,7 @@ Module 3 QA item V13 found that the workbook p2 intro talks about learners, not 
 | Workbook | `MR_m2_Workbook_DRAFT_v2` | `MR_m2_Workbook_DRAFT_v3`. Text diff against v2: 2 lines. (1) This paragraph. (2) The `copilot-fallback-instructions-m2.txt` box label now says "Copilot with no license: paste this text into the agent Instructions." This is the module 3 V14 renderer fix, which came after module 2 was approved |
 | Not re-rendered | Decks, catch-up kit, LD spec lab 2 | The decks do not use this paragraph. The LD spec prints it for designers, so v2 stays |
 | Fingerprint | `modules/m2/module.md` | Not fingerprinted before. Added to `status.yaml` |
+
+## Platform recheck renders (2026-12-28)
+
+Workbook v4 and LD specs v4 hold the Claude card fixes and new check dates. The deck and catch-up kit do not change.

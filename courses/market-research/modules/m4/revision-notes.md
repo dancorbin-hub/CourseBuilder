@@ -60,3 +60,7 @@ Coordinator note 2. Every module 5 `.txt` still equals its `.md` (`cmp`, 2026-11
 | `m5/card-test.md` line 7 | Start state from `modules/m4/kit/kit-m5/` |
 
 Not changed in module 5: D7 (D-3108 quote) stays open there; module 4 D13 covers the learner-log side. Module 5 decision numbers other than D8 are unchanged.
+
+## Platform recheck fixes (2026-12-28)
+
+Dan chose "Fix modules 1 to 4" on the decision card. The Claude cards now tell learners how to create a classic project. All check dates are 2026-12-28. Evidence: `research/stretch-verification-2026-11.md` section 7.

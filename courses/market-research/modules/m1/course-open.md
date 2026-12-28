@@ -232,7 +232,7 @@ TRANSITION: Let's build the first job. Module 1.
 
 ## 3. Build check cards
 
-Each card starts: "Build and save your own agent. Share your screen only when someone is stuck." Vendor docs and check dates are the same as the module 1 step cards (`module.md`, section 5). Check date 2026-11-26.
+Each card starts: "Build and save your own agent. Share your screen only when someone is stuck." Vendor docs and check dates are the same as the module 1 step cards (`module.md`, section 5). Check date 2026-12-28.
 
 Starter instruction (paste all 3 lines):
 
@@ -251,7 +251,7 @@ Saves: **Save instructions** saves the instructions. Files save when you add the
 
 | Step | Do this |
 | --- | --- |
-| 1 | In **Projects**, select **+ New Project**. Name it "Market Evidence Agent". |
+| 1 | In **Projects**, select **+ New Project**. Name it "Market Evidence Agent". If you see **Project coordinator**, turn it off. |
 | 2 | Paste the starter instruction into **Set project instructions**. |
 | 3 | Add `code-book.md` to project knowledge with **+**. |
 | 4 | In a new chat in the project, ask the question. |
