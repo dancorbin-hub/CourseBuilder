@@ -12,7 +12,7 @@ The course is not for every person in a role. It is for a person who already use
 
 | Persona | Role for this course | Fit | Evidence | What this persona buys |
 | --- | --- | --- | --- | --- |
-| **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, if Robin already uses AI | Strong | A way to use AI on market evidence and stand behind the result |
+| **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong | A way to use AI on market evidence and stand behind the result |
 | **Robert**, product management leader | Approves or sends a team. Can also attend | Strong | Strong | One research method that the whole team can repeat |
 | **Blake**, EVP Product or CPO | Sponsor. Does not attend | Partial | Thin | Priorities that trace back to market evidence |
 | **Hannah**, L&D partner | Validates the purchase. Does not attend | Weak | Thin | An advanced AI course with a clear level and visible work samples |
@@ -47,9 +47,9 @@ Capability Standards (proposed in the syllabus): 1.1 Market Problem Identificati
 
 ## Persona 1: Robin, product management contributor
 
-**Market segment:** Associate product managers and new product managers who already use AI most weeks. They run or use market research in software, hardware, services or internal product teams.
+**Market segment:** Associate product managers and new product managers. They run or use market research in software, hardware, services or internal product teams.
 
-**Fit:** Strong. Robin is new to product management, not new to AI. A Robin who is also new to AI starts with an entry workshop. A Robin with no market evidence yet uses the case company.
+**Fit:** Strong for all Robin personas. Product management work now needs AI. A Robin who is new to AI takes an entry workshop first. A Robin with no market evidence yet uses the case company.
 
 ### Robin: positioning worksheet
 
