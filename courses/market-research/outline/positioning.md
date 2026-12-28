@@ -13,7 +13,7 @@ The course is not for every person in a role. It is for a person who already use
 | Persona | Role for this course | Fit | Evidence | What this persona buys |
 | --- | --- | --- | --- | --- |
 | **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong | A way to use AI on market evidence and stand behind the result |
-| **Robert**, product management leader | Attends to learn how the team works now. Also approves the course or sends a team | Strong | Strong | One research method that the whole team can repeat |
+| **Robert**, product management leader | Attends to learn how the team works now. Also approves the course or sends a team | Strong | Strong | Product managers who can answer questions with market evidence |
 | **Blake**, EVP Product or CPO | Attends to learn how product teams work now. Can also sponsor a team | Strong | Strong for attendance: executives come to every AI class. Few direct quotes on their problems | A first-hand view of how teams work with AI, and priorities that trace back to market evidence |
 | **Hannah**, L&D partner | Validates the purchase. If Hannah attends, it is usually to check that the course delivers what was paid for | Weak | Thin | An advanced AI course with a clear level and visible work samples |
 
@@ -249,7 +249,7 @@ Obey these rules in all copy that comes from this document.
 8. **Do not sell Blake a transformation.** This is a one-day course on how product teams do market research with AI. It can support a larger program, but it is not that program.
 9. **Do not frame win/loss as proof that sales is wrong.** Say “match rate”. The aim is better data, not blame.
 10. **Keep the scope clear.** The course does not teach basic prompts, persona creation, market definition or market sizing.
-11. **Do not mix personas.** Robin wants to defend evidence. Robert wants one method. Blake wants to see how teams work now, and to trace priorities. Hannah wants a clear level and visible work.
+11. **Do not mix personas.** Robin wants to defend evidence. Robert wants product managers who can answer questions with market evidence. Blake wants to see how teams work now, and to trace priorities. Hannah wants a clear level and visible work.
 
 ## Evidence appendix
 
