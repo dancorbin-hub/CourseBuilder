@@ -34,11 +34,11 @@ fingerprints:         # approved item -> content hash. A change to a fingerprint
   research/evidence-ledger.yaml: sha256:96eff6a49dfebd7e
   research/platform-matrix.yaml: sha256:efcc857dd85a746d   # Dan yes 2026-11-27 (m2 builder changes, stretch check, m2 change 3); cl-sc-07, cl-ui-11, mb-ui-16 Dan yes 2026-12-08 (m3 change 6); cl-pj-02, cg-02, mb-05, gm-04, gm-ui-10 share rows, Dan yes 2026-12-08 (m5 change 6); m4 change 6, Dan yes 2026-12-14
   research/bond-stories.md: sha256:70ffa8521cb65122
-  spec.yaml: sha256:54100609da3b9794   # OI-05 closed 2026-11-27; m2 bottleneck citation = instructor team view, Dan yes 2026-11-27; m3 Gate 3 changes 1 to 5, Dan yes 2026-12-08; m5 Gate 3 changes 2 to 5, Dan yes 2026-12-08; m4 Gate 3 changes 1 to 5, Dan yes 2026-12-14
-  outline/syllabus.md: sha256:2468f0355f716385   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
+  spec.yaml: sha256:b291ad33a5e6b362   # OI-05 closed 2026-11-27; m2 bottleneck citation = instructor team view, Dan yes 2026-11-27; m3 Gate 3 changes 1 to 5, Dan yes 2026-12-08; m5 Gate 3 changes 2 to 5, Dan yes 2026-12-08; m4 Gate 3 changes 1 to 5, Dan yes 2026-12-14; audience line, Dan yes 2026-12-28
+  outline/syllabus.md: sha256:4fd20f4ec637ee15   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions); audience line, Dan yes 2026-12-28
   outline/development-brief.md: sha256:231fd68b99aedce7   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
   outline/capability-mapping.md: sha256:62d094a14988aca7   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
-  outline/gate-2-decisions.md: sha256:91634c5b6ca9658c   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions)
+  outline/gate-2-decisions.md: sha256:d064ada2fc4f6ad3   # Gate 2, 2026-11-26; recomputed after PR #9 merge (Gate 2 v2 decisions); audience line, Dan yes 2026-12-28
   case/README.md: sha256:53d2ed534f358b60   # Gate 2, 2026-11-26
   case/company.md: sha256:2cd7e1f16ff130dd   # Gate 2, 2026-11-26; recomputed 2026-11-27 for case year move to 2027 (Dan, option B)
   case/expected-results.md: sha256:2fd20ccead2cf96b   # Dan yes 2026-11-27 (m2 builder changes and stretch check); kit-m5 row, Dan yes 2026-12-08 (m5 change 1)
