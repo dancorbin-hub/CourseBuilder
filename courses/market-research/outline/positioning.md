@@ -15,7 +15,7 @@ The course is not for every person in a role. It is for a person who already use
 | **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong | A way to use AI on market evidence and stand behind the result |
 | **Robert**, product management leader | Attends to learn how the team works now. Also approves the course or sends a team | Strong | Strong | One research method that the whole team can repeat |
 | **Blake**, EVP Product or CPO | Attends to learn how product teams work now. Can also sponsor a team | Strong | Thin | A first-hand view of how teams work with AI, and priorities that trace back to market evidence |
-| **Hannah**, L&D partner | Validates the purchase. Does not attend | Weak | Thin | An advanced AI course with a clear level and visible work samples |
+| **Hannah**, L&D partner | Validates the purchase. If Hannah attends, it is usually to check that the course delivers what was paid for | Weak | Thin | An advanced AI course with a clear level and visible work samples |
 
 Each set has the same parts: segment, worksheet, problem, solution, positioning statement, product description and four capabilities. The problem and solution text is in the voice of the persona. It is written for this document and is not a customer quote. Real quotes are in the evidence appendix.
 
@@ -193,7 +193,7 @@ In one day, you build an AI agent for market research, as your product teams do 
 
 **Market segment:** L&D partners who select or approve advanced AI training for product teams.
 
-**Fit:** Weak. Hannah does not do market research and does not attend. Use this set only when L&D is part of the purchase. The evidence is thin, so this set is shorter.
+**Fit:** Weak. Hannah does not do market research. If Hannah attends, it is usually to check that the course delivers what was paid for, not to learn the method. Use this set only when L&D is part of the purchase. The evidence is thin, so this set is shorter.
 
 ### Hannah: positioning worksheet
 
