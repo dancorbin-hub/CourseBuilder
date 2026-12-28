@@ -2,7 +2,7 @@
 
 Dec 27, 2026 · @Dan Corbin
 
-The product in this document is one course: Advanced AI for Market Research. It fits Robin and Robert best. Blake and Hannah can sponsor it, but they are not its learners.
+The product in this document is one course: Advanced AI for Market Research. It fits Robin, Robert and Blake. Hannah can sponsor it, but is not one of its learners.
 
 ## How to read this document
 
@@ -13,8 +13,8 @@ The course is not for every person in a role. It is for a person who already use
 | Persona | Role for this course | Fit | Evidence | What this persona buys |
 | --- | --- | --- | --- | --- |
 | **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong | A way to use AI on market evidence and stand behind the result |
-| **Robert**, product management leader | Approves or sends a team. Can also attend | Strong | Strong | One research method that the whole team can repeat |
-| **Blake**, EVP Product or CPO | Sponsor. Does not attend | Partial | Thin | Priorities that trace back to market evidence |
+| **Robert**, product management leader | Attends to learn how the team works now. Also approves the course or sends a team | Strong | Strong | One research method that the whole team can repeat |
+| **Blake**, EVP Product or CPO | Attends to learn how product teams work now. Can also sponsor a team | Strong | Thin | A first-hand view of how teams work with AI, and priorities that trace back to market evidence |
 | **Hannah**, L&D partner | Validates the purchase. Does not attend | Weak | Thin | An advanced AI course with a clear level and visible work samples |
 
 Each set has the same parts: segment, worksheet, problem, solution, positioning statement, product description and four capabilities. The problem and solution text is in the voice of the persona. It is written for this document and is not a customer quote. Real quotes are in the evidence appendix.
@@ -99,7 +99,7 @@ In one day, you build an agent that reads your interviews, deals and feedback. I
 
 **Market segment:** Leaders of product management teams in large organizations. Their product managers already use AI for research, each in their own way.
 
-**Fit:** Strong. Robert approves the course, sends a team, or attends to set the method.
+**Fit:** Strong. Robert attends to learn how the team works with AI now, and to set the method. Robert also approves the course or sends a team.
 
 ### Robert: positioning worksheet
 
@@ -147,9 +147,9 @@ Your product managers learn one method to run market research with an AI agent. 
 
 ## Persona 3: Blake, EVP Product or Chief Product Officer
 
-**Market segment:** Executive product leaders who sponsor AI use and want product decisions to start from the market.
+**Market segment:** Executive product leaders who need to understand how their teams work with AI, and who want product decisions to start from the market.
 
-**Fit:** Partial. Blake is a sponsor, not a learner. The evidence is thin, so this set is shorter. Most of it is inferred from what product managers and leaders say about their executives.
+**Fit:** Strong. Blake attends to learn how product teams work in the age of AI. Teams do not work the way they did when Blake was a product manager. Blake can also sponsor the course for a team. The evidence is thin, so this set is shorter. Most of it is inferred from what product managers and leaders say about their executives.
 
 ### Blake: positioning worksheet
 
@@ -157,14 +157,14 @@ Your product managers learn one method to run market research with an AI agent. 
 | --- | --- | --- |
 | Decisions depend on opinion | **Traceable Priorities** | Problem backlog; evidence profile; source and date for each claim |
 | We do not know why buyers choose others | **Buyer-Stated Reasons** | Win/loss job; match rate table; alternatives map |
-| AI use is uneven and stays with individuals | **Shared AI Practice** | One agent pattern; brief template; five job cards |
+| AI changed how product teams work, and leaders have not done the work this way | **First-Hand View of AI Work** | One agent pattern; brief template; five job cards |
 | AI can be wrong with confidence | **Human Accountability** | Hand-off rules; flag report; audit; send, change or hold decision |
 
 ### Blake: problem
 
 *There is a problem in the industry today...*
 
-I ask why something is our top priority, and I get a confident answer with nothing underneath it. Sometimes it’s a big account. Sometimes it’s a hunch from someone I respect. I want this company to be led by the market, but when I push, I find that sales is driving product instead of product driving sales. I also can’t say why buyers choose somebody else. I have a number for how many deals we lost and a guess about the rest.
+I was a product manager once. The job I did isn’t the job my teams do now, and I’m leading work that I’ve never done this way myself. I ask why something is our top priority, and I get a confident answer with nothing underneath it. Sometimes it’s a big account. Sometimes it’s a hunch from someone I respect. I want this company to be led by the market, but when I push, I find that sales is driving product instead of product driving sales. I also can’t say why buyers choose somebody else. I have a number for how many deals we lost and a guess about the rest.
 
 Now the teams have AI, and everyone tells me they’re faster. Faster at what? A few people are doing impressive things on their own, and none of it spreads. My fear isn’t that we use AI too little. It’s that a wrong answer, very well written, walks into a decision with my name on it.
 
@@ -172,21 +172,21 @@ Now the teams have AI, and everyone tells me they’re faster. Faster at what? A
 
 *The ideal solution to this problem is...*
 
-The ideal solution lets me pull on any priority and find the market underneath it: which buyers, which segment, how recent. If the evidence is weak, I want to be told that plainly instead of finding out after launch. AI can do the gathering. A person I can name has to own the conclusion.
+The ideal solution lets me do the work myself for a day, the way my teams do it now, so I know what good looks like and what to ask for. Then I want to pull on any priority and find the market underneath it: which buyers, which segment, how recent. If the evidence is weak, I want to be told that plainly instead of finding out after launch. AI can do the gathering. A person I can name has to own the conclusion.
 
 ### Blake: positioning statement (23 words)
 
-Advanced AI for Market Research helps your product teams bring sourced market evidence, not opinion, to the product decisions that you answer for.
+Advanced AI for Market Research shows you how product teams now use AI to bring sourced market evidence, not opinion, to your decisions.
 
 ### Blake: product description (45 words)
 
-In one day, your product managers build an AI agent for market research. It gathers evidence from interviews, deals and feedback, and it shows the source of each claim. Your people check the evidence and set priorities. You can ask where any priority came from.
+In one day, you build an AI agent for market research, as your product teams do now. It gathers evidence from interviews, deals and feedback, and shows the source of each claim. You learn what AI does, what people check, and what to ask for.
 
 ### Blake: problem-oriented capabilities
 
 1. **Traceable Priorities.** Connects each problem to its buyers, segments and dates, so you can test a priority with one question.
 2. **Buyer-Stated Reasons.** Shows what buyers said about the decision, so you do not depend only on the CRM loss reason.
-3. **Shared AI Practice.** Gives product managers the same agent pattern, so good AI work does not stay with one person.
+3. **First-Hand View of AI Work.** Lets you build and check an agent yourself, so you know how your teams work now and what to ask them.
 4. **Human Accountability.** Keeps the ranking and the final answer with a person, so AI does not make the decision for you.
 
 ## Persona 4: Hannah, HR or Learning and Development partner
@@ -244,10 +244,10 @@ Obey these rules in all copy that comes from this document.
 5. **Do not promise an always-on system.** Learners upload or paste files. Scheduled runs are a stretch step on some platforms only.
 6. **Do not claim that the labs are proven on four platforms yet.** Wait until the lab card tests on Claude, ChatGPT, Copilot and Gemini pass.
 7. **Do not sell Hannah measured behavior change.** The course gives work samples from each lab. It has no before-and-after assessment.
-8. **Do not sell Blake a transformation.** This is a one-day course for product managers. It can support a larger program, but it is not that program.
+8. **Do not sell Blake a transformation.** This is a one-day course on how product teams do market research with AI. It can support a larger program, but it is not that program.
 9. **Do not frame win/loss as proof that sales is wrong.** Say “match rate”. The aim is better data, not blame.
 10. **Keep the scope clear.** The course does not teach basic prompts, persona creation, market definition or market sizing.
-11. **Do not mix personas.** Robin wants to defend evidence. Robert wants one method. Blake wants traceable priorities. Hannah wants a clear level and visible work.
+11. **Do not mix personas.** Robin wants to defend evidence. Robert wants one method. Blake wants to see how teams work now, and to trace priorities. Hannah wants a clear level and visible work.
 
 ## Evidence appendix
 
@@ -300,7 +300,7 @@ The course reduces the evidence part of the supporting problems. It does not sol
 
 - **Opinion.** “We need to become data-dependent, rather than opinion-dependent” (Key Personas, 2023). One 2026 win/loss summary says a CPO knows that sales driving product is “unsustainable”. This is a sales summary, not the words of the CPO.
 - **Why buyers choose others.** Inferred from the Robin and Robert win/loss entries.
-- **Uneven AI use.** Several entries from late 2026 describe some people who use AI heavily and others who avoid it. They come from sales summaries and team leads.
+- **AI changed how teams work.** Directors, senior directors and executives attend Pragmatic classes to learn how their teams work now (Pragmatic instructor view, December 2026, no count). Several backlog entries from late 2026 describe some people who use AI heavily and others who avoid it. They come from sales summaries and team leads.
 - **AI can be wrong with confidence.** Inferred from the VP quote in the Robert list.
 
 ### Hannah: evidence by problem
