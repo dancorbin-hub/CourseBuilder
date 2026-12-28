@@ -132,9 +132,9 @@ The ideal solution gives my whole team one way to go from raw evidence to a rank
 
 It uses AI for the volume and keeps my people responsible for the judgment, with a written rule for where one stops and the other starts. It has to be light enough that they’ll still be doing it in three months, because a method that needs a hero isn’t a method.
 
-### Robert: positioning statement (26 words)
+### Robert: positioning statement (24 words)
 
-Advanced AI for Market Research gives your product managers one way to turn market evidence into a problem backlog, and to answer your questions with confidence.
+Advanced AI for Market Research gives your product managers one way to build a problem backlog and confidently answer your questions with market evidence.
 
 ### Robert: product description (46 words)
 
