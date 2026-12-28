@@ -248,7 +248,7 @@ Obey these rules in all copy that comes from this document.
 5. **Explain the word “planning”.** It means annual and quarterly product planning. Pragmatic Framework 2027 also has a category named Planning, and the course does not map to it.
 6. **Do not call the evidence order a priority.** In module 2, the agent can order the problem backlog by the amount of market evidence. This is one input to the decision.
 7. **Do not promise a speed figure.** The course research found no reliable figure for this work. Say “less manual assembly and tracing”.
-8. **Do not promise an always-on or connected system.** Learners upload or paste files. Connectors and scheduled runs are optional, and only some platforms support them.
+8. **Do not promise an always-on or connected system.** In class, learners upload or paste files and start each run. Connectors are optional, and only some platforms support them. You can say that a scheduled run is a next step after class.
 9. **Do not claim that the labs are proven on four platforms yet.** Wait until the lab card tests on Claude, ChatGPT, Copilot and Gemini pass.
 10. **Do not promise that the agent protects confidential data.** Its check for confidential terms misses paraphrases. The control is the choice of data and an approved tool.
 11. **Do not sell Hannah measured behavior change.** The course gives work samples from each lab. It has no before-and-after assessment.
@@ -348,5 +348,5 @@ New input on these points can change this document.
 7. **The personas are from 2023.** They do not mention AI. All AI problems come from the 2026 backlog and research.
 8. **Much of the backlog comes from sales calls.** These people were already looking at training. They do not represent the full market.
 9. **No backlog record has a validation status yet, and willingness to pay is not tested.**
-10. **Pragmatic has not finished its review of the syllabus.** It has not seen the audience line that now includes new product managers. One question is whether “Planning” in the title conflicts with the Framework category. A new title would change every positioning statement.
+10. **Pragmatic has not finished its review of the syllabus.** It has not seen the audience line that now includes new product managers.
 11. **The course has not run yet.** No learner results or testimonials exist. The lab card tests on the four platforms are still open.
