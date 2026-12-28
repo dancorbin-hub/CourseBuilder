@@ -6,13 +6,13 @@ The product in this document is one course: Advanced AI for Market Research. It 
 
 ## How to read this document
 
-The course is more advanced than the AI workshops and the core courses. Learners take it after the entry AI workshops, or when they already use AI in their work. Pragmatic core courses are not a prerequisite.
+The course is more advanced in AI than the AI workshops and the core courses. It focuses only on AI workflows for market research. The core courses also use AI, but they teach product management fundamentals and principles. Learners take it after the entry AI workshops, or when they already use AI in their work. Pragmatic core courses are not a prerequisite.
 
 The course is not for every person in a role. It is for a person who already uses AI often, or who works closely with product teams that do.
 
 | Persona | Role for this course | Fit | Evidence | What this persona buys |
 | --- | --- | --- | --- | --- |
-| **Robin**, product management contributor | Learner. An associate or new product manager. Pays from a small budget or gets approval | Strong, if Robin already uses AI | Strong | A way to use AI on market evidence and stand behind the result |
+| **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, if Robin already uses AI | Strong | A way to use AI on market evidence and stand behind the result |
 | **Robert**, product management leader | Approves or sends a team. Can also attend | Strong | Strong | One research method that the whole team can repeat |
 | **Blake**, EVP Product or CPO | Sponsor. Does not attend | Partial | Thin | Priorities that trace back to market evidence |
 | **Hannah**, L&D partner | Validates the purchase. Does not attend | Weak | Thin | An advanced AI course with a clear level and visible work samples |
