@@ -107,9 +107,9 @@ In one day, you build an agent that reads your interviews, deals and feedback. I
 
 | Market problem category | Problem-oriented capability | Features |
 | --- | --- | --- |
-| Each product manager does research a different way | **One Research Method** | One agent pattern; brief template; code book; five job cards |
 | AI output that nobody checks | **Checks Built Into the Work** | Quality checks; hand-off rules; flag report; audit checklist; planted AI errors |
 | The loudest voice sets the roadmap | **Evidence-Ranked Problems** | Evidence profile; ranking by segment; fact labels such as “single source” |
+| Each product manager does research a different way | **One Research Method** | One agent pattern; brief template; code book; five job cards |
 | Nobody captures why we win or lose | **Repeatable Win/Loss** | Win/loss job; match rate table; alternatives map |
 
 ### Robert: problem
@@ -142,16 +142,16 @@ Your product managers learn one method to run market research with an AI agent. 
 
 ### Robert: problem-oriented capabilities
 
-1. **One Research Method.** Gives your team the same brief, definitions and output, so you can compare findings from different people.
-2. **Checks Built Into the Work.** Puts the rules for AI output in writing, so your team knows what to audit and when a person decides.
-3. **Evidence-Ranked Problems.** Shows how many interviews, accounts and segments support each problem, so one loud customer does not look like a market.
+1. **Checks Built Into the Work.** Puts the rules for AI output in writing, so your team knows what to audit and when a person decides.
+2. **Evidence-Ranked Problems.** Shows how many interviews, accounts and segments support each problem, so one loud customer does not look like a market.
+3. **One Research Method.** Gives your team the same brief, definitions and output, so you can compare findings from different people.
 4. **Repeatable Win/Loss.** Turns decided deals into buyer reasons with less manual work, so win/loss does not wait for spare time.
 
 ## Persona 3: Blake, EVP Product or Chief Product Officer
 
 **Market segment:** Executive product leaders who need to understand how their teams work with AI, and who want product decisions to start from the market.
 
-**Fit:** Strong. Blake attends to learn how product teams work in the age of AI. Teams do not work the way they did when Blake was a product manager. Blake can also sponsor the course for a team. Attendance is well supported: a good number of executives come to every AI class that Pragmatic hosts. The backlog has few direct quotes from them, so this set is shorter. Most of the problem text is inferred from what product managers and leaders say about their executives.
+**Fit:** Strong. Blake attends to learn how product teams work in the age of AI. Teams do not work the way they did when Blake was a product manager. Blake can also sponsor the course for a team. Attendance is strong: a good number of executives attend every AI class Pragmatic hosts. The backlog has few direct quotes from them, so this set is shorter. Most of the problem text is inferred from what product managers and leaders say about their executives.
 
 ### Blake: positioning worksheet
 
@@ -293,9 +293,9 @@ The course reduces the evidence part of the supporting problems. It does not sol
 
 ### Robert: evidence by problem
 
-- **Different research methods.** “all of our product managers doing ad hoc types of research” (win/loss report, Q1 2026). “Everyone’s kind of doing their own research right now” (sales call, September 2026).
 - **AI output that nobody checks.** “I worry that we’re going to run into just simply trusting what I get out of AI and not doing the verify part” (sales call with a VP, June 2026).
 - **The loudest voice.** “they literally get a customer call and they’ll do what that customer wants” (sales call, April 2026).
+- **Different research methods.** “all of our product managers doing ad hoc types of research” (win/loss report, Q1 2026). “Everyone’s kind of doing their own research right now” (sales call, September 2026).
 - **No win/loss.** “the win loss reports... the price is too high or we’re not technically compliant. Full stop.” (sales call, April 2026).
 
 ### Blake: evidence by problem
