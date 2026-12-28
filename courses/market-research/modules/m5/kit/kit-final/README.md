@@ -4,7 +4,7 @@ The agent with all five jobs, as it is after module 5 on the case path. Take it 
 
 Released on the Learning Hub after the lab 5 debrief reveal (slide 5.13), not before. It holds the lab 5 fix.
 
-Not loaded into the agent. This file and `monday-plan.md` are for you.
+Not loaded into the agent. This file, `monday-plan.md` and `audit-checklist.md` are for you.
 
 ## Files
 
@@ -26,6 +26,7 @@ Not loaded into the agent. This file and `monday-plan.md` are for you.
 | `lab-5-fix-rules.md` | The lab 5 rules, with why | Keep on your computer | 1,155 |
 | `copilot-fallback-instructions-m5-v6.txt` | Brief v6 and the stakeholder answer job card in one text | Copilot Instructions, no-license learners only | 5,813 |
 | `monday-plan.md` | Your first job, your audit date and how to save this kit | Keep on your computer | not loaded |
+| `audit-checklist.md` | One page: what to sample and check for each job | Keep on your computer | not loaded |
 
 Each loaded file, and the rules handout, has a `.txt` copy with the same text. Use the `.txt` copies in Copilot.
 

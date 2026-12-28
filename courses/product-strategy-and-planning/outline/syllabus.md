@@ -1,6 +1,6 @@
 ## Advanced AI for Product Strategy and Planning
 
-Syllabus and course outline. Draft for Pragmatic review, 2026-11-26. Version 2.
+Syllabus and course outline. Draft for Pragmatic review, 2026-12-28. Version 3.
 
 Planning here means annual and quarterly product planning. The course maps to Capability 2, Strategic Direction.
 
@@ -27,11 +27,12 @@ After this course, you can build and manage one AI agent that assembles your por
 
 - Product managers, new or experienced, who already use AI and work with quarterly reviews, requests, business cases, roadmaps or outcome reviews.
 - Product leaders, portfolio leads and planning leads who set priorities and defend investment.
+- Product executives who want to see how their teams work with AI now.
 - PMs in software, hardware, services and internal platform teams.
 
 This course is not an introduction to AI prompts. It does not teach how to write a strategy, how to score opportunities or how to build a Product Canvas. You bring the strategy. The agent helps you check your work against it.
 
-No Pragmatic core course is a prerequisite. The course defines each Pragmatic term when it first uses it. Some experience with building agents or skills helps.
+No Pragmatic core course is a prerequisite. The course defines each Pragmatic term when it first uses it. If you are new to AI, take an entry AI workshop first. Some experience with building agents or skills helps.
 
 
 ### What you learn to do
@@ -52,7 +53,7 @@ Ideas that run through the day:
 
 - The AI gathers evidence and filters first. You decide. You set the rules in the brief: every range, tolerance, threshold and review cadence. The agent reports the evidence against your rules.
 - Do not follow the agent blindly. Many other factors matter before you decide.
-- Review too often and your team gets whiplash. You set how often each backlog and plan is reviewed. Many teams review the problem backlog about once a quarter.
+- Review too often and your team gets whiplash. You set how often each backlog and plan is reviewed. For the problem backlog, a common choice is once a quarter.
 - Be great at product management before you are great at AI.
 - The roadmap is direction. The release plan is the promise. The agent never turns one into the other.
 
@@ -86,7 +87,7 @@ Terms used in this course:
 | Market | All buyers who have the problem the product solves |
 | Market segment | A group inside the market with shared needs that the team can reach |
 | Evaluator adoption | The share of the segment expected to evaluate a solution of this kind |
-| Projected share | The share of the segment the team expects to win. It comes only from your own internal data |
+| Projected share | The share of evaluations the team expects to win. It comes only from your own internal data |
 | Minimum yearly order | Bulk pricing. The supplier gives the lower price per unit only above a set yearly order. Like a seat license or an API plan tier |
 | Roadmap | Direction: outcome themes and timeframes. Not a promise |
 | Release plan | The promise: dated commitments that the delivery team owns. The agent never edits it |
@@ -134,7 +135,7 @@ Promise: Hand the quarterly portfolio pack to an agent that totals, links and fl
 - Lab: Build the agent. Run a quarter of team submissions. Read the strategy consistency section and the flag report. Audit, tune and rerun on the next quarter. A fast-start card per platform helps learners who are new to the builders.
 - Your input: Your team plan submissions, a status export and capacity by team for one quarter, or the case submissions.
 - Learner evidence: Your tuned brief (with one new check), your flag report decisions, your audit findings for 2 shared teams and 3 linked items, and your fund, pause or stop calls with reasons.
-- Stretch: Compare 2 funding scenarios that you name, and show what slips. You write both scenarios. The agent does not propose one. Turn the job into a custom skill.
+- Stretch: Compare 2 funding scenarios that you name, and show what slips. You write both scenarios. The agent does not propose one. Turn the job into a custom skill (Claude only).
 
 #### Module 2. Requests: the agent builds the case, you make the call (60 minutes; 75 in half days)
 
@@ -150,15 +151,15 @@ Promise: Answer every request with a reason, not silence, and keep every decisio
 - Lab: Add the request job. Run a request batch. Read the decision cards and the flag report. Audit, tune, write your decisions, then let the agent draft the replies.
 - Your input: One request batch (8 to 15 requests) and any record of past decisions, or the case requests.
 - Learner evidence: Your tuned brief with the matching rule, your flag report decisions, your audit findings, your decision cards with yes, no or later and a reason, and reply drafts that match each decision.
-- Stretch: Read requests from a shared intake form or tracker, on the platforms whose step card includes this step.
+- Stretch: Weigh the other factors for one request on your record sheet.
 
 How the agent and you share the work in this module:
 
 - The agent may order the problem backlog by the amount of market evidence. This is an evidence order, not a priority. It is one input.
 - You decide which problems to solve and in what order. You also weigh strategy, capacity, dependencies and other factors.
-- You set how often you review the problem backlog. Many teams review it about once a quarter. Request intake can be frequent. The agent only logs and flags.
+- You set how often you review the problem backlog. A common choice is once a quarter. Request intake can be frequent. The agent only logs and flags.
 
-Example from the case. A problem can rank high on market evidence and on problem impact, and you can still defer it. In the case, problem PB-02 (audit preparation needs manual record work) has the most market evidence: 8 records from 7 accounts. The agent puts it first in the evidence order. The case PM says yes and acts on it. Another PM could still defer it, for reasons like these:
+Example from the case. A problem can rank high on market evidence and on problem impact, and you can still defer it. In the case, problem PB-01 (staff miss the first alert at night or on weekends) is second in the evidence order: 6 records from 6 accounts. A sales request with a renewal at stake asks for it. The case PM still says "later", because other firmware work comes first and the Firmware team is over capacity. These are the kinds of factors to weigh:
 
 | Other factor | A question you ask |
 | --- | --- |
@@ -170,14 +171,14 @@ Example from the case. A problem can rank high on market evidence and on problem
 | Dependencies | Which other team or supplier do we need first? |
 | Resource allocation | Which team has the capacity? |
 
-Another PM could defer PB-02 for build time and dependencies. In your own work, you write the reason on the decision card. The agent never writes it.
+The first problem in the evidence order is PB-02 (audit preparation needs manual record work), and the case PM says yes to it. Another PM could still defer it for build time and dependencies. In your own work, you write the reason on the decision card. The agent never writes it.
 
 #### Module 3. The living business case: assumptions, red team and what changed (70 minutes; 65 in half days)
 
 Promise: Keep the business case current, so each commit decision rests on fresh evidence.
 
 - Workflow: Keep the business case assumption register current and red-team it before each decision point.
-- Bottleneck it removes: Business cases go stale during execution, and teams rarely recheck the original assumptions. Hardware commits in stages, and a wrong decision costs more at each stage. Published market estimates differ because they measure different scopes.
+- Bottleneck it removes: Business cases go stale during execution, and the original assumptions are often not rechecked. Hardware commits in stages, and a wrong decision costs more at each stage. Published market estimates differ because they measure different scopes.
 - Objectives:
 - Extend the agent to keep an assumption register with evidence, date, owner and effect, using a sheet that holds the formulas.
 - Audit the evidence for the 2 assumptions with the largest effect and record what you find.
@@ -186,7 +187,7 @@ Promise: Keep the business case current, so each commit decision rests on fresh 
 - Lab: Add the business case job and the course sheet. Run the register and sensitivity. Read the red team note. Audit, add a rule and rerun with new evidence. You set the age limit for evidence and the low, base and high values.
 - Your input: One business case or investment proposal and its model, or the case business case.
 - Learner evidence: Your tuned brief with one new hand-off rule, your flag report decisions, your audit findings for 2 assumptions, and your gate recommendation with the next assumption to test.
-- Stretch: Update the market size inputs by live web search at your own cadence, one link per number, on the platforms whose step card includes this step. Build a buy, build or partner pack for one component, if time allows.
+- Stretch: Update the market size inputs by live web search at your own cadence, one link per number (Claude, ChatGPT and Copilot). Build a buy, build or partner pack for one component, if time allows.
 - Optional connector lane: Read the business case or the new evidence from a connected source, or send the "what changed" note to a connected tool.
 
 #### Module 4. Roadmap refresh and change: trace every item, guard every promise (65 minutes; 60 in half days)
@@ -203,7 +204,7 @@ Promise: Know the evidence behind each roadmap item, and see what a change displ
 - Lab: Add the roadmap job. Write the release plan hand-off rule and your list of confidential terms. Run the refresh. Audit and tune. Send a change request from module 2 and read the impact note, the commitment guard and the flag report.
 - Your input: Your current roadmap, validated problem backlog or equivalent, release plan and one real change request, or the case roadmap and change request.
 - Learner evidence: Your release plan hand-off rule as written, your tuned brief, your flag report decisions, your audit findings for 3 items, and your decision log entry with decision and reason.
-- Stretch: Build the change assessment as a second agent that reads the first agent's output, on the platforms whose step card includes this step.
+- Stretch: After class, on Claude or ChatGPT: build the change assessment as a second agent. You pass it the first agent's output file.
 - Optional connector lane: Read the roadmap or the release plan from a connected tool, or send the impact note to a connected tool.
 
 Points the instructor makes in this module:
@@ -218,16 +219,15 @@ Points the instructor makes in this module:
 Promise: Check each month whether the business case outcomes moved, not only whether work shipped.
 
 - Workflow: Track realized outcomes against the business case and OKRs each month, and flag measures that are off track for your investment review.
-- Bottleneck it removes: After approval, few teams compare results with the business case baseline. Reports rely on manual status updates, and output measures stand in for outcomes.
+- Bottleneck it removes: After approval, results are not compared with the business case baseline. Reports rely on manual status updates, and output measures stand in for outcomes.
 - Objectives:
 - Extend the agent to track each measure against the business case baseline and the OKRs, labeled outcome or output.
-- Write the off-target range and the number of months in the brief.
+- Write the off-target range, the number of months and the "no change" value in the brief.
 - Audit 2 "on track" measures against the business case, starting with the outcome the business case names, and write the outcome-or-output rule for what you find.
 - Write an investment review note: keep, change or stop, with a reason that cites the measures.
-- Lab: Add the outcome job and the course sheet. Set your off-target range. Run two months of metrics. Read only the flag report and a sample. In the debrief, fix the brief and run the check sample. The monthly run measures results. It changes no priority.
+- Lab: Add the outcome job and the course sheet. Set your off-target range, number of months and "no change" value. Run two months of metrics. Read only the flag report and a sample. In the debrief, fix the brief and run the check sample. The monthly run measures results. It changes no priority.
 - Your input: Two months of metric exports for one product or initiative, plus its business case measures or OKRs, aggregated, or the case exports.
-- Learner evidence: Your off-target range and hand-off rules, your flag report decisions, your audit findings for 2 measures, your tuned brief and your investment review note.
-- Stretch: Run each month on a schedule, on the platforms whose step card includes this step.
+- Learner evidence: Your off-target range, "no change" value and hand-off rules, your flag report decisions, your audit findings for 2 measures, your tuned brief and your investment review note.
 - Optional connector lane: Read the metric exports from a connected source, or send the flag report to a connected tool.
 
 ### Agendas
@@ -286,7 +286,7 @@ Day 2
 
 You get a platform readiness checklist in your pre-class email. Run it. It takes a few minutes and finds access problems before the class starts. The checklist asks you to upload one test .xlsx file and to open a Google Sheet copy. It also holds the "know before you design" check: which tools your company approves, and its rules on connectors, sharing, code execution and web search. We repeat this check in the first minutes of the course, because few learners do it before class.
 
-The core lab steps are the same on all four platforms. Some stretch steps (a scheduled run, a second agent, a live web search) are only on the step cards of platforms that support them. Copilot Studio, Power Automate and Google Antigravity are not used in this course.
+The core lab steps are the same on all four platforms. Some stretch steps (a second agent, a live web search) are only on the step cards of platforms that support them. Copilot Studio, Power Automate and Google Antigravity are not used in this course.
 
 | Platform | What you build | What you need |
 | --- | --- | --- |
@@ -309,7 +309,7 @@ Every lab has this note:
 
 > Use an approved tool only. Do not put client data, health data protected by HIPAA or personal data (PII) into a tool your company has not approved. Do not put unreleased roadmaps or release dates, forecasts, pricing, supplier terms or other non-public financial data into a tool your company has not approved. Do not put confidential names in web search queries.
 
-Before each lab you answer a short data check card with 3 questions: is the tool approved, does your file hold sensitive data, and will you use your own work or the case. An agent that keeps a pack, a request log, a register or a decision log keeps sensitive data longer than a one-off prompt. In each lab you decide what the log may keep, and for how long.
+Before each lab you answer a short data check card with 3 questions: is the tool approved, does your file hold sensitive data, and will you use your own work or the case. The log stays in the agent's knowledge and feeds every run. In each lab you decide what the log may keep, and for how long.
 
 In module 4 you write a list of confidential terms, and the agent checks its text against it. This is a second check, not the control. It misses paraphrases. Your own choice before you upload, and the tools your company approves, are the control. Before anyone relies on the agent for real work, test it with your data science, privacy and compliance teams. You take home a Production readiness checklist for this.
 

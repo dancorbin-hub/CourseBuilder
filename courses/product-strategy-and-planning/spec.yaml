@@ -37,7 +37,7 @@ course:
   themes:
     - Strategy is where product judgment is essential. The agent gathers evidence. The PM uses product sense, experience and judgment (Dan, 2026-11-26)
     - The AI gathers evidence and filters first. The PM decides. The PM sets the rules in the brief: every range, tolerance, threshold and cadence. The agent reports evidence against them. Do not use the phrase "no magic number" with learners (Dan, 2026-11-26)
-    - Review too often and the team gets whiplash. The PM sets how often each backlog and plan is reviewed. The problem backlog is often reviewed once a quarter
+    - Review too often and the team gets whiplash. The PM sets how often each backlog and plan is reviewed. For the problem backlog, a common choice is once a quarter
     - Be great at product management before you are great at AI
     - The roadmap is direction. The release plan is the promise. The agent never turns one into the other
   aha_moment: >-
@@ -69,9 +69,9 @@ course_objectives:
 learner_profile:
   audience: >-
     Product managers, new or experienced, who already use AI and work with quarterly reviews, requests, business
-    cases, roadmaps or outcome reviews. Also product leaders and portfolio or planning leads. Software, hardware, services and internal platform teams
+    cases, roadmaps or outcome reviews. Also product leaders, portfolio or planning leads, and product executives who want to see how their teams work with AI now. Software, hardware, services and internal platform teams
   prerequisites: >-
-    None. Pragmatic core courses are not prerequisites. Familiarity with building agents or skills is recommended.
+    None. Pragmatic core courses are not prerequisites. People who are new to AI take an entry AI workshop first. Familiarity with building agents or skills is recommended.
     Module 1 has a fast-start card per platform. ChatGPT learners need ChatGPT Plus or higher (decision f1)
   readiness_checklist: >-
     Sent before class (decision 44). A checklist learners run, not a survey. It checks: the platform minimums below,
@@ -158,8 +158,7 @@ data_safety_note:   # Gate 1 decision e. Gate 2 decision 2 (Dan, 2026-11-26): op
     depend on this check in production, test it first with your data science, privacy and compliance teams (see
     production_readiness_checklist)
   running_log_point: >-
-    An agent that keeps a pack, a request log, a register or a decision log stores sensitive data longer than a
-    one-off prompt. At each log save card, decide what the log may keep and for how long
+    The log stays in the agent's knowledge and feeds every run. At each log save card, decide what the log may keep and for how long
   production_readiness_checklist:   # Take-home handout. Shown in the lab 4 debrief and the course close. Not a lab step
     name: Production readiness checklist
     use: >-
@@ -423,7 +422,7 @@ modules:
         fallback_case: "Larkspan: strategy-okrs-kpis, capacity sheet (knowledge); m1-submissions-q3, m1-status-q3 (run); m1-submissions-q4 (run 2); m1-check-sample (check)"
       stretch:
         - Compare 2 PM-named funding scenarios ("fund X instead of Y") and show what slips (sp-wf-13; Gate 1 places it here). The PM names both scenarios; the agent does not propose one
-        - Turn the job into a custom skill (Claude all plans, ChatGPT business plans, Gemini)
+        - Turn the job into a custom skill (Claude card only, all plans)
       planted_error:
         error: >-
           Capacity counted twice. The shared firmware team is planned at 100% in two programs (case: Probe X cellular
@@ -533,7 +532,7 @@ modules:
         own_work: One request batch (8 to 15 requests) and any record of past decisions, with customer names, deal values and contract dates removed if the tool is not approved
         fallback_case: "Larkspan: problem backlog, request decision log, roadmap (knowledge); m2-requests-batch-1 (run); m2-check-sample (check)"
       stretch:
-        - Read requests from a shared intake form or tracker, where the platform and company allow (not verified)
+        - Weigh the other factors for one request on the record sheet (no tool, all platforms). The intake form step is removed, because it is not verified on any platform
       planted_error:
         error: >-
           False duplicate. Two requests say "offline mode" but describe different problems: field installers at remote
@@ -556,7 +555,7 @@ modules:
       learner_evidence: [tuned brief with the matching rule, flag report decisions, audit findings for 3 cards and 2 cited log entries, decision cards with yes no or later and a reason, reply drafts that match each decision]
       data_safety: >-
         Standard note. Requests often hold customer names, deal values and contract dates. Remove them or use the case.
-        The request decision log keeps data longer than a one-off prompt; decide what it keeps
+        The request decision log stays in the agent's knowledge and feeds every run; decide what it keeps
     agent_growth: Adds the request job, the problem backlog, the request decision log and the roadmap
     catch_up_kit: kit-m2
     registry_guard: >-
@@ -571,15 +570,17 @@ modules:
         vs 36%". Say "54% vs 36%", not a points gap
       cadence_and_evidence_order: >-
         Intake can be frequent. The agent logs and flags each request batch. It changes nothing in the problem backlog.
-        The PM reviews the problem backlog at the PM's own cadence, often once a quarter. Review too often and the team
+        The PM reviews the problem backlog at the PM's own cadence. A common choice is once a quarter. Review too often and the team
         gets whiplash. Teams need focus on the problems with the biggest impact, then solve them and measure results.
         The agent may order the problem backlog by amount of market evidence. The column is "evidence order", never
         "priority". Evidence order is one input. The PM also weighs strategy, capacity, dependencies and other factors.
         Do not follow it blindly: people follow an agent's lean (E1, "54% vs 36%"; vendor RCT, state its limits)
       weigh_other_factors_example: >-
         A problem can rank high on market evidence and problem impact and still be deprioritized for other factors:
-        strategy, risk, investment level, build time, customer relations, dependencies and resource allocation. Case
-        example: PB-02 (audit preparation, evidence order 1) ranks first on evidence. The case PM says yes to REQ-112
+        strategy, risk, investment level, build time, customer relations, dependencies and resource allocation. Lead
+        case example: PB-01 (missed first alert, evidence order 2, 6 records from 6 accounts). REQ-108 asks for it with a
+        renewal at stake. The case PM says later: Hub firmware work comes first (DL-2027-02) and the Firmware team is at
+        150 percent next quarter (module 1). Second example: PB-02 (audit preparation, evidence order 1) ranks first on evidence. The case PM says yes to REQ-112
         and acts on it (it becomes CR-07). Say: "Another PM could still defer a top problem for build time and
         dependencies." Do not say the case PM defers PB-02. The PM writes the reason in the decision card. The agent never writes it
       story_slot: Optional. An internal platform team that answered requests with silence until a decision log made the reason visible. Told as a story from Pragmatic's work with companies
@@ -597,7 +598,7 @@ modules:
     focus_area: Business Plan
     capability_standards: { status: "confirmed by Dan, Gate 2 Q2, 2026-11-26", skills: [2.3 Business Case Development], competencies: ["2.3B Market Value and Sizing", "2.3C Cost, Profit, and Resource Logic"], not_claimed: "2.3F Stakeholder Argumentation (no lab step practices it; dropped after the critic)" }
     bottleneck: >-
-      Business cases go stale during execution, and teams rarely recheck the original assumptions (W15, 2024, age flag
+      Business cases go stale during execution, and the original assumptions are often not rechecked (W15, 2024, age flag
       kept by Dan; W14 is not a PM statistic). Hardware commits in stages, and the cost of a wrong decision rises
       steeply at each one (N10, N11). Published market estimates differ because they measure different scopes and
       base years (W7, W8). Gap: no 2026 product-team source on stale business cases
@@ -798,7 +799,7 @@ modules:
         own_work: Your current roadmap, validated problem backlog or equivalent, release plan and one real change request, with unreleased dates and customer names removed if the tool is not approved
         fallback_case: "Larkspan: release plan, roadmap decision log (knowledge); roadmap (already in the agent from module 2); validated-problem-backlog and evidence-log (run); m4-change-request-cr-07 (run); confidential-terms-list (paste into the brief); m4-check-sample (check)"
       stretch:
-        - Build the change assessment as a second agent that reads the first agent's output (only where verified)
+        - "Claude and ChatGPT cards: a second project runs the change assessment on the saved request decision log and CR-07. After class. Vendor doc checked, not yet tested. Copilot and Gemini: not on the card"
         - Read the roadmap from a connected tool, where the platform allows (not verified)
       connector_lane:   # Gate 2 late items 13 and 14. Labs 3 to 5 only. Not one of the 6 steps. Not needed for the pass condition
         card: Optional connector lane, a separate card after the data check card. Outside the 6 steps
@@ -827,7 +828,7 @@ modules:
       learner_evidence: [the release plan hand-off rule as written, tuned brief with the own-evidence rule (written by the learner in step 4), flag report decisions, audit findings for 3 items, decision log entry with decision and reason]
       data_safety: >-
         Standard note. Roadmaps and release plans hold unreleased dates and customer commitments. The guard checks your
-        confidential terms list. The decision log keeps data longer than a one-off prompt; decide what it keeps
+        confidential terms list. The decision log stays in the agent's knowledge and feeds every run; decide what it keeps
     agent_growth: Adds the roadmap job (refresh and change). First hand-off between jobs
     catch_up_kit: kit-m4
     registry_guard: >-
@@ -861,7 +862,7 @@ modules:
     focus_area: Business Outcomes
     capability_standards: { status: "confirmed by Dan, Gate 2 Q2, 2026-11-26", skills: [2.3 Business Case Development], competencies: ["2.3E Success Definition and Measurement"], box_role: "Business Outcomes has no primary skill; 2.3 is secondary (workbook)" }
     bottleneck: >-
-      After approval, few teams compare results with the business case baseline. Reports rely on manual status
+      After approval, results are not compared with the business case baseline. Reports rely on manual status
       updates, and output measures stand in for outcomes (W23 public sector, W1). Gap: no product-team source. Say
       "warning signs include", not a statistic
     minutes: 55   # full day
@@ -881,7 +882,7 @@ modules:
     rung_name: Monthly run across jobs
     objectives:
       - { id: m5-o1, text: "Extend the agent to track each measure against the business case baseline and the OKRs, labeled outcome or output", practiced_in: "lab step 1 to 3" }
-      - { id: m5-o2, text: "Write the off-target range and the number of months in the brief", practiced_in: "lab step 2" }
+      - { id: m5-o2, text: "Write the off-target range, the number of months and the 'no change' value in the brief", practiced_in: "lab step 2" }
       - { id: m5-o3, text: "Audit 2 \"on track\" measures against the business case, starting with the outcome the business case names, and write the outcome-or-output rule for what you find", practiced_in: "lab step 5 and debrief" }
       - { id: m5-o4, text: "Write an investment review note: keep, change or stop, with a reason that cites the measures", practiced_in: "lab step 6" }
     lab:
@@ -901,7 +902,7 @@ modules:
       agent_never: Recommends an investment change (PS-14). The monthly run measures results. It reorders no backlog and changes no priority
       card_steps:
         - Add the outcome job card and the outcome sheet to your agent
-        - Write your off-target range and number of months into the brief
+        - Write your off-target range, number of months and 'no change' value into the brief
         - Send the October and November exports with the prompt "Run the outcome job"
         - Decide each item in the flag report
         - Audit 2 "on track" measures: the outcome named in the business case, and one other
@@ -916,7 +917,7 @@ modules:
         own_work: Two months of metric exports for one product or initiative, plus its business case measures or OKRs, aggregated, with no customer or patient data
         fallback_case: "Larkspan: outcome sheet (knowledge); business case baseline and OKRs (in the agent); m5-metrics-oct and m5-metrics-nov (run); m5-check-sample (check)"
       stretch:
-        - Run each month on a schedule, only where verified. New slides; not the CAW-AI setup slide
+        - None. No schedule is verified (checked 2026-12-08). No card step, no slide
       connector_lane:   # Gate 2 late items 13 and 14. Labs 3 to 5 only. Not one of the 6 steps. Not needed for the pass condition
         card: Optional connector lane, a separate card after the data check card. Outside the 6 steps
         what: The learner reads the input from a connected source instead of an upload, or sends the output to a connected tool. Same quality checks and hand-off rules apply
@@ -1287,7 +1288,7 @@ glossary:
   - { term: market, meaning: "All buyers who have the problem the product solves. Defined in this course" }
   - { term: market segment, meaning: "A group within the market with shared needs that the team can reach. Defined in this course" }
   - { term: evaluator adoption, meaning: "The share of the segment expected to evaluate or adopt a solution of this kind. Defined in this course" }
-  - { term: projected share, meaning: "The share of the segment the team expects to win. Comes only from the PM's internal data" }
+  - { term: projected share, meaning: "The share of evaluations the team expects to win. Comes only from the PM's internal data" }
   - { term: denominator, meaning: "The base a share or rate is measured against. Every share names it" }
   - { term: roadmap, meaning: "Direction: outcome themes and timeframes. Not a promise" }
   - { term: release plan, meaning: "The promise: dated commitments the delivery team owns. The agent never edits it" }
@@ -1300,7 +1301,7 @@ glossary:
   - { term: production readiness checklist, meaning: "Take-home list. Before anyone relies on the agent for real work, test it with data science, privacy and compliance teams. It lists what to test and who signs off" }
   - { term: evidence order, meaning: "A column in the problem backlog. It orders problems by amount of market evidence. It is one input, not a priority. The PM also weighs strategy, capacity, dependencies and other factors" }
   - { term: request batch, meaning: "One set of requests the agent reads in one run. Intake can be frequent. The agent only logs and flags" }
-  - { term: cadence, meaning: "How often the PM reviews something, such as the problem backlog (often once a quarter). The PM sets it in the brief. Reviewing too often causes whiplash" }
+  - { term: cadence, meaning: "How often the PM reviews something, such as the problem backlog (a common choice is once a quarter). The PM sets it in the brief. Reviewing too often causes whiplash" }
   - { term: product backlog, meaning: "The work the team plans to build. A problem from the problem backlog can enter on its merit and impact, with or without a theme" }
   - { term: epic, meaning: "A large piece of work that solves part of a problem. One epic breaks into many user stories. One problem can become one or more epics" }
   - { term: user story, meaning: "One small piece of work, written from the user's view: who needs what, and why. A team can finish it in one cycle" }
@@ -1380,7 +1381,7 @@ open_items:   # Only what is still open after Gate 2 answers
       'Advanced AI for Product Strategy and Portfolio Planning'?" Title and planning line stay (Gate 2 decision 3)
     owner: Pragmatic reviewers
     due: Pragmatic review of the syllabus
-    status: open
+    status: closed. The title stays (Dan, 2026-12-28, "Assume we are not going to change the title of the planning course")
   - id: OI-12
     item: >-
       Capability mapping gaps for the Pragmatic reviewer (mapping is confirmed by Dan). 2.2A to 2.2D are not covered
