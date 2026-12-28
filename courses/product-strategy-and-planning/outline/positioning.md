@@ -2,26 +2,19 @@
 
 Dec 28, 2026 · Dan Corbin
 
-The product in this document is one course: Advanced AI for Product Strategy and Planning. It fits Robin, Robert and Blake. Hannah can sponsor it, but is not one of its learners.
-
-## Assumptions to confirm
-
-Delete this section before the document goes to the instructional designers.
-
-1. **Blake and Robert attend for the same reason as in the Market Research course.** They want to learn how product teams work now.
-2. **The approved syllabus is the source for all features.** The content of module 1 is approved. The drafts of modules 2 to 5 are still in review.
+This document covers one course: Advanced AI for Product Strategy and Planning. It fits Robin, Robert, and Blake. Hannah can sponsor it, but is not one of its learners.
 
 ## How to read this document
 
 The course is more advanced in AI than the AI workshops and the core courses. It focuses only on AI workflows for product strategy and planning. The core courses also use AI, but they teach product management fundamentals and principles. Learners take it after the entry AI workshops, or when they already use AI in their work. Pragmatic core courses are not a prerequisite.
 
-In this course, planning means annual and quarterly product planning. AI does not set the strategy. The agent gathers and checks the evidence. The product manager makes each strategy, priority and investment decision.
+In this course, planning means annual and quarterly product planning. AI does not set the strategy. The agent gathers and checks the evidence. The product manager makes each strategy, priority, and investment decision.
 
 The course is not for every person in a role. It is for a person who already uses AI often, or who works closely with product teams that do.
 
 | Persona | Role for this course | Fit | Evidence | What this persona buys |
 | --- | --- | --- | --- | --- |
-| **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong on requests, roadmaps and outcomes. Moderate on business cases | A way to make a planning decision and show the reason for it |
+| **Robin**, product management contributor | Learner. An Associate PM, Product Analyst, or new product manager. Pays from a small budget or gets approval | Strong, for all Robin personas | Strong on requests, roadmaps, and outcomes. Moderate on business cases | A way to make a planning decision and show the reason for it |
 | **Robert**, product management leader | Attends to learn how the team works now. Also approves the course or sends a team | Strong | Strong | A team that can answer “why this, why now?” with evidence |
 | **Blake**, EVP Product or CPO | Attends to learn how product teams work now. Can also sponsor a team | Strong | Strong for attendance: executives come to every AI class. Few direct quotes on their problems | A first-hand view of how teams plan with AI, and investments that trace back to the strategy |
 | **Hannah**, L&D partner | Validates the purchase. If Hannah attends, it is usually to check that the course delivers what was paid for | Weak | Thin | An advanced AI course with a clear level and visible work samples |
@@ -34,8 +27,8 @@ Learners build one Strategy Evidence Agent in module 1 and add one job to it in 
 
 | Module | What the learner builds | What the learner decides | Framework 2027 focus area |
 | --- | --- | --- | --- |
-| 1. The quarterly portfolio pack | An agent that totals capacity, links planned work to the stated strategy and flags the gaps | What to fund, pause or stop | Product Portfolio |
-| 2. Requests | A job that builds one decision card for each request and leaves the decision blank | Yes, no or later, with a reason | Market Problems |
+| 1. The quarterly portfolio pack | An agent that totals capacity, links planned work to the stated strategy, and flags the gaps | What to fund, pause or stop | Product Portfolio |
+| 2. Requests | A job that builds one decision card for each request and leaves the decision blank | Yes, no, or later, with a reason | Market Problems |
 | 3. The living business case | A job that keeps an assumption register current and challenges the case | Go, hold or stop, and which assumption to test next | Business Plan |
 | 4. Roadmap refresh and change | A job that traces each roadmap item to its evidence and shows what a change displaces | Whether to accept each change | Product Roadmap |
 | 5. Outcomes, not output | A job that compares monthly results with the business case and the OKRs | Whether to keep, change or stop an investment | Business Outcomes |
@@ -43,8 +36,8 @@ Learners build one Strategy Evidence Agent in module 1 and add one job to it in 
 These features apply to all modules:
 
 - **Agent brief.** It holds the job, inputs, quality checks, hand-off rules and output. The learner sets each range, limit and review date.
-- **Hand-off rules.** The agent stops before a strategy, priority, funding or release date decision. The decision field stays blank until the learner writes in it.
-- **Flag report.** It lists each item that the agent gives back to the product manager.
+- **Hand-off rules.** The agent stops before a strategy, priority, funding, or release date decision. The decision field stays blank until the learner fills it in.
+- **Flag report.** It lists each item the agent returns to the product manager.
 - **Planted AI error in each lab.** Learners practice how to find it with checks and an audit.
 - **Own work first.** Learners use their own plans if their company permits it. If not, they use the Larkspan Systems case.
 - **Step cards for four platforms.** Claude, ChatGPT, Microsoft Copilot and Gemini.
@@ -52,13 +45,13 @@ These features apply to all modules:
 
 **Format**: one day of 7.5 hours, or two half days of 3.5 hours each. Each module is 60% hands-on.
 
-**Capability Standards (proposed in the syllabus):** 2.1 Strategy Alignment, 2.2 Opportunity Prioritization, 2.3 Business Case Development and 2.4 Product Vision and Roadmap. The course covers skill 2.2 in a light form only. It does not teach scoring.
+**Capability Standards (proposed in the syllabus):** 2.1 Strategy Alignment, 2.2 Opportunity Prioritization, 2.3 Business Case Development and 2.4 Product Vision and Roadmap.
 
 **Supporting skill**: 1.1 Market Problem Identification.
 
 ## Persona 1: Robin, product management contributor
 
-**Market segment:** Associate product managers and new product managers. They handle requests, roadmaps, business cases or outcome reviews in software, hardware, services or internal product teams.
+**Market segment:** Associate product managers and new product managers. They handle requests, roadmaps, business cases, or outcome reviews in software, hardware, services, or internal product teams.
 
 **Fit:** Strong for all Robin personas. Product management work now needs AI. A Robin who is new to AI takes an entry workshop first. A Robin who does not own a portfolio or a business case yet uses the case company for those labs.
 
@@ -67,7 +60,7 @@ These features apply to all modules:
 | Market problem category | Problem-oriented capability | Features |
 | --- | --- | --- |
 | Every request is urgent, and I cannot say no with a reason | **Request Decisions With a Reason** | Request job; decision cards; past decision check; reply drafts that match the decision |
-| My roadmap changes all the time and people read it as a promise | **A Roadmap You Can Explain** | Evidence trace for each item; impact note; release plan hand-off rule; decision log |
+| My roadmap changes all the time, and people read it as a promise | **A Roadmap You Can Explain** | Evidence trace for each item; impact note; release plan hand-off rule; decision log |
 | My business case is out of date soon after approval | **A Business Case That Stays Current** | Assumption register; course sheet with formulas; red team note; “what changed” note |
 | We ship, but I cannot say if it worked | **Outcomes You Can Show** | Outcome job; outcome or output label; off-target range; investment review note |
 
@@ -89,7 +82,7 @@ We ship a lot. If you ask me whether any of it worked, I’ll show you what we r
 
 The ideal solution does the digging for me and stops before the decision. It pulls together the request, the evidence, our strategy and what we decided last time, and puts them on one page. Then it leaves the answer blank, because that part is my job.
 
-It keeps an eye on the things I forget. It tells me when an assumption is old, when a roadmap item has no evidence behind it, and when a number has slipped. I want to build it myself and set the rules, so I can trust what it checked and catch what it missed. When somebody asks “why this and not mine?”, I want to give them a straight answer and show them where it came from.
+It keeps an eye on the things I forget. It tells me when an assumption is old, when a roadmap item has no evidence behind it, and when a number has slipped. I want to build it myself and set the rules so I can trust what it checks and catch what it misses. When somebody asks, “Why this and not mine?” I want to give them a straight answer and show them where it came from.
 
 ### Robin: positioning statement (24 words)
 
@@ -108,9 +101,9 @@ In one day, you build an agent that prepares the evidence for portfolio reviews,
 
 ## Persona 2: Robert, product management leader
 
-**Market segment:** Leaders of product management teams in large organizations. They own the portfolio, run quarterly reviews and represent the strategy to executives.
+**Market segment:** Leaders of product management teams in large organizations. They own the portfolio, run quarterly reviews, and represent the strategy to executives.
 
-**Fit:** Strong. Robert attends to learn how the team works with AI now, and to set the rules for it. Robert also approves the course or sends a team. The portfolio and investment labs match Robert’s own work.
+**Fit:** Strong. Robert attends to learn how the team uses AI now and to set the rules for it. Robert also approves the course or sends a team. The portfolio and investment labs match Robert’s own work.
 
 ### Robert: positioning worksheet
 
@@ -147,12 +140,12 @@ Advanced AI for Product Strategy and Planning teaches your product managers to g
 
 ### Robert: product description (46 words)
 
-Your product managers learn to manage an AI agent that prepares portfolio reviews, request decisions, business cases, roadmap changes and outcome reports. The agent flags gaps and stops before each decision. Your people make the call and record the reason. You review decisions, not assembled slides.
+Your product managers learn to manage an AI agent that prepares portfolio reviews, request decisions, business cases, roadmap changes, and outcome reports. The agent flags gaps and stops before each decision. Your people make the call and record the reason. You review decisions, not assembled slides.
 
 ### Robert: problem-oriented capabilities
 
-1. **Work Checked Against Strategy.** Shows which planned work has no clear link to a stated objective, so you can fund, pause or stop it.
-2. **Decisions That Hold.** Records each decision with its reason and shows what a change displaces, so the plan does not move without a tradeoff.
+1. **Work Checked Against Strategy.** Shows which planned work has no clear link to a stated objective, so you can fund, pause, or stop it.
+2. **Decisions That Hold.** Records each decision and its reason, and shows what a change displaces, so the plan doesn't move without a tradeoff.
 3. **Results Measured Against the Plan.** Compares outcomes with the approved business case each month, so you can still change an investment that is off target.
 4. **Judgment That Stays With People.** Stops the agent before each decision, so your product managers must decide and explain the reason themselves.
 
@@ -198,7 +191,7 @@ In one day, you build an AI agent for product planning, as your teams do now. It
 1. **Investments Tied to Strategy.** Shows where capacity goes by stated objective, so you can compare the strategy with the actual work.
 2. **Early Warning on Big Bets.** Flags old assumptions and results that are off target, so you can act before the next funding decision.
 3. **First-Hand View of AI Planning.** Lets you build and check an agent yourself, so you know how teams plan now and what to ask.
-4. **Strategy That Stays Ours.** Keeps each strategy, priority and investment decision with a person, so AI does not choose your direction.
+4. **Strategy That Stays Ours.** Keeps each strategy, priority, and investment decision with a person, so AI does not choose your direction.
 
 ## Persona 4: Hannah, HR or Learning and Development partner
 
@@ -227,7 +220,7 @@ I also have to show that it made a difference. A full room and good survey score
 
 *The ideal solution to this problem is...*
 
-The ideal solution tells me who it’s for, who should wait, and what people will be able to do afterwards. They practice on work they recognize and come back with something I can see. The rules on company data are part of the class, and there’s a practice company for anyone who can’t use their own plans.
+The ideal solution tells me who it’s for, who should wait, and what people can do afterward. They practice on work they recognize and come back with something I can see. The rules on company data are part of the class, and there’s a practice company for anyone who can’t use their own plans.
 
 ### Hannah: positioning statement (24 words)
 
@@ -242,16 +235,16 @@ This one-day advanced course is for product people who already use AI. At least 
 1. **Practice on Real Work.** Lets learners use their own approved plans in class, so their first use at work isn’t a new start.
 2. **Visible Work Samples.** Names what each learner produces in each lab, so you have more to show than attendance.
 3. **A Clear Level and Skill Map.** States who the course is for and which skills it practices, so you can judge fit without strategy expertise.
-4. **Data-Safe Labs.** Gives a data check and a practice company in each lab, so nobody needs to upload a confidential plan to take part.
+4. **Data-Safe Labs.** Provides a data check and a practice company in each lab, so no one needs to upload a confidential plan to take part.
 
 ## Positioning guardrails for this course
 
 Obey these rules in all copy that comes from this document.
 
-1. **Do not say that AI sets, ranks or rewrites the strategy.** The agent gathers, totals, traces, compares and flags. The product manager makes each strategy, priority and investment decision.
+1. **Do not say that AI sets, ranks, or rewrites the strategy.** The agent gathers, totals, traces, compares, and flags. The product manager makes each strategy, priority and investment decision.
 2. **Lead with the planning problem, not with AI.** Every competitor can say “AI-powered”. Say what the learner can decide and defend after the course.
 3. **State the level before the purchase.** Say “for product people who already use AI”. Past learners marked AI workshops as too basic, and one asked to see the level before registration. Send new AI users to an entry workshop first.
-4. **Do not promise that people learn to write a strategy.** Learners bring their strategy. The course does not teach strategy writing, opportunity scoring or the Product Canvas.
+4. **Do not promise that people learn to write a strategy.** Learners bring their strategy. The course does not teach strategy writing, opportunity scoring, or the Product Canvas.
 5. **Explain the word “planning”.** It means annual and quarterly product planning. Pragmatic Framework 2027 also has a category named Planning, and the course does not map to it.
 6. **Do not call the evidence order a priority.** In module 2, the agent can order the problem backlog by the amount of market evidence. This is one input to the decision.
 7. **Do not promise a speed figure.** The course research found no reliable figure for this work. Say “less manual assembly and tracing”.
