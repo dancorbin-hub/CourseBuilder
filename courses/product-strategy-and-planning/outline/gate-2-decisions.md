@@ -40,3 +40,9 @@ Dan answers in the Gate 2 doc. Apply to repo files only after Dan's full set of 
 | 16 | Funding scenario stretch stays in module 1 (Dan, 2026-11-26). O1 closed. | Planner marks O1 closed in packet and spec. |
 
 | 17 | Market Research case moves to 2027 later (option B, Dan 2026-11-27): shift before module 2, module 1 stays as approved, one quick re-render at the end. Real stats and sources stay 2026. Only the Larkspan case is set in 2027. | Market Research thread owns the shift. Do not edit the MR case from this thread. |
+
+## Changes after Gate 2
+
+| # | Decision | Dan chose | Status | Date | Note |
+| --- | --- | --- | --- | --- | --- |
+| P-1 | Audience line for product managers | "Yes, new or experienced" (decision card). New line: "Product managers, new or experienced, who already use AI and work with quarterly reviews, requests, business cases, roadmaps or outcome reviews" | Final | 2026-12-28 | Reason: persona Robin is an associate or new PM, same as Market Research P-1. Applied to syllabus and spec. The Pragmatic review of the syllabus is still open |

@@ -25,7 +25,7 @@ After this course, you can build and manage one AI agent that assembles your por
 
 ### Who this course is for
 
-- Experienced product managers who run quarterly reviews, request intake, business cases, roadmaps or outcome reviews.
+- Product managers, new or experienced, who already use AI and work with quarterly reviews, requests, business cases, roadmaps or outcome reviews.
 - Product leaders, portfolio leads and planning leads who set priorities and defend investment.
 - PMs in software, hardware, services and internal platform teams.
 
